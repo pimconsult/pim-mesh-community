@@ -118,4 +118,4 @@ Testez d’abord un échange à proximité. Sans position GPS, les mesures manqu
 
 Précisez la version, les étapes et le résultat. Ne partagez ni clé, ni code de jumelage, ni conversation privée.
 
-[Contacter PIM](https://pim-consult.be/#contact)
+[Groupes MeshCore](https://pimconsult.github.io/pim-mesh-community/#community) · [Signaler un bug logiciel sur GitHub](https://github.com/pimconsult/pim-mesh-community/issues)

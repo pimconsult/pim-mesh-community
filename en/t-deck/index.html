@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-Deck · Software, installation and maps | PIM Mesh</title>
+<meta name="description" content="Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.2, configure the radio and prepare offline maps.">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/t-deck/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/t-deck/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/t-deck/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/t-deck/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+<meta name="theme-color" content="#102c48">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="T-Deck · Software, installation and maps | PIM Mesh">
+<meta property="og:description" content="Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.2, configure the radio and prepare offline maps.">
+<meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/t-deck/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview92.png">
+<meta property="og:image:alt" content="PIM Mesh 9.2 · LILYGO T-Deck Plus">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/en/t-deck/#logiciel",
+      "name": "PIM Mesh Community",
+      "softwareVersion": "9.2",
+      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0",
+      "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
+      "applicationCategory": "CommunicationApplication",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "inLanguage": [
+        "fr",
+        "nl",
+        "en",
+        "de"
+      ],
+      "url": "https://pimconsult.github.io/pim-mesh-community/en/t-deck/",
+      "description": "PIM Mesh Community is MeshCore firmware for the LILYGO T-Deck and T-Deck Plus. Send messages over LoRa, use offline maps and test your link to a repeater as you walk.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/en/preview92.png",
+      "softwareHelp": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "name": "T-Deck · Software, installation and maps",
+      "url": "https://pimconsult.github.io/pim-mesh-community/en/t-deck/",
+      "publisher": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "about": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/en/t-deck/#logiciel"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I download firmware 9.2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the GitHub v9.2.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I message someone without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use a LoRa T-Deck and a MeshCore contact on a compatible profile. Messages can travel directly or through repeaters. Use the keyboard to write without a phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do maps require GPS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can browse maps stored on microSD without GPS. A GPS receiver with a valid fix lets you recenter and locate measurements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do signal bars disappear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bars fade as the reading ages. Missing bars do not mean every repeater is out of range. A name appears when the repeater can be identified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Community work with Meshtastic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Community uses MeshCore. This edition excludes the private Duo bridge to Meshtastic, weather station feed and internal PIM updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the images come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The T-Deck Plus photo is from LILYGO. All eight screens were rendered from Community 9.1 code on the PIM LVGL test bench using sample data."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script defer src="../../lang.js"></script>
+<script defer src="../../demo.js"></script>
+<link rel="stylesheet" href="../../field.css">
+<link rel="stylesheet" href="../../streets.css">
+<script src="../../streets.js" defer></script>
+<link rel="stylesheet" href="../../home.css">
+</head>
+<body class="home deck">
+<a class="skip" href="#contenu">Skip to content</a>
+
+<header>
+ <a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
+ <nav aria-label="Main navigation"><a href="../">Get started</a><a href="#version">T-Deck 9.2</a><a href="../guide/">Field guide</a><a href="#radio">Radio network</a><a href="#streets">Maps</a></nav>
+ <nav class="langs" aria-label="Language"><a href="../../t-deck/?lang=fr" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a><a href="../../nl/t-deck/?lang=nl" lang="nl" hreflang="nl" aria-label="Nederlands" title="Nederlands">NL</a><a href="../../en/t-deck/?lang=en" lang="en" hreflang="en" aria-current="page" aria-label="English" title="English">EN</a><a href="../../de/t-deck/?lang=de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav>
+</header>
+<main id="contenu">
+<div class="hero" id="demo">
+ <div class="intro">
+  <h1>Use a T-Deck</h1><p>PIM Mesh Community 9.2 is free software for LILYGO T-Deck and T-Deck Plus radios. Type messages, view offline maps and test network coverage as you walk.</p>
+  <div class="actions"><a class="cta" href="#version">Install PIM Mesh<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+  <div id="guide"><strong>Already installed?</strong> <a href="../guide/">Open the field guide</a><nav class="jump" aria-label="Field guide"><a href="../guide/#check">Before you leave</a><a href="../guide/#message">First message</a><a href="../guide/#gps">GPS trip</a><a href="../guide/#help">Troubleshooting</a><a href="#streets">Offline maps</a><a href="../guide/PIM-Mesh-9.2-EN.pdf">PDF guide</a></nav></div>
+ </div>
+ <figure>
+  <div class="device">
+   <img class="photo" src="../../apercu.png" loading="lazy" alt="Official T-Deck Plus photo by LILYGO" width="1200" height="630">
+   <a class="zoom" href="../home.png"><img id="display" src="../home.png" alt="Home · PIM Mesh Community 9.1" width="320" height="240"></a>
+  </div>
+  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Official T-Deck Plus photo by LILYGO</a><br><a href="#ecrans">See all screens · 9.1</a></figcaption>
+ </figure>
+ <div class="picker">
+  <strong>Show a menu on the T-Deck Plus</strong>
+  <div class="steps" role="group" aria-label="Show a menu on the T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="en/home" data-alt="Home · PIM Mesh Community 9.1">Home</button>
+<button type="button" aria-pressed="false" data-screen="en/start91" data-alt="Device name · PIM Mesh Community 9.1">Device name</button>
+<button type="button" aria-pressed="false" data-screen="en/radio91" data-alt="Radio preset · PIM Mesh Community 9.1">Radio preset</button>
+<button type="button" aria-pressed="false" data-screen="en/quick" data-alt="Quick controls · PIM Mesh Community 9.1">Quick controls</button>
+<button type="button" aria-pressed="false" data-screen="en/outils" data-alt="Tools · PIM Mesh Community 9.1">Tools</button>
+<button type="button" aria-pressed="false" data-screen="en/trip" data-alt="GPS trip · PIM Mesh Community 9.1">GPS trip</button>
+<button type="button" aria-pressed="false" data-screen="en/profiles" data-alt="Usage profiles · PIM Mesh Community 9.1">Usage profiles</button>
+<button type="button" aria-pressed="false" data-screen="en/settings" data-alt="Settings · PIM Mesh Community 9.1">Settings</button></div>
+  <span id="report" class="sr" aria-live="polite"></span>
+
+ </div>
+</div>
+
+<section id="version">
+ <div><h2>Prepare my T-Deck</h2><p>A MeshCore radio with a keyboard and screen, such as the LILYGO T-Deck Plus, works on its own. If your T-Deck already runs MeshCore, keep its software for the test. <a href="../#message">See the first exchange</a></p><img loading="lazy" src="../start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Nickname selection, LVGL test bench 9.1"><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests and limitations (FR)</a></p></div>
+ <ol>
+  <li><h3>Check my model</h3><p>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</p><details class="hardware"><summary>Choosing compatible hardware</summary><p>Check the radio variant, model and memory before choosing. Search results may include incompatible devices.</p><p><strong>LILYGO T-Deck Plus</strong><br><a href="https://lilygo.cc/products/t-deck-plus-1">LILYGO</a> · <a href="https://www.amazon.fr/s?k=LILYGO+T-Deck+Plus+868+MHz">Search Amazon.fr</a></p></details></li>
+  <li><h3>Back up and install</h3><div class="warning"><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p></div><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0">Firmware and SHA-256 on GitHub</a></p></li>
+  <li><h3>Set up the radio</h3><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p><p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p><div class="actions"><a href="#radio">Choose my network</a><a href="../guide/#message">Send my first message</a></div></li>
+ </ol>
+</section>
+<section id="radio">
+ <div><h2>Countries and MeshCore networks</h2><img src="../radio91.png" alt="Countries and MeshCore networks · 9.1" width="320" height="240" style="width:min(100%,320px);height:auto;margin:1.1rem 0"><p><a href="../#community">Find a local network</a></p><ul class="netlinks"><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany (Rhineland) · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">England (Essex) · Essex MeshCore</a></li></ul></div>
+ <div><h3>First start</h3><p>At first setup choose Country / network. Later, open Settings → Radio preset. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p><p><a href="../guide/#message">Send my first message</a></p><p>The last step requires a country or network choice. Enable GPS to use Auto GPS.</p><p>Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.</p><p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p>
+ <h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio preset → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p><p><a href="../../profiles/CH/profiles.txt" download="profiles.txt">Switzerland ↓</a> · <a href="../../profiles/GB/profiles.txt" download="profiles.txt">Great Britain ↓</a></p><p>SD replaces the saved extra list. The active network changes only after you select and confirm a profile.</p><p>Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.</p>
+ <p><code>PIM91,1</code></p><p><code>ch-fr</code> <code>ch-de</code> <code>ch-it</code> <code>gb-est</code> <code>gb-sco</code> <code>gb-eng</code></p></div>
+</section>
+<section id="fonctions">
+ <h2>On the T-Deck</h2>
+ <div><h3>Messages and contacts</h3><p>Quote a message in your reply. Combine favourites, recent activity, GPS distance and direct receptions to find a contact. You can optionally archive conversations on microSD.</p>
+ <h3>Settings and diagnostics</h3><p>Swipe down from the top for shortcuts. Display profiles adjust the screen and alerts. Use the Bluetooth log to check pairing, or open radio analysis and battery diagnostics.</p><p>Test a nearby exchange first. Without a GPS fix, readings lack coordinates. For Bluetooth drops, note the phone, system, lock state and log. Do not calibrate the battery from a USB reading alone.</p></div>
+</section>
+<div class="gallery" id="ecrans"><h2>Community 9.1 screens</h2><p>These 320 × 240 screens come from the LVGL test bench. Time and signal readings are examples. Open a screen to see it at its original size.</p><div><a href="../home.png"><img loading="lazy" src="../home.png" width="320" height="240" alt="Home · PIM Mesh Community 9.1">Home</a>
+<a href="../start91.png"><img loading="lazy" src="../start91.png" width="320" height="240" alt="Device name · PIM Mesh Community 9.1">Device name</a>
+<a href="../radio91.png"><img loading="lazy" src="../radio91.png" width="320" height="240" alt="Radio preset · PIM Mesh Community 9.1">Radio preset</a>
+<a href="../quick.png"><img loading="lazy" src="../quick.png" width="320" height="240" alt="Quick controls · PIM Mesh Community 9.1">Quick controls</a>
+<a href="../outils.png"><img loading="lazy" src="../outils.png" width="320" height="240" alt="Tools · PIM Mesh Community 9.1">Tools</a>
+<a href="../trip.png"><img loading="lazy" src="../trip.png" width="320" height="240" alt="GPS trip · PIM Mesh Community 9.1">GPS trip</a>
+<a href="../profiles.png"><img loading="lazy" src="../profiles.png" width="320" height="240" alt="Usage profiles · PIM Mesh Community 9.1">Usage profiles</a>
+<a href="../settings.png"><img loading="lazy" src="../settings.png" width="320" height="240" alt="Settings · PIM Mesh Community 9.1">Settings</a></div></div>
+<section id="streets">
+ <div><h2>Street maps · Zoom 15</h2><p>Add streets and buildings where mapped in OpenStreetMap. Choose a city or enter a pair of decimal coordinates.</p>
+ <p><a href="#wifi-maps">On the T-Deck · Wi-Fi Z11–15</a></p>
+ <form hidden id="local-atlas" data-invalid="Check your coordinates or choose a smaller area." data-error="Download interrupted. Try again or use Oxed." data-cancel="Cancelled">
+ <fieldset><label>Place<select name="city"><option value="50.56 4.69">Gembloux</option><option value="50.597 4.327">Nivelles</option><option value="50.846 4.352">Bruxelles / Brussel</option><option value="49.6116 6.1319">Luxembourg</option><option value="52.373 4.893">Amsterdam</option><option value="48.857 2.352">Paris</option><option value="52.52 13.405">Berlin</option><option value="46.948 7.447">Bern</option><option value="51.508 -0.128">London</option><option value="">Other coordinates</option></select></label>
+ <div class="pair"><label>Latitude<input name="lat" value="50.56" maxlength="16" required></label>
+ <label>Longitude<input name="lon" value="4.69" maxlength="16" required></label></div>
+ <label>Approximate width of the square<select name="width"><option value="2">2 km</option><option value="4" selected>4 km</option><option value="6">6 km</option></select></label>
+ <button type="submit">Prepare ZIP</button></fieldset>
+ <button type="button" hidden>Cancel</button><output aria-live="polite"></output><a hidden download>Download ZIP</a>
+ </form>
+ <p class="credits">Only when requested, your browser sends the tile references for this area to Oxed. Your browser creates the ZIP locally.</p>
+ <p class="credits"><a href="https://download.tiles.coalition.space/">Choose an area on Oxed</a> · OSM Bright · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a></p>
+ <p><a href="#atlas">Lightweight regional maps · Zoom 4 to 10</a></p></div>
+ <div><h3>Whole countries · Zoom 0 to 15</h3><p>These external OSM Bright downloads are large. Use a computer and allow space for the extracted files. For Luxembourg or another area, use the local area selector.</p>
+ <div class="packs"><a href="https://bundle.tiles.coalition.space/bundles/belgium/belgium-osm-bright-z0-z15-20270101.zip">Belgium <span>ZIP · 1.09 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/netherlands/netherlands-osm-bright-z0-z15-20270101.zip">Netherlands <span>ZIP · 1.39 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/france/france-osm-bright-z0-z15-20270101.zip">France <span>ZIP · 10.90 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/germany/germany-osm-bright-z0-z15-20270101.zip">Germany <span>ZIP · 9.48 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/switzerland/switzerland-osm-bright-z0-z15-20270101.zip">Switzerland <span>ZIP · 1.03 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/united-kingdom/united-kingdom-osm-bright-z0-z15-20270101.zip">United Kingdom <span>ZIP · 5.23 GB</span></a></div>
+ <p class="credits"><a href="https://download.tiles.coalition.space/bundles/">Current Oxed catalogue</a> · 2027-01-01</p>
+ <h3>microSD</h3><p>Back up your microSD. For a country, extract the numbered folders into /tiles. For a local area, merge the tiles folder with the one on your card. Keep existing files. Example <code>/tiles/15/16810/11031.png</code>.</p>
+ <p>On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.</p><p>With version 9.2, your T-Deck can download a 2, 4 or 6 km area around the map centre over Wi-Fi. Select Streets Z15 for street detail. Country maps still cover zoom levels 4 to 10.</p></div>
+</section>
+<section id="atlas">
+ <div><h2>Offline maps by country</h2><p><a href="#streets">Street maps · Zoom 15</a></p><p>Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.</p>
+ <div class="packs"><a href="../../maps/BE.zip" download>Belgium <span>ZIP · 1.68 MiB · Z4–10</span></a><details><summary>Regions · BE (3)</summary><a href="../../maps/BE-bruxelles-brussel.zip" download>Bruxelles-Brussel <span>ZIP · 0.19 MiB · Z4–10</span></a><a href="../../maps/BE-vlaanderen.zip" download>Vlaanderen <span>ZIP · 1.31 MiB · Z4–10</span></a><a href="../../maps/BE-wallonie.zip" download>Wallonie <span>ZIP · 1.21 MiB · Z4–10</span></a></details><a href="../../maps/NL.zip" download>Netherlands <span>ZIP · 1.77 MiB · Z4–10</span></a><details><summary>Regions · NL (12)</summary><a href="../../maps/NL-drenthe.zip" download>Drenthe <span>ZIP · 0.30 MiB · Z4–10</span></a><a href="../../maps/NL-flevoland.zip" download>Flevoland <span>ZIP · 0.47 MiB · Z4–10</span></a><a href="../../maps/NL-friesland.zip" download>Friesland <span>ZIP · 0.32 MiB · Z4–10</span></a><a href="../../maps/NL-gelderland.zip" download>Gelderland <span>ZIP · 0.64 MiB · Z4–10</span></a><a href="../../maps/NL-groningen.zip" download>Groningen <span>ZIP · 0.27 MiB · Z4–10</span></a><a href="../../maps/NL-limburg.zip" download>Limburg <span>ZIP · 0.51 MiB · Z4–10</span></a><a href="../../maps/NL-noord-brabant.zip" download>Noord-Brabant <span>ZIP · 0.70 MiB · Z4–10</span></a><a href="../../maps/NL-noord-holland.zip" download>Noord-Holland <span>ZIP · 0.40 MiB · Z4–10</span></a><a href="../../maps/NL-overijssel.zip" download>Overijssel <span>ZIP · 0.42 MiB · Z4–10</span></a><a href="../../maps/NL-utrecht.zip" download>Utrecht <span>ZIP · 0.34 MiB · Z4–10</span></a><a href="../../maps/NL-zeeland.zip" download>Zeeland <span>ZIP · 0.31 MiB · Z4–10</span></a><a href="../../maps/NL-zuid-holland.zip" download>Zuid-Holland <span>ZIP · 0.38 MiB · Z4–10</span></a></details><a href="../../maps/LU.zip" download>Luxembourg <span>ZIP · 0.27 MiB · Z4–10</span></a><a href="../../maps/FR.zip" download>Metropolitan France <span>ZIP · 7.25 MiB · Z4–10</span></a><details><summary>Regions · FR (13)</summary><a href="../../maps/FR-auvergne-rhone-alpes.zip" download>Auvergne-Rhône-Alpes <span>ZIP · 1.21 MiB · Z4–10</span></a><a href="../../maps/FR-bourgogne-franche-comte.zip" download>Bourgogne-Franche-Comté <span>ZIP · 0.85 MiB · Z4–10</span></a><a href="../../maps/FR-bretagne.zip" download>Bretagne <span>ZIP · 0.50 MiB · Z4–10</span></a><a href="../../maps/FR-centre-val-de-loire.zip" download>Centre-Val de Loire <span>ZIP · 0.76 MiB · Z4–10</span></a><a href="../../maps/FR-corse.zip" download>Corse <span>ZIP · 0.15 MiB · Z4–10</span></a><a href="../../maps/FR-grand-est.zip" download>Grand Est <span>ZIP · 1.42 MiB · Z4–10</span></a><a href="../../maps/FR-hauts-de-france.zip" download>Hauts-de-France <span>ZIP · 1.09 MiB · Z4–10</span></a><a href="../../maps/FR-ile-de-france.zip" download>Île-de-France <span>ZIP · 0.68 MiB · Z4–10</span></a><a href="../../maps/FR-normandie.zip" download>Normandie <span>ZIP · 0.79 MiB · Z4–10</span></a><a href="../../maps/FR-nouvelle-aquitaine.zip" download>Nouvelle-Aquitaine <span>ZIP · 1.17 MiB · Z4–10</span></a><a href="../../maps/FR-occitanie.zip" download>Occitanie <span>ZIP · 1.01 MiB · Z4–10</span></a><a href="../../maps/FR-pays-de-la-loire.zip" download>Pays de la Loire <span>ZIP · 0.70 MiB · Z4–10</span></a><a href="../../maps/FR-provence-alpes-cote-d-azur.zip" download>Provence-Alpes-Côte-d&#x27;Azur <span>ZIP · 0.81 MiB · Z4–10</span></a></details><a href="../../maps/DE.zip" download>Germany <span>ZIP · 8.73 MiB · Z4–10</span></a><details><summary>Regions · DE (16)</summary><a href="../../maps/DE-baden-wurttemberg.zip" download>Baden-Württemberg <span>ZIP · 1.55 MiB · Z4–10</span></a><a href="../../maps/DE-bayern.zip" download>Bayern <span>ZIP · 2.31 MiB · Z4–10</span></a><a href="../../maps/DE-berlin.zip" download>Berlin <span>ZIP · 0.27 MiB · Z4–10</span></a><a href="../../maps/DE-brandenburg.zip" download>Brandenburg <span>ZIP · 0.92 MiB · Z4–10</span></a><a href="../../maps/DE-bremen.zip" download>Bremen <span>ZIP · 0.20 MiB · Z4–10</span></a><a href="../../maps/DE-hamburg.zip" download>Hamburg <span>ZIP · 0.22 MiB · Z4–10</span></a><a href="../../maps/DE-hessen.zip" download>Hessen <span>ZIP · 1.17 MiB · Z4–10</span></a><a href="../../maps/DE-mecklenburg-vorpommern.zip" download>Mecklenburg-Vorpommern <span>ZIP · 0.70 MiB · Z4–10</span></a><a href="../../maps/DE-niedersachsen.zip" download>Niedersachsen <span>ZIP · 1.76 MiB · Z4–10</span></a><a href="../../maps/DE-nordrhein-westfalen.zip" download>Nordrhein-Westfalen <span>ZIP · 1.73 MiB · Z4–10</span></a><a href="../../maps/DE-rheinland-pfalz.zip" download>Rheinland-Pfalz <span>ZIP · 1.03 MiB · Z4–10</span></a><a href="../../maps/DE-saarland.zip" download>Saarland <span>ZIP · 0.31 MiB · Z4–10</span></a><a href="../../maps/DE-sachsen.zip" download>Sachsen <span>ZIP · 0.84 MiB · Z4–10</span></a><a href="../../maps/DE-sachsen-anhalt.zip" download>Sachsen-Anhalt <span>ZIP · 0.83 MiB · Z4–10</span></a><a href="../../maps/DE-schleswig-holstein.zip" download>Schleswig-Holstein <span>ZIP · 0.67 MiB · Z4–10</span></a><a href="../../maps/DE-thuringen.zip" download>Thüringen <span>ZIP · 0.75 MiB · Z4–10</span></a></details><a href="../../maps/CH.zip" download>Switzerland <span>ZIP · 1.29 MiB · Z4–10</span></a><details><summary>Regions · CH (26)</summary><a href="../../maps/CH-aargau.zip" download>Aargau <span>ZIP · 0.35 MiB · Z4–10</span></a><a href="../../maps/CH-appenzell-ausserrhoden.zip" download>Appenzell Ausserrhoden <span>ZIP · 0.19 MiB · Z4–10</span></a><a href="../../maps/CH-appenzell-innerrhoden.zip" download>Appenzell Innerrhoden <span>ZIP · 0.19 MiB · Z4–10</span></a><a href="../../maps/CH-basel-landschaft.zip" download>Basel-Landschaft <span>ZIP · 0.25 MiB · Z4–10</span></a><a href="../../maps/CH-basel-stadt.zip" download>Basel-Stadt <span>ZIP · 0.16 MiB · Z4–10</span></a><a href="../../maps/CH-bern.zip" download>Bern <span>ZIP · 0.44 MiB · Z4–10</span></a><a href="../../maps/CH-fribourg.zip" download>Fribourg <span>ZIP · 0.24 MiB · Z4–10</span></a><a href="../../maps/CH-geneve.zip" download>Genève <span>ZIP · 0.17 MiB · Z4–10</span></a><a href="../../maps/CH-glarus.zip" download>Glarus <span>ZIP · 0.25 MiB · Z4–10</span></a><a href="../../maps/CH-graubunden.zip" download>Graubünden <span>ZIP · 0.31 MiB · Z4–10</span></a><a href="../../maps/CH-jura.zip" download>Jura <span>ZIP · 0.20 MiB · Z4–10</span></a><a href="../../maps/CH-lucerne.zip" download>Lucerne <span>ZIP · 0.38 MiB · Z4–10</span></a><a href="../../maps/CH-neuchatel.zip" download>Neuchâtel <span>ZIP · 0.29 MiB · Z4–10</span></a><a href="../../maps/CH-nidwalden.zip" download>Nidwalden <span>ZIP · 0.19 MiB · Z4–10</span></a><a href="../../maps/CH-obwalden.zip" download>Obwalden <span>ZIP · 0.20 MiB · Z4–10</span></a><a href="../../maps/CH-sankt-gallen.zip" download>Sankt Gallen <span>ZIP · 0.36 MiB · Z4–10</span></a><a href="../../maps/CH-schaffhausen.zip" download>Schaffhausen <span>ZIP · 0.25 MiB · Z4–10</span></a><a href="../../maps/CH-schwyz.zip" download>Schwyz <span>ZIP · 0.31 MiB · Z4–10</span></a><a href="../../maps/CH-solothurn.zip" download>Solothurn <span>ZIP · 0.20 MiB · Z4–10</span></a><a href="../../maps/CH-thurgau.zip" download>Thurgau <span>ZIP · 0.31 MiB · Z4–10</span></a><a href="../../maps/CH-ticino.zip" download>Ticino <span>ZIP · 0.30 MiB · Z4–10</span></a><a href="../../maps/CH-uri.zip" download>Uri <span>ZIP · 0.20 MiB · Z4–10</span></a><a href="../../maps/CH-valais.zip" download>Valais <span>ZIP · 0.35 MiB · Z4–10</span></a><a href="../../maps/CH-vaud.zip" download>Vaud <span>ZIP · 0.32 MiB · Z4–10</span></a><a href="../../maps/CH-zug.zip" download>Zug <span>ZIP · 0.25 MiB · Z4–10</span></a><a href="../../maps/CH-zurich.zip" download>Zürich <span>ZIP · 0.37 MiB · Z4–10</span></a></details><a href="../../maps/GB.zip" download>United Kingdom <span>ZIP · 5.74 MiB · Z4–10</span></a><details><summary>Regions · GB (4)</summary><a href="../../maps/GB-england.zip" download>England <span>ZIP · 3.97 MiB · Z4–10</span></a><a href="../../maps/GB-northern-ireland.zip" download>Northern Ireland <span>ZIP · 0.47 MiB · Z4–10</span></a><a href="../../maps/GB-scotland.zip" download>Scotland <span>ZIP · 1.39 MiB · Z4–10</span></a><a href="../../maps/GB-wales.zip" download>Wales <span>ZIP · 0.82 MiB · Z4–10</span></a></details></div>
+ <p class="credits"><a href="../../maps/manifest.json">Sizes, zoom levels and SHA-256</a> · <a href="../../maps/">Catalogue and credits</a></p>
+ <p class="credits"><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Town data adapted from <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p></div>
+ <div><h3>On your computer</h3><p>Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder to the root of the microSD card. Keep existing files unless you intend to replace them. Repeat with a new ZIP to update an atlas.</p><p>For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.</p><p>For custom maps use 256 × 256 PNG tiles licensed for offline storage. <code>/tiles/{z}/{x}/{y}.png</code></p>
+ <h3 id="wifi-maps">On the T-Deck</h3><p>Use a microSD card, password-protected Wi-Fi and the correct time. For your current position, open Tools → SD areas. For a different location, centre the map there and tap SD areas directly on the map. Open Maps / streets → Streets Z15. Check the displayed coordinates, choose a width of 2, 4 or 6 km and tap OK HTTPS. If Wi-Fi is starting, wait for the connection and tap OK HTTPS again.</p><p>The T-Deck requests missing tiles at zoom levels 11 to 15 from Oxed, up to 180 tiles. If the area exceeds the limit, select a smaller one. Existing files are kept. If you have set a PIN, keep the screen awake. Tap Stop to interrupt the download. Select the same area again to resume.</p><p>For a whole country, select it in Maps / streets and confirm with OK HTTPS. Country maps cover zoom levels 4 to 10. For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.</p><p>For street maps, the Oxed server (tiles.coalition.space) receives your IP address and the requested tile IDs. The T-Deck does not send your precise GPS position for this download. The tile IDs can reveal the area you are viewing.</p><p>Folders show zoom levels but cannot guarantee local coverage. Check your start and end points at several levels. Drag the map and tap Recenter for the best available detail at your position. The radar can locate known repeaters without tiles.</p></div>
+</section>
+<section id="questions"><h2>Practical questions</h2><div><details id="disponibilite" open><summary>Where can I download firmware 9.2?</summary><p>On the GitHub v9.2.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing.</p></details>
+<details><summary>How do I message someone without internet?</summary><p>Use a LoRa T-Deck and a MeshCore contact on a compatible profile. Messages can travel directly or through repeaters. Use the keyboard to write without a phone.</p></details>
+<details><summary>Do maps require GPS?</summary><p>You can browse maps stored on microSD without GPS. A GPS receiver with a valid fix lets you recenter and locate measurements.</p></details>
+<details><summary>Why do signal bars disappear?</summary><p>Bars fade as the reading ages. Missing bars do not mean every repeater is out of range. A name appears when the repeater can be identified.</p></details>
+<details><summary>Does Community work with Meshtastic?</summary><p>Community uses MeshCore. This edition excludes the private Duo bridge to Meshtastic, weather station feed and internal PIM updates.</p></details>
+<details><summary>Where do the images come from?</summary><p>The T-Deck Plus photo is from LILYGO. All eight screens were rendered from Community 9.1 code on the PIM LVGL test bench using sample data.</p></details>
+</div></section>
+<section id="feedback"><h2><a href="https://github.com/pimconsult/pim-mesh-community/issues">Report a software bug on GitHub</a></h2><div><p>When reporting an issue, include the model, version, steps and result. Keep keys, conversations and GPS coordinates private.</p></div></section>
+</main>
+<footer><span>PIM Consult SRL · Belgium</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Back to top</a></footer>
+</body></html>

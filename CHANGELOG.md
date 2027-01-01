@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Accueil · De la découverte au premier message
+
+Avant, les liens de communauté menaient à des réglages et la page mêlait installation, cartes et répéteur. Le nouveau parcours explique comment trouver un groupe indépendant sans matériel, demander un essai à un membre, choisir une radio et confirmer une réponse. Les outils et cartes du T-Deck ont leur propre page dans chaque langue. Les anciens liens et écrans partagés mènent à cette page. Le guide place le premier message avant la sortie. Les contacts d’assistance PIM ont été retirés des parcours et des PDF, les signalements GitHub sont réservés aux bugs logiciels. Aucun changement de firmware.
+
 ## Accueil · Découvrir le réseau MeshCore
 
 Avant, la démo du T-Deck et le firmware du répéteur se suivaient sans expliquer le rôle de chaque appareil. Les quatre accueils présentent désormais un échange radio sur le terrain, la liaison directe et le relais facultatif. Le visiteur peut trouver un réseau local, envoyer un premier message ou préparer son T-Deck. Le SenseCAP Solar Node P1-Pro et ses liens matériel ont leur propre rubrique. Les liens partagés vers les écrans ouvrent directement la démo. Les aperçus de partage de l’accueil reprennent la scène de terrain. Les guides, fichiers radio et firmwares restent inchangés.

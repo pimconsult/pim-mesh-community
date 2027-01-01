@@ -4,13 +4,13 @@
 
 Vous utilisez un **SenseCAP Solar Node P1-Pro** ? [Téléchargez la RC6 en UF2 sans compiler](https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2) et consultez le [guide illustré du répéteur](https://pimconsult.github.io/pim-mesh-community/sensecap/). Les fichiers du T-Deck et du répéteur sont incompatibles.
 
-**[PIM Consult](https://pim-consult.be/) · Belgique** &nbsp; / &nbsp; [Nos logiciels](https://pim-consult.be/#plateforme) &nbsp; / &nbsp; [L’équipe](https://pim-consult.be/#equipe) &nbsp; / &nbsp; [Contacter PIM](https://pim-consult.be/#contact)
+[Débuter sans matériel et trouver un groupe indépendant](https://pimconsult.github.io/pim-mesh-community/#community)
 
 PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio LoRa**. Il associe la messagerie [MeshCore](https://github.com/meshcore-dev/MeshCore), des cartes hors ligne sur microSD et un test de réception GPS dans les deux sens. La messagerie fonctionne sans téléphone et sans réseau mobile lorsqu’un correspondant est joignable.
 
 [![PIM Mesh Community sur la photo du T-Deck Plus de LILYGO](apercu.png)](https://pimconsult.github.io/pim-mesh-community/)
 
-**[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain illustré](https://pimconsult.github.io/pim-mesh-community/guide/) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
+**[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/t-deck/#demo)** · [Guide terrain illustré](https://pimconsult.github.io/pim-mesh-community/guide/) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
 ## [Télécharger Community 9.2 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0)
 
@@ -22,9 +22,9 @@ La distribution inclut les licences et le kit de réédition des liens pour Ardu
 
 Au premier démarrage, sélectionnez le pays et le réseau de vos correspondants. En dehors des zones reconnues par Auto GPS, vérifiez le profil manuellement. Téléchargez les cartes indépendamment du firmware et complétez les tuiles manquantes en Wi-Fi avec le T-Deck.
 
-- [Cartes détaillées OSM Bright jusqu’au zoom 15](https://pimconsult.github.io/pim-mesh-community/?lang=fr#streets) · Sur le T-Deck, ouvrez **Outils → Zones SD → Pays / rues → Rues Z15**. Vérifiez le centre, choisissez une largeur de 2, 4 ou 6 km et confirmez avec **OK HTTPS**. Oxed reçoit les références des tuiles demandées, qui peuvent révéler la zone consultée. Le T-Deck complète les zooms 11 à 15. Les pays entiers restent aux zooms 4 à 10 en Wi-Fi. Le ZIP pour microSD reste disponible sur ordinateur.
-- [Cartes hors ligne par pays et par région](https://pimconsult.github.io/pim-mesh-community/?lang=fr#atlas)
-- [Communautés, profils radio et exemples de listes sur microSD](https://pimconsult.github.io/pim-mesh-community/?lang=fr#radio)
+- [Cartes détaillées OSM Bright jusqu’au zoom 15](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#streets) · Sur le T-Deck, ouvrez **Outils → Zones SD → Pays / rues → Rues Z15**. Vérifiez le centre, choisissez une largeur de 2, 4 ou 6 km et confirmez avec **OK HTTPS**. Oxed reçoit les références des tuiles demandées, qui peuvent révéler la zone consultée. Le T-Deck complète les zooms 11 à 15. Les pays entiers restent aux zooms 4 à 10 en Wi-Fi. Le ZIP pour microSD reste disponible sur ordinateur.
+- [Cartes hors ligne par pays et par région](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#atlas)
+- [Communautés, profils radio et exemples de listes sur microSD](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#radio)
 
 | Langue | Guide terrain | Installation |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ Vous entendez un relais depuis un sentier. Cela suffit-il pour qu’il reçoive 
 
 ### Les menus de Community 9.1
 
-Dans la [galerie interactive](https://pimconsult.github.io/pim-mesh-community/#demo), sélectionnez un menu pour l’afficher sur la [photo officielle du T-Deck Plus de LILYGO](https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/).
+Dans la [galerie interactive](https://pimconsult.github.io/pim-mesh-community/t-deck/#demo), sélectionnez un menu pour l’afficher sur la [photo officielle du T-Deck Plus de LILYGO](https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/).
 
 | Accueil | Accès rapide | Outils |
 | --- | --- | --- |
@@ -76,12 +76,10 @@ Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à p
 
 ## Utiliser ce dépôt
 
-Ouvrez [la page publique](https://pimconsult.github.io/pim-mesh-community/) ou téléchargez les fichiers du site et ouvrez `index.html`. Les menus sont inclus dans le dépôt. La photo du T-Deck Plus est chargée depuis la documentation LILYGO si une connexion est disponible. Aucune installation sur le T-Deck n’est nécessaire.
+Ouvrez [la démo du T-Deck](https://pimconsult.github.io/pim-mesh-community/t-deck/) ou téléchargez les fichiers du site et ouvrez `t-deck/index.html`. La photo et les menus sont inclus dans le dépôt. Aucune installation sur le T-Deck n’est nécessaire.
 
-Pour signaler un problème, précisez le modèle, la version, les étapes, le résultat attendu et le résultat observé. Masquez vos identifiants, clés, messages privés et coordonnées GPS. [Contacter PIM](https://pim-consult.be/#contact).
+Pour signaler un bug logiciel, précisez le modèle, la version, les étapes, le résultat attendu et le résultat observé. Masquez vos identifiants, clés, messages privés et coordonnées GPS. [Signaler un bug logiciel sur GitHub](https://github.com/pimconsult/pim-mesh-community/issues).
 
 ## À propos de PIM
 
-[PIM Consult](https://pim-consult.be/) est un intégrateur et consultant drone basé à Nivelles, en Belgique. PIM développe l’interface et les outils de terrain de PIM Mesh à partir de [MeshCore](https://github.com/meshcore-dev/MeshCore). Merci à Scott Powell et aux contributeurs de MeshCore pour le projet d’origine.
-
-[Découvrir PIM](https://pim-consult.be/) · [Logiciels PIM](https://pim-consult.be/#plateforme) · [L’équipe](https://pim-consult.be/#equipe) · [Parler de votre projet](https://pim-consult.be/#contact)
+PIM développe l’interface et les outils de terrain de PIM Mesh à partir de [MeshCore](https://github.com/meshcore-dev/MeshCore). Merci à Scott Powell et aux contributeurs de MeshCore pour le projet d’origine.

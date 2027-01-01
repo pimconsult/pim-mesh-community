@@ -118,4 +118,4 @@ Testen Sie zuerst im Nahbereich. Ohne GPS-Position fehlen Koordinaten. Notieren 
 
 Nennen Sie Version, Schritte und Ergebnis. Teilen Sie keine Schlüssel, Kopplungscodes oder privaten Gespräche.
 
-[Kontakt mit PIM](https://pim-consult.be/#contact)
+[MeshCore-Gruppen](https://pimconsult.github.io/pim-mesh-community/de/#community) · [Softwarefehler auf GitHub melden](https://github.com/pimconsult/pim-mesh-community/issues)

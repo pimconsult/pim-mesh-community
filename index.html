@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PIM Mesh Community · MeshCore sans réseau mobile</title>
-<meta name="description" content="Trouvez un réseau MeshCore local, envoyez votre premier message par radio et découvrez le logiciel gratuit pour T-Deck et le répéteur SenseCAP P1-Pro.">
+<meta name="description" content="Trouver un groupe MeshCore, essayer une radio sans achat préalable et vérifier votre premier échange de messages avec un autre utilisateur.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/">
 <link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_BE">
 <meta property="og:title" content="PIM Mesh Community · MeshCore sans réseau mobile">
-<meta property="og:description" content="Trouvez un réseau MeshCore local, envoyez votre premier message par radio et découvrez le logiciel gratuit pour T-Deck et le répéteur SenseCAP P1-Pro.">
+<meta property="og:description" content="Trouver un groupe MeshCore, essayer une radio sans achat préalable et vérifier votre premier échange de messages avec un autre utilisateur.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/community.png">
 <meta property="og:image:alt" content="Deux randonneurs communiquent par radio grâce à un relais sur la colline entre eux.">
@@ -35,260 +35,73 @@
       "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
-      "name": "PIM Mesh Community",
-      "softwareVersion": "9.2",
-      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0",
-      "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
-      "applicationCategory": "CommunicationApplication",
-      "author": {
-        "@id": "https://pim-consult.be/#pim"
-      },
-      "inLanguage": [
-        "fr",
-        "nl",
-        "en",
-        "de"
-      ],
-      "url": "https://pimconsult.github.io/pim-mesh-community/",
-      "description": "PIM Mesh Community est un firmware MeshCore pour LILYGO T-Deck et T-Deck Plus. Envoyez des messages par radio LoRa, consultez vos cartes hors ligne et testez la liaison avec un relais pendant votre marche.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/preview92.png",
-      "softwareHelp": {
-        "@id": "https://pimconsult.github.io/pim-mesh-community/guide/"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "fr",
+      "@type": "WebPage",
       "name": "PIM Mesh Community · MeshCore sans réseau mobile",
       "url": "https://pimconsult.github.io/pim-mesh-community/",
+      "inLanguage": "fr",
+      "description": "Trouver un groupe MeshCore, essayer une radio sans achat préalable et vérifier votre premier échange de messages avec un autre utilisateur.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/community.png",
       "publisher": {
         "@id": "https://pim-consult.be/#pim"
       },
-      "about": {
-        "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Où télécharger le firmware 9.2 ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dans la publication GitHub v9.2.0, choisissez le ZIP de PIM Mesh Community pour T-Deck 16 Mio et sa somme SHA-256. Les archives de code automatiques ne contiennent pas le firmware. Sauvegardez votre appareil avant toute écriture."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Comment envoyer un message sans Internet ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Utilisez un T-Deck LoRa et un correspondant MeshCore au profil compatible. Le message peut passer directement ou par des relais. Le clavier suffit pour écrire sans téléphone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Faut-il un GPS pour lire une carte ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vous pouvez parcourir les cartes sur microSD sans GPS. Un récepteur GPS et une position valide permettent de vous recentrer et de localiser les mesures."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Pourquoi les barres disparaissent-elles ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Les barres s’effacent quand la mesure vieillit. Leur absence ne signifie pas que tous les relais sont hors de portée. Le nom apparaît si le relais est identifiable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Community fonctionne-t-il sur Meshtastic ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Community utilise MeshCore. Le pont Duo vers Meshtastic, la météo de station et les mises à jour internes de PIM sont exclus de cette édition."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "D’où viennent les visuels ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La photo du T-Deck Plus vient de LILYGO. Les huit captures sont rendues par le code de Community 9.1 sur le banc LVGL de PIM, avec des données de démonstration."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quel firmware choisir pour le répéteur SenseCAP Solar Node P1-Pro ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La bêta RC6 de PIM Mesh équipe le répéteur solaire 868 MHz. Consultez les voyants et préparez le fichier UF2 à copier par USB-C. Ce fichier est incompatible avec le T-Deck."
-          }
-        }
+      "relatedLink": [
+        "https://pimconsult.github.io/pim-mesh-community/t-deck/",
+        "https://pimconsult.github.io/pim-mesh-community/guide/",
+        "https://pimconsult.github.io/pim-mesh-community/sensecap/"
       ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
-      "name": "PIM Mesh RC6",
-      "softwareVersion": "1.19.0-pim1rc6",
-      "operatingSystem": "MeshCore Repeater",
-      "availableOnDevice": "SenseCAP Solar Node P1-Pro 868 MHz",
-      "applicationCategory": "CommunicationApplication",
-      "url": "https://pimconsult.github.io/pim-mesh-community/sensecap/",
-      "downloadUrl": "https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2",
-      "description": "La bêta RC6 de PIM Mesh équipe le répéteur solaire 868 MHz. Consultez les voyants et préparez le fichier UF2 à copier par USB-C. Ce fichier est incompatible avec le T-Deck.",
-      "author": {
-        "@id": "https://pim-consult.be/#pim"
-      }
     }
   ]
 }
 </script>
 <script defer src="lang.js"></script>
-<script defer src="demo.js"></script>
+<script defer src="start.js"></script>
 <link rel="stylesheet" href="field.css">
-<link rel="stylesheet" href="streets.css">
-<script src="streets.js" defer></script>
 <link rel="stylesheet" href="home.css">
 </head>
-<body class="home">
+<body class="home beginner">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header>
- <a class="brand" href="https://pim-consult.be/"><img src="pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
- <nav aria-label="Navigation principale">
-  <a href="#community">Communauté</a><a href="#demo">T-Deck</a><a href="#repeater" aria-label="Répéteur SenseCAP Solar Node P1-Pro · RC6 bêta" title="Répéteur SenseCAP Solar Node P1-Pro · RC6 bêta">Répéteur</a><a href="guide/">Guide terrain</a><a href="#streets">Cartes</a>
- </nav>
+ <a class="brand" href="#contenu"><img src="pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
+ <nav aria-label="Navigation principale"><a href="#community">Premiers pas</a><a href="t-deck/">T-Deck</a><a href="guide/">Guide terrain</a><a href="sensecap/">Répéteur P1-Pro</a></nav>
  <nav class="langs" aria-label="Langue"><a href="./?lang=fr" lang="fr" hreflang="fr" aria-current="page" aria-label="Français" title="Français">FR</a><a href="nl/?lang=nl" lang="nl" hreflang="nl" aria-label="Nederlands" title="Nederlands">NL</a><a href="en/?lang=en" lang="en" hreflang="en" aria-label="English" title="English">EN</a><a href="de/?lang=de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav>
 </header>
+
 <main id="contenu">
 <section class="landscape" aria-labelledby="welcome">
  <div><p class="identity">PIM Mesh Community</p>
  <h1 id="welcome">Gardez le contact sans réseau mobile.</h1>
- <p>En randonnée ou dans votre quartier, échangez des messages par radio avec MeshCore, sans Internet. PIM propose un logiciel gratuit et un guide pour faire un premier essai à deux.</p>
- <div class="actions"><a class="cta" href="#community"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Trouver un réseau local</a><a href="#liaison">Comment ça marche ?</a></div></div>
+ <p>MeshCore permet d’échanger des messages par radio, même sans Internet. Vous pouvez déjà rencontrer la communauté en ligne, avant d’avoir une radio.</p>
+ <div class="actions"><a class="cta" href="#community"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Je n’ai pas de radio</a><a href="#message">J’ai déjà une radio</a></div></div>
  <img src="community.svg" width="760" height="550" alt="Deux randonneurs communiquent par radio grâce à un relais sur la colline entre eux." fetchpriority="high">
 </section>
-<section id="liaison">
- <h2>Comment circule un message ?</h2>
- <div><svg aria-hidden="true" viewBox="0 0 232 78" width="232" height="78" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
- <rect x="3" y="33" width="26" height="38" rx="4" fill="#eff8f6"/><path d="M9 33V21m0 20h14v11H9zM9 59h14M9 64h14"/><g transform="translate(232 0) scale(-1 1)"><rect x="3" y="33" width="26" height="38" rx="4" fill="#eff8f6"/><path d="M9 33V21m0 20h14v11H9zM9 59h14M9 64h14"/></g>
- 
- <path d="M28 34h176" stroke="#14877c" stroke-dasharray="3 7"/>
- <g transform="translate(104 24)"><rect width="25" height="19" rx="3" fill="#fcd488"/><path d="M2 3l10 8L23 3"/></g>
- </svg><h3>En direct</h3><p>Deux personnes à portée radio peuvent échanger des messages sur le même canal MeshCore avec des réglages compatibles. Chacun utilise sa propre radio.</p><a href="guide/#message">Envoyer mon premier message<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
- <div><svg aria-hidden="true" viewBox="0 0 232 78" width="232" height="78" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
- <rect x="3" y="33" width="26" height="38" rx="4" fill="#eff8f6"/><path d="M9 33V21m0 20h14v11H9zM9 59h14M9 64h14"/><g transform="translate(232 0) scale(-1 1)"><rect x="3" y="33" width="26" height="38" rx="4" fill="#eff8f6"/><path d="M9 33V21m0 20h14v11H9zM9 59h14M9 64h14"/></g>
- <path d="M33 72q46 0 61-12t44 0q24 12 61 12" fill="#cae9dd" stroke="none"/><path d="M106 57l10-39 10 39m-16-12h12l-9-11h6l-9 11m-5-41a15 15 0 0 0 0 20m22 0a15 15 0 0 0 0-20"/><circle cx="116" cy="14" r="4" fill="#f3a156"/>
- <path d="M23 23L91 14M141 14l68 9" stroke="#14877c" stroke-dasharray="3 7"/>
- <g transform="translate(51 9)"><rect width="25" height="19" rx="3" fill="#fcd488"/><path d="M2 3l10 8L23 3"/></g>
- </svg><h3>Par un répéteur</h3><p>Si le relief ou la distance empêche la liaison directe, un répéteur bien placé peut retransmettre le message. Vous pouvez utiliser les relais du réseau local sans en installer un.</p><a href="#repeater">Étendre la couverture avec un relais<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+<div id="liaison" class="path">
+<section class="stage" id="community">
+ <div><h2>Trouver quelqu’un près de chez moi</h2><p>Commencez sur Internet. Choisissez un groupe, indiquez seulement votre ville ou votre région et convenez d’un essai avec un membre équipé.</p>
+ <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/fr/community/">Groupes locaux en Europe</a><a rel="noopener noreferrer" target="_blank" href="https://facebook.com/groups/meshcore">Groupe Facebook MeshCore</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore.gg/">Discord MeshCore</a></div>
+ <p class="hint">Facebook et Discord peuvent demander un compte. Si personne ne répond, cherchez un autre groupe de votre région.</p><details class="belgium" open><summary>Bruxelles et Wallonie · Forum Meshpot (FR)</summary><p>Sur le forum Meshpot, ouvrez « S’inscrire » puis « Je n’ai pas de pubkey » si vous n’avez pas de radio. Une fois connecté, publiez votre demande dans « Rejoindre ».</p><div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://meshpot.be/bbs/f/rejoindre">Forum Meshpot</a><a rel="noopener noreferrer" target="_blank" href="https://meshpot.be/bbs/register">S’inscrire</a></div></details></div>
+ <aside><h3>Exemple à publier dans le groupe</h3><blockquote id="sample">Bonjour, je débute près de [ville]. Est-ce que quelqu’un pourrait me montrer un échange MeshCore avant que je m’équipe ? Quelle radio et quel canal utilisez-vous ici ?</blockquote>
+ <button type="button" id="copy" hidden data-ok="Texte copié" data-error="Sélectionnez le texte pour le copier.">Copier le texte</button><span id="copied" role="status"></span></aside>
+ <a class="next" href="#equipment">Essayer une radio</a>
 </section>
-<section id="community">
- <div><h2>Rejoindre la communauté</h2><p>Choisissez votre région pour consulter les réglages du groupe local. Convenez ensuite d’un essai à proximité avec un autre membre.</p><div class="actions"><a href="#demo">Utiliser un T-Deck</a><a href="#radio">Voir les réglages radio</a><a href="guide/#message">Envoyer mon premier message</a></div></div>
- <ul class="netlinks"><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgique · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Pays-Bas · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">France métropolitaine · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Allemagne (Rhénanie) · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Suisse · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Angleterre (Essex) · Essex MeshCore</a></li></ul>
+<section class="stage" id="equipment">
+ <div><h2>Essayer une radio</h2><p>Pour un essai à deux, chacun utilise une radio MeshCore. Si le groupe peut vous en prêter une déjà configurée, passez directement au premier message. Le téléphone seul ne transmet pas par radio LoRa.</p><p>Avant tout achat, vérifiez avec le groupe la bande de fréquences utilisée localement et choisissez une antenne adaptée.</p></div>
+ <div class="choices"><h3>Avec mon téléphone</h3><p>Choisissez une radio LoRa déjà équipée de MeshCore Companion Bluetooth. Installez l’application MeshCore et connectez la radio depuis l’application.</p>
+ <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android">Android</a><a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/meshcore/id6742354151">iPhone</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/fr/get-started/">Configurer une radio Bluetooth</a></div>
+ <h3>Sans téléphone</h3><p>Un appareil MeshCore avec clavier et écran, comme le LILYGO T-Deck Plus, fonctionne sans téléphone. Si votre T-Deck est déjà configuré pour MeshCore, gardez son logiciel pour le test.</p><div class="outlets"><a href="t-deck/#version">Vérifier la compatibilité avec PIM Mesh</a></div></div>
+ <a class="next" href="#message">Envoyer mon premier message</a>
 </section>
-<div class="hero" id="demo">
- <div class="intro">
-  <h2>Utiliser un T-Deck</h2><p>PIM Mesh Community 9.2 est un logiciel gratuit pour les radios LILYGO T-Deck et T-Deck Plus. Écrivez au clavier, consultez vos cartes hors ligne et testez la portée du réseau en marchant.</p>
-  <div class="actions"><a class="cta" href="#version">Installer PIM Mesh<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
-  <div id="guide"><strong>Déjà installé ?</strong> <a href="guide/">Ouvrir le guide terrain</a><nav class="jump" aria-label="Guide terrain"><a href="guide/#check">Avant le départ</a><a href="guide/#message">Premier message</a><a href="guide/#gps">Sortie GPS</a><a href="guide/#help">Dépannage</a><a href="#streets">Cartes hors ligne</a><a href="guide/PIM-Mesh-9.2-FR.pdf">Guide PDF</a></nav></div>
- </div>
- <figure>
-  <div class="device">
-   <img class="photo" src="apercu.png" loading="lazy" alt="Photo officielle du T-Deck Plus par LILYGO" width="1200" height="630">
-   <a class="zoom" href="home.png"><img id="display" src="home.png" alt="Accueil · PIM Mesh Community 9.1" width="320" height="240"></a>
-  </div>
-  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Photo officielle du T-Deck Plus par LILYGO</a><br><a href="#ecrans">Voir tous les écrans · 9.1</a></figcaption>
- </figure>
- <div class="picker">
-  <strong>Afficher un menu sur le T-Deck Plus</strong>
-  <div class="steps" role="group" aria-label="Afficher un menu sur le T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="home" data-alt="Accueil · PIM Mesh Community 9.1">Accueil</button>
-<button type="button" aria-pressed="false" data-screen="start91" data-alt="Nom de l’appareil · PIM Mesh Community 9.1">Nom de l’appareil</button>
-<button type="button" aria-pressed="false" data-screen="radio91" data-alt="Profil radio · PIM Mesh Community 9.1">Profil radio</button>
-<button type="button" aria-pressed="false" data-screen="quick" data-alt="Accès rapide · PIM Mesh Community 9.1">Accès rapide</button>
-<button type="button" aria-pressed="false" data-screen="outils" data-alt="Outils · PIM Mesh Community 9.1">Outils</button>
-<button type="button" aria-pressed="false" data-screen="trip" data-alt="Sortie GPS · PIM Mesh Community 9.1">Sortie GPS</button>
-<button type="button" aria-pressed="false" data-screen="profiles" data-alt="Profils d’usage · PIM Mesh Community 9.1">Profils d’usage</button>
-<button type="button" aria-pressed="false" data-screen="settings" data-alt="Réglages · PIM Mesh Community 9.1">Réglages</button></div>
-  <span id="report" class="sr" aria-live="polite"></span>
-
- </div>
+<section class="stage" id="message">
+ <div><h2>Envoyer mon premier message</h2><p>Retrouvez votre correspondant à proximité, antennes adaptées en place et batteries chargées. Aucun répéteur, GPS ou fond de carte n’est nécessaire pour cet essai direct.</p><ol><li>Choisissez sur les deux appareils le même profil radio (les réglages de transmission), puis le même canal de discussion. Demandez au groupe quel canal utiliser pour les essais.</li><li>Dans l’application ou dans Messages sur le T-Deck, ouvrez ce canal. Envoyez un texte court sans adresse, numéro ni coordonnées GPS.</li><li>Demandez une réponse qui reprend votre mot de test. L’indication d’envoi seule ne confirme pas que la personne a reçu le message.</li></ol>
+ <details><summary>Réglages de référence par région</summary><ul class="netlinks"><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgique · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Pays-Bas · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">France métropolitaine · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Allemagne (Rhénanie) · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Suisse · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Angleterre (Essex) · Essex MeshCore</a></li></ul></details></div>
+ <div><aside class="talk"><h3>Exemple d’échange sur la radio</h3><p>Bonjour, test Pinson. Tu me reçois ?</p><p>Oui, bien reçu « Pinson » !</p><strong>Vous avez reçu la réponse ? Votre premier échange est réussi.</strong></aside>
+ <details><summary>Pas de réponse ?</summary><p>Vérifiez que l’autre personne écoute au même moment. Rapprochez-vous, comparez le profil, le canal et ses réglages sur les deux appareils, puis réessayez. En cas de doute, demandez au groupe local.</p><a href="#community">Retour aux groupes</a></details></div>
+</section>
 </div>
-<section id="version">
- <div><h2>Préparer mon T-Deck</h2><img loading="lazy" src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Choix du pseudo, banc LVGL 9.1"><p>Community utilise MeshCore. Le pont Duo vers Meshtastic, la météo de station et les mises à jour internes de PIM sont exclus de cette édition.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Essais et limites (FR)</a></p></div>
- <ol>
-  <li><h3>Vérifier mon modèle</h3><p>Pour LILYGO T-Deck ou T-Deck Plus avec ESP32-S3, 16 Mio de flash, 8 Mio de PSRAM et SX1262. Vérifiez la révision exacte. Ne pas installer sur Pro ou Max.</p><details class="hardware"><summary>Repères pour choisir le matériel</summary><p>Vérifiez la variante radio, le modèle et la mémoire avant de choisir. Les résultats de recherche peuvent inclure des appareils incompatibles.</p><p><strong>LILYGO T-Deck Plus</strong><br><a href="https://lilygo.cc/products/t-deck-plus-1">LILYGO</a> · <a href="https://www.amazon.fr/s?k=LILYGO+T-Deck+Plus+868+MHz">Rechercher sur Amazon.fr</a></p></details></li>
-  <li><h3>Sauvegarder et installer</h3><div class="warning"><p>L’image d’usine remplace les 16 Mio de mémoire interne. Identité radio, contacts, conversations, jumelages, réglages et anciens logiciels seront effacés. Pour revenir en arrière, il vous faut votre propre sauvegarde vérifiée.</p></div><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/INSTALLATION.md">Installation et restauration</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0">Firmware et SHA-256 sur GitHub</a></p></li>
-  <li><h3>Configurer la radio</h3><p>Le nom est visible dans les annonces et les messages de canal. Gardez le nom proposé ou choisissez un pseudo court comme Lynx-27. Évitez les noms complets, adresses ou numéros de téléphone. Ce nom ne prouve pas l’identité de votre correspondant.</p><p>Le GPS et le partage de position se règlent séparément. Le partage est désactivé par défaut au premier démarrage.</p><div class="actions"><a href="#radio">Choisir mon réseau</a><a href="guide/#message">Envoyer mon premier message</a></div></li>
- </ol>
+<section id="after"><h2>Et après le premier échange ?</h2>
+ <div><h3>J’utilise un T-Deck</h3><p>Retrouvez le logiciel PIM Mesh, les réglages, les cartes hors ligne et le guide de sortie.</p><div class="outlets"><a href="t-deck/">PIM Mesh 9.2</a><a href="guide/">Guide terrain</a></div></div>
+ <div id="repeater"><h3>Je veux étendre le réseau</h3><p>Un répéteur retransmet les messages au-delà de la liaison directe. Les relais de la communauté peuvent déjà suffire.</p><div class="outlets"><a href="sensecap/">Répéteur SenseCAP Solar Node P1-Pro · RC6 bêta</a></div></div>
 </section>
-<section id="radio">
- <div><h2>Pays et réseaux MeshCore</h2><img src="radio91.png" alt="Pays et réseaux MeshCore · 9.1" width="320" height="240" style="width:min(100%,320px);height:auto;margin:1.1rem 0"><p><a href="#community">Trouver un réseau local</a></p></div>
- <div><h3>Premier démarrage</h3><p>À la première configuration, choisissez Pays / réseau. Plus tard, ouvrez Réglages → Profil radio. Parcourez les pages, sélectionnez le réseau de vos correspondants, puis validez. Le choix de la langue ou d’une carte ne règle pas la radio.</p><p><a href="guide/#message">Envoyer mon premier message</a></p><p>Le choix du pays ou du réseau est obligatoire à la dernière étape. Activez le GPS si vous souhaitez utiliser Auto GPS.</p><p>Auto GPS couvre la Belgique, la France, le Luxembourg et les Pays-Bas. En France, vérifiez aussi les profils Hauts-de-France, Côte d’Opale et Bretagne. Près d’une frontière, en cas d’avertissement ou hors zone, vérifiez le réseau manuellement. Choisissez manuellement l’Allemagne, la Suisse ou la Grande-Bretagne.</p><p>Le GPS repère une zone géographique. Plusieurs réseaux peuvent y coexister. Avant d’émettre, comparez les paramètres avec ceux du groupe local et vérifiez les règles en vigueur et la bande de votre matériel. Nos essais ne couvrent pas les liaisons dans chaque pays.</p>
- <h3>Mettre les profils à jour sur microSD</h3><p>Téléchargez un exemple, placez profiles.txt à la racine de la microSD puis ouvrez Réglages → Profil radio → SD. Vérifiez le réseau proposé et validez votre choix. Le fichier ajoute des choix autorisés, sans modifier le firmware.</p><p><a href="profiles/CH/profiles.txt" download="profiles.txt">Suisse ↓</a> · <a href="profiles/GB/profiles.txt" download="profiles.txt">Grande-Bretagne ↓</a></p><p>SD remplace la liste supplémentaire enregistrée. Le réseau actif ne change que lorsque vous choisissez un profil et validez.</p><p>Sauvegardez l’ancien fichier avant de le remplacer. Utilisez du texte UTF-8 sans BOM. Après la première ligne, indiquez un à quatre codes distincts de la liste, un par ligne. N’ajoutez ni clé ni fréquence.</p>
- <p><code>PIM91,1</code></p><p><code>ch-fr</code> <code>ch-de</code> <code>ch-it</code> <code>gb-est</code> <code>gb-sco</code> <code>gb-eng</code></p></div>
-</section>
-<section id="repeater">
- <img loading="lazy" src="sensecap/panel.png" width="1399" height="1050" alt="SenseCAP Solar Node P1-Pro">
- <div><h2>Étendre la couverture du réseau</h2><p>Pour aider deux groupes à communiquer, placez le répéteur à un endroit qui reçoit les signaux des deux groupes. Il relaie les messages automatiquement.</p><h3>Répéteur SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6 bêta</h3><p>La bêta RC6 de PIM Mesh équipe le répéteur solaire 868 MHz. Consultez les voyants et préparez le fichier UF2 à copier par USB-C. Ce fichier est incompatible avec le T-Deck.</p><div class="actions"><a class="replink" href="sensecap/" hreflang="fr">Guide du répéteur</a><a href="sensecap/#uf2" hreflang="fr">Préparer l’UF2</a></div><details class="hardware"><summary>Repères pour choisir le matériel</summary><p><strong>SenseCAP Solar Node P1-Pro · MeshCore</strong><br><a href="https://www.seeedstudio.com/SenseCAP-Solar-Node-P1-Pro-for-Meshcore-p-6741.html">Seeed Studio</a> · <a href="https://www.amazon.fr/s?k=SenseCAP+Solar+Node+P1-Pro+MeshCore">Rechercher sur Amazon.fr</a></p></details></div>
-</section>
-<section id="streets">
- <div><h2>Cartes de rues · Zoom 15</h2><p>Complétez la carte régionale avec les rues et les bâtiments disponibles dans OpenStreetMap. Choisissez une ville ou saisissez deux coordonnées décimales.</p>
- <p><a href="#wifi-maps">Depuis le T-Deck · Wi-Fi Z11–15</a></p>
- <form hidden id="local-atlas" data-invalid="Vérifiez les coordonnées ou réduisez la zone." data-error="Téléchargement interrompu. Réessayez ou utilisez Oxed." data-cancel="Annulé">
- <fieldset><label>Lieu<select name="city"><option value="50.56 4.69">Gembloux</option><option value="50.597 4.327">Nivelles</option><option value="50.846 4.352">Bruxelles / Brussel</option><option value="49.6116 6.1319">Luxembourg</option><option value="52.373 4.893">Amsterdam</option><option value="48.857 2.352">Paris</option><option value="52.52 13.405">Berlin</option><option value="46.948 7.447">Bern</option><option value="51.508 -0.128">London</option><option value="">Autres coordonnées</option></select></label>
- <div class="pair"><label>Latitude<input name="lat" value="50.56" maxlength="16" required></label>
- <label>Longitude<input name="lon" value="4.69" maxlength="16" required></label></div>
- <label>Largeur approximative du carré<select name="width"><option value="2">2 km</option><option value="4" selected>4 km</option><option value="6">6 km</option></select></label>
- <button type="submit">Préparer le ZIP</button></fieldset>
- <button type="button" hidden>Annuler</button><output aria-live="polite"></output><a hidden download>Télécharger le ZIP</a>
- </form>
- <p class="credits">Les tuiles sont demandées à Oxed uniquement à votre demande. Le fournisseur reçoit les références de la zone. Le ZIP est créé dans votre navigateur.</p>
- <p class="credits"><a href="https://download.tiles.coalition.space/">Choisir une zone sur Oxed</a> · OSM Bright · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a></p>
- <p><a href="#atlas">Cartes régionales légères · Zooms 4 à 10</a></p></div>
- <div><h3>Pays entier · Zooms 0 à 15</h3><p>Ces ZIP externes OSM Bright sont volumineux. Téléchargez-les sur ordinateur et vérifiez l’espace disponible après extraction. Pour le Luxembourg ou une autre zone, utilisez le sélecteur local.</p>
- <div class="packs"><a href="https://bundle.tiles.coalition.space/bundles/belgium/belgium-osm-bright-z0-z15-20270101.zip">Belgique <span>ZIP · 1,09 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/netherlands/netherlands-osm-bright-z0-z15-20270101.zip">Pays-Bas <span>ZIP · 1,39 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/france/france-osm-bright-z0-z15-20270101.zip">France <span>ZIP · 10,90 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/germany/germany-osm-bright-z0-z15-20270101.zip">Allemagne <span>ZIP · 9,48 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/switzerland/switzerland-osm-bright-z0-z15-20270101.zip">Suisse <span>ZIP · 1,03 GB</span></a><a href="https://bundle.tiles.coalition.space/bundles/united-kingdom/united-kingdom-osm-bright-z0-z15-20270101.zip">Royaume-Uni <span>ZIP · 5,23 GB</span></a></div>
- <p class="credits"><a href="https://download.tiles.coalition.space/bundles/">Catalogue Oxed actualisé</a> · 2027-01-01</p>
- <h3>microSD</h3><p>Sauvegardez la microSD. Pour un pays, extrayez les dossiers numériques du ZIP dans /tiles. Pour une zone, fusionnez le dossier tiles avec celui de la carte. Gardez les fichiers existants. Exemple <code>/tiles/15/16810/11031.png</code>.</p>
- <p>Sur ordinateur, préparez un ZIP local aux zooms 11 à 15 ou téléchargez un pays complet au format ZIP. Le fichier PMTiles seul ne convient pas. Le dossier /pimmap est prioritaire sur /tiles.</p><p>En Wi-Fi sur le T-Deck, la 9.2 permet de préparer une zone de 2, 4 ou 6 km autour du centre de la carte. Pour les rues, choisissez Rues Z15. Les cartes de pays restent disponibles aux zooms 4 à 10.</p></div>
-</section>
-<section id="atlas">
- <div><h2>Cartes hors ligne par pays</h2><p><a href="#streets">Cartes de rues · Zoom 15</a></p><p>Téléchargez un ZIP pour préparer la microSD sur ordinateur. Ces cartes servent à l’orientation régionale. Elles ne calculent pas d’itinéraires et ne détaillent pas les rues.</p>
- <div class="packs"><a href="maps/BE.zip" download>Belgique <span>ZIP · 1,68 MiB · Z4–10</span></a><details><summary>Régions · BE (3)</summary><a href="maps/BE-bruxelles-brussel.zip" download>Bruxelles-Brussel <span>ZIP · 0,19 MiB · Z4–10</span></a><a href="maps/BE-vlaanderen.zip" download>Vlaanderen <span>ZIP · 1,31 MiB · Z4–10</span></a><a href="maps/BE-wallonie.zip" download>Wallonie <span>ZIP · 1,21 MiB · Z4–10</span></a></details><a href="maps/NL.zip" download>Pays-Bas <span>ZIP · 1,77 MiB · Z4–10</span></a><details><summary>Régions · NL (12)</summary><a href="maps/NL-drenthe.zip" download>Drenthe <span>ZIP · 0,30 MiB · Z4–10</span></a><a href="maps/NL-flevoland.zip" download>Flevoland <span>ZIP · 0,47 MiB · Z4–10</span></a><a href="maps/NL-friesland.zip" download>Friesland <span>ZIP · 0,32 MiB · Z4–10</span></a><a href="maps/NL-gelderland.zip" download>Gelderland <span>ZIP · 0,64 MiB · Z4–10</span></a><a href="maps/NL-groningen.zip" download>Groningen <span>ZIP · 0,27 MiB · Z4–10</span></a><a href="maps/NL-limburg.zip" download>Limburg <span>ZIP · 0,51 MiB · Z4–10</span></a><a href="maps/NL-noord-brabant.zip" download>Noord-Brabant <span>ZIP · 0,70 MiB · Z4–10</span></a><a href="maps/NL-noord-holland.zip" download>Noord-Holland <span>ZIP · 0,40 MiB · Z4–10</span></a><a href="maps/NL-overijssel.zip" download>Overijssel <span>ZIP · 0,42 MiB · Z4–10</span></a><a href="maps/NL-utrecht.zip" download>Utrecht <span>ZIP · 0,34 MiB · Z4–10</span></a><a href="maps/NL-zeeland.zip" download>Zeeland <span>ZIP · 0,31 MiB · Z4–10</span></a><a href="maps/NL-zuid-holland.zip" download>Zuid-Holland <span>ZIP · 0,38 MiB · Z4–10</span></a></details><a href="maps/LU.zip" download>Luxembourg <span>ZIP · 0,27 MiB · Z4–10</span></a><a href="maps/FR.zip" download>France métropolitaine <span>ZIP · 7,25 MiB · Z4–10</span></a><details><summary>Régions · FR (13)</summary><a href="maps/FR-auvergne-rhone-alpes.zip" download>Auvergne-Rhône-Alpes <span>ZIP · 1,21 MiB · Z4–10</span></a><a href="maps/FR-bourgogne-franche-comte.zip" download>Bourgogne-Franche-Comté <span>ZIP · 0,85 MiB · Z4–10</span></a><a href="maps/FR-bretagne.zip" download>Bretagne <span>ZIP · 0,50 MiB · Z4–10</span></a><a href="maps/FR-centre-val-de-loire.zip" download>Centre-Val de Loire <span>ZIP · 0,76 MiB · Z4–10</span></a><a href="maps/FR-corse.zip" download>Corse <span>ZIP · 0,15 MiB · Z4–10</span></a><a href="maps/FR-grand-est.zip" download>Grand Est <span>ZIP · 1,42 MiB · Z4–10</span></a><a href="maps/FR-hauts-de-france.zip" download>Hauts-de-France <span>ZIP · 1,09 MiB · Z4–10</span></a><a href="maps/FR-ile-de-france.zip" download>Île-de-France <span>ZIP · 0,68 MiB · Z4–10</span></a><a href="maps/FR-normandie.zip" download>Normandie <span>ZIP · 0,79 MiB · Z4–10</span></a><a href="maps/FR-nouvelle-aquitaine.zip" download>Nouvelle-Aquitaine <span>ZIP · 1,17 MiB · Z4–10</span></a><a href="maps/FR-occitanie.zip" download>Occitanie <span>ZIP · 1,01 MiB · Z4–10</span></a><a href="maps/FR-pays-de-la-loire.zip" download>Pays de la Loire <span>ZIP · 0,70 MiB · Z4–10</span></a><a href="maps/FR-provence-alpes-cote-d-azur.zip" download>Provence-Alpes-Côte-d&#x27;Azur <span>ZIP · 0,81 MiB · Z4–10</span></a></details><a href="maps/DE.zip" download>Allemagne <span>ZIP · 8,73 MiB · Z4–10</span></a><details><summary>Régions · DE (16)</summary><a href="maps/DE-baden-wurttemberg.zip" download>Baden-Württemberg <span>ZIP · 1,55 MiB · Z4–10</span></a><a href="maps/DE-bayern.zip" download>Bayern <span>ZIP · 2,31 MiB · Z4–10</span></a><a href="maps/DE-berlin.zip" download>Berlin <span>ZIP · 0,27 MiB · Z4–10</span></a><a href="maps/DE-brandenburg.zip" download>Brandenburg <span>ZIP · 0,92 MiB · Z4–10</span></a><a href="maps/DE-bremen.zip" download>Bremen <span>ZIP · 0,20 MiB · Z4–10</span></a><a href="maps/DE-hamburg.zip" download>Hamburg <span>ZIP · 0,22 MiB · Z4–10</span></a><a href="maps/DE-hessen.zip" download>Hessen <span>ZIP · 1,17 MiB · Z4–10</span></a><a href="maps/DE-mecklenburg-vorpommern.zip" download>Mecklenburg-Vorpommern <span>ZIP · 0,70 MiB · Z4–10</span></a><a href="maps/DE-niedersachsen.zip" download>Niedersachsen <span>ZIP · 1,76 MiB · Z4–10</span></a><a href="maps/DE-nordrhein-westfalen.zip" download>Nordrhein-Westfalen <span>ZIP · 1,73 MiB · Z4–10</span></a><a href="maps/DE-rheinland-pfalz.zip" download>Rheinland-Pfalz <span>ZIP · 1,03 MiB · Z4–10</span></a><a href="maps/DE-saarland.zip" download>Saarland <span>ZIP · 0,31 MiB · Z4–10</span></a><a href="maps/DE-sachsen.zip" download>Sachsen <span>ZIP · 0,84 MiB · Z4–10</span></a><a href="maps/DE-sachsen-anhalt.zip" download>Sachsen-Anhalt <span>ZIP · 0,83 MiB · Z4–10</span></a><a href="maps/DE-schleswig-holstein.zip" download>Schleswig-Holstein <span>ZIP · 0,67 MiB · Z4–10</span></a><a href="maps/DE-thuringen.zip" download>Thüringen <span>ZIP · 0,75 MiB · Z4–10</span></a></details><a href="maps/CH.zip" download>Suisse <span>ZIP · 1,29 MiB · Z4–10</span></a><details><summary>Régions · CH (26)</summary><a href="maps/CH-aargau.zip" download>Aargau <span>ZIP · 0,35 MiB · Z4–10</span></a><a href="maps/CH-appenzell-ausserrhoden.zip" download>Appenzell Ausserrhoden <span>ZIP · 0,19 MiB · Z4–10</span></a><a href="maps/CH-appenzell-innerrhoden.zip" download>Appenzell Innerrhoden <span>ZIP · 0,19 MiB · Z4–10</span></a><a href="maps/CH-basel-landschaft.zip" download>Basel-Landschaft <span>ZIP · 0,25 MiB · Z4–10</span></a><a href="maps/CH-basel-stadt.zip" download>Basel-Stadt <span>ZIP · 0,16 MiB · Z4–10</span></a><a href="maps/CH-bern.zip" download>Bern <span>ZIP · 0,44 MiB · Z4–10</span></a><a href="maps/CH-fribourg.zip" download>Fribourg <span>ZIP · 0,24 MiB · Z4–10</span></a><a href="maps/CH-geneve.zip" download>Genève <span>ZIP · 0,17 MiB · Z4–10</span></a><a href="maps/CH-glarus.zip" download>Glarus <span>ZIP · 0,25 MiB · Z4–10</span></a><a href="maps/CH-graubunden.zip" download>Graubünden <span>ZIP · 0,31 MiB · Z4–10</span></a><a href="maps/CH-jura.zip" download>Jura <span>ZIP · 0,20 MiB · Z4–10</span></a><a href="maps/CH-lucerne.zip" download>Lucerne <span>ZIP · 0,38 MiB · Z4–10</span></a><a href="maps/CH-neuchatel.zip" download>Neuchâtel <span>ZIP · 0,29 MiB · Z4–10</span></a><a href="maps/CH-nidwalden.zip" download>Nidwalden <span>ZIP · 0,19 MiB · Z4–10</span></a><a href="maps/CH-obwalden.zip" download>Obwalden <span>ZIP · 0,20 MiB · Z4–10</span></a><a href="maps/CH-sankt-gallen.zip" download>Sankt Gallen <span>ZIP · 0,36 MiB · Z4–10</span></a><a href="maps/CH-schaffhausen.zip" download>Schaffhausen <span>ZIP · 0,25 MiB · Z4–10</span></a><a href="maps/CH-schwyz.zip" download>Schwyz <span>ZIP · 0,31 MiB · Z4–10</span></a><a href="maps/CH-solothurn.zip" download>Solothurn <span>ZIP · 0,20 MiB · Z4–10</span></a><a href="maps/CH-thurgau.zip" download>Thurgau <span>ZIP · 0,31 MiB · Z4–10</span></a><a href="maps/CH-ticino.zip" download>Ticino <span>ZIP · 0,30 MiB · Z4–10</span></a><a href="maps/CH-uri.zip" download>Uri <span>ZIP · 0,20 MiB · Z4–10</span></a><a href="maps/CH-valais.zip" download>Valais <span>ZIP · 0,35 MiB · Z4–10</span></a><a href="maps/CH-vaud.zip" download>Vaud <span>ZIP · 0,32 MiB · Z4–10</span></a><a href="maps/CH-zug.zip" download>Zug <span>ZIP · 0,25 MiB · Z4–10</span></a><a href="maps/CH-zurich.zip" download>Zürich <span>ZIP · 0,37 MiB · Z4–10</span></a></details><a href="maps/GB.zip" download>Royaume-Uni <span>ZIP · 5,74 MiB · Z4–10</span></a><details><summary>Régions · GB (4)</summary><a href="maps/GB-england.zip" download>England <span>ZIP · 3,97 MiB · Z4–10</span></a><a href="maps/GB-northern-ireland.zip" download>Northern Ireland <span>ZIP · 0,47 MiB · Z4–10</span></a><a href="maps/GB-scotland.zip" download>Scotland <span>ZIP · 1,39 MiB · Z4–10</span></a><a href="maps/GB-wales.zip" download>Wales <span>ZIP · 0,82 MiB · Z4–10</span></a></details></div>
- <p class="credits"><a href="maps/manifest.json">Tailles, zooms et SHA-256</a> · <a href="maps/">Catalogue et crédits</a></p>
- <p class="credits"><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Villes adaptées de <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p></div>
- <div><h3>Sur ordinateur</h3><p>Sauvegardez la carte, vérifiez le SHA-256 puis extrayez le ZIP. Copiez le dossier tiles à la racine de la microSD. Conservez les fichiers existants sauf si vous souhaitez les remplacer. Pour actualiser un atlas, répétez cette opération avec le nouveau ZIP.</p><p>Pour une même tuile, /pimmap a priorité sur /tiles. Si vous avez déjà téléchargé la zone par Wi-Fi, sauvegardez /pimmap puis actualisez aussi les fichiers correspondants de ce dossier. Ne supprimez pas les autres cartes.</p><p>Pour vos propres cartes, utilisez des PNG de 256 × 256 pixels autorisés pour un usage hors ligne. <code>/tiles/{z}/{x}/{y}.png</code></p>
- <h3 id="wifi-maps">Depuis le T-Deck</h3><p>Prévoyez une microSD, un Wi-Fi protégé et une heure correcte. Pour votre position, ouvrez Outils → Zones SD. Pour un autre lieu, centrez la carte sur ce lieu et touchez Zones SD directement sur la carte. Ouvrez Pays / rues → Rues Z15. Vérifiez les coordonnées affichées, choisissez une largeur de 2, 4 ou 6 km puis touchez OK HTTPS. Si le Wi-Fi démarre, attendez la connexion puis touchez de nouveau OK HTTPS.</p><p>Le T-Deck demande à Oxed les tuiles manquantes aux zooms 11 à 15, dans la limite de 180 tuiles. Si la limite est dépassée, réduisez la zone. Les fichiers existants sont conservés. Si un code PIN est défini, gardez l’écran actif. Pour interrompre le transfert, touchez Arrêter. Pour le reprendre, sélectionnez de nouveau la même zone.</p><p>Pour un pays entier, choisissez le pays dans Pays / rues et confirmez avec OK HTTPS. Les cartes de pays couvrent les zooms 4 à 10. Pour télécharger uniquement le zoom courant sur 7 × 5 tuiles, ouvrez Régions et favoris → Internet → OK HTTPS. Si le Wi-Fi démarre, attendez la connexion puis touchez Internet avant de confirmer. Aux zooms 11 à 15, cette commande utilise Oxed par défaut. Seule la commande Internet donne priorité à un serveur personnalisé.</p><p>Pour les rues, le serveur d’Oxed (tiles.coalition.space) reçoit votre adresse IP et les références des tuiles demandées. Le T-Deck ne transmet pas votre position GPS précise pour ce téléchargement. Les tuiles peuvent révéler la zone consultée.</p><p>Les dossiers indiquent les zooms présents, sans garantir la couverture de chaque lieu. Contrôlez le départ et l’arrivée à plusieurs niveaux. Déplacez la carte puis touchez Recentrer pour retrouver le meilleur détail disponible à votre position. Sans tuile, le radar situe les relais connus.</p></div>
-</section>
-<section id="fonctions">
- <h2>À bord du T-Deck</h2>
- <div><h3>Messages et contacts</h3><p>Citez un message dans votre réponse. Combinez favoris, activité récente, distance GPS et réceptions directes pour retrouver un contact. L’archivage sur microSD est facultatif.</p>
- <h3>Réglages et diagnostic</h3><p>Glissez depuis le haut pour accéder aux raccourcis. Les profils d’affichage règlent l’écran et les alertes. Le journal Bluetooth aide à suivre le jumelage. Consultez aussi l’analyse radio et la batterie.</p><p>Testez d’abord un échange à proximité. Sans position GPS, les mesures manquent de coordonnées. Pour une coupure Bluetooth, notez le téléphone, son système, son verrouillage et le journal. Ne corrigez pas la batterie à partir de la seule mesure USB.</p></div>
-</section>
-<div class="gallery" id="ecrans"><h2>Les écrans de Community 9.1</h2><p>Ces écrans de 320 × 240 pixels proviennent du banc LVGL. L’heure et les données de réception sont des exemples. Ouvrez un écran pour le voir à sa taille d’origine.</p><div><a href="home.png"><img loading="lazy" src="home.png" width="320" height="240" alt="Accueil · PIM Mesh Community 9.1">Accueil</a>
-<a href="start91.png"><img loading="lazy" src="start91.png" width="320" height="240" alt="Nom de l’appareil · PIM Mesh Community 9.1">Nom de l’appareil</a>
-<a href="radio91.png"><img loading="lazy" src="radio91.png" width="320" height="240" alt="Profil radio · PIM Mesh Community 9.1">Profil radio</a>
-<a href="quick.png"><img loading="lazy" src="quick.png" width="320" height="240" alt="Accès rapide · PIM Mesh Community 9.1">Accès rapide</a>
-<a href="outils.png"><img loading="lazy" src="outils.png" width="320" height="240" alt="Outils · PIM Mesh Community 9.1">Outils</a>
-<a href="trip.png"><img loading="lazy" src="trip.png" width="320" height="240" alt="Sortie GPS · PIM Mesh Community 9.1">Sortie GPS</a>
-<a href="profiles.png"><img loading="lazy" src="profiles.png" width="320" height="240" alt="Profils d’usage · PIM Mesh Community 9.1">Profils d’usage</a>
-<a href="settings.png"><img loading="lazy" src="settings.png" width="320" height="240" alt="Réglages · PIM Mesh Community 9.1">Réglages</a></div></div>
-
-<section id="questions"><h2>Questions pratiques</h2><div><details id="disponibilite" open><summary>Où télécharger le firmware 9.2 ?</summary><p>Dans la publication GitHub v9.2.0, choisissez le ZIP de PIM Mesh Community pour T-Deck 16 Mio et sa somme SHA-256. Les archives de code automatiques ne contiennent pas le firmware. Sauvegardez votre appareil avant toute écriture.</p></details>
-<details><summary>Comment envoyer un message sans Internet ?</summary><p>Utilisez un T-Deck LoRa et un correspondant MeshCore au profil compatible. Le message peut passer directement ou par des relais. Le clavier suffit pour écrire sans téléphone.</p></details>
-<details><summary>Faut-il un GPS pour lire une carte ?</summary><p>Vous pouvez parcourir les cartes sur microSD sans GPS. Un récepteur GPS et une position valide permettent de vous recentrer et de localiser les mesures.</p></details>
-<details><summary>Pourquoi les barres disparaissent-elles ?</summary><p>Les barres s’effacent quand la mesure vieillit. Leur absence ne signifie pas que tous les relais sont hors de portée. Le nom apparaît si le relais est identifiable.</p></details>
-<details><summary>Community fonctionne-t-il sur Meshtastic ?</summary><p>Community utilise MeshCore. Le pont Duo vers Meshtastic, la météo de station et les mises à jour internes de PIM sont exclus de cette édition.</p></details>
-<details><summary>D’où viennent les visuels ?</summary><p>La photo du T-Deck Plus vient de LILYGO. Les huit captures sont rendues par le code de Community 9.1 sur le banc LVGL de PIM, avec des données de démonstration.</p></details>
-<details><summary>Quel firmware choisir pour le répéteur SenseCAP Solar Node P1-Pro ?</summary><p>La bêta RC6 de PIM Mesh équipe le répéteur solaire 868 MHz. Consultez les voyants et préparez le fichier UF2 à copier par USB-C. Ce fichier est incompatible avec le T-Deck.</p></details></div></section>
-<section id="feedback"><h2>Un problème avec PIM Mesh ?</h2><div><p>Pour signaler un problème, précisez le modèle, la version, les étapes et le résultat. Gardez les clés, les conversations et les coordonnées GPS privées.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/issues">Consulter ou signaler un problème sur GitHub</a></p></div></section>
-<section id="pim">
- <h2>Le projet chez PIM</h2>
- <div><p><a href="https://pim-consult.be/">PIM Consult</a> intègre des drones et conseille les professionnels à Nivelles, en Belgique. Notre équipe développe l’interface tactile, la cartographie et les mesures de terrain à partir de <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a>.</p>
- <p><a href="https://pim-consult.be/#plateforme">Les logiciels PIM</a> · <a href="https://pim-consult.be/#equipe">L’équipe</a> · <a href="https://pim-consult.be/#contact">Parler de votre projet</a></p></div>
-</section>
+<section id="pim"><h2>Projet et communautés</h2><div><p>PIM développe le logiciel et les applications. Les échanges et les essais s’organisent entre membres des communautés indépendantes. PIM ne commercialise pas les radios présentées ici.</p><div class="outlets" id="feedback"><a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a><a href="https://github.com/pimconsult/pim-mesh-community/issues">Signaler un bug logiciel sur GitHub</a></div></div></section>
 </main>
 <footer><span>PIM Consult SRL · Belgique</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Retour en haut</a></footer>
 </body></html>

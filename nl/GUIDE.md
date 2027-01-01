@@ -118,4 +118,4 @@ Test eerst een uitwisseling dichtbij. Zonder gps-positie ontbreken de coördinat
 
 Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.
 
-[Contact met PIM](https://pim-consult.be/#contact)
+[MeshCore-groepen](https://pimconsult.github.io/pim-mesh-community/nl/#community) · [Een softwarefout melden op GitHub](https://github.com/pimconsult/pim-mesh-community/issues)

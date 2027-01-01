@@ -118,4 +118,4 @@ Test a nearby exchange first. Without a GPS fix, readings lack coordinates. For 
 
 Include the version, steps and result. Never share keys, pairing codes or private conversations.
 
-[Contact PIM](https://pim-consult.be/#contact)
+[MeshCore groups](https://pimconsult.github.io/pim-mesh-community/en/#community) · [Report a software bug on GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
