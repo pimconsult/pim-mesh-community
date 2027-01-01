@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Cartes de rues jusqu’au zoom 15
+
+Le catalogue ne proposait que des fonds régionaux aux zooms 4 à 10. Les quatre pages et guides permettent désormais de préparer sur ordinateur un ZIP local pour microSD aux zooms 11 à 15, ou de télécharger des archives nationales OSM Bright via Oxed. Le firmware et les cartes Wi-Fi restent inchangés.
+
 ## Community 9.1 · Guide terrain illustré et répéteur SenseCAP Solar Node P1-Pro
 
 Avant, le guide complet se lisait sur GitHub et le menu indiquait seulement RC6. Les quatre accueils ouvrent maintenant un guide HTML imprimable dans la langue choisie, avec liste de départ, exercice à deux points, lecture des mesures et dépannage. Le modèle du répéteur et ses fichiers sont distingués du T-Deck. Les pages du guide ont leurs propres URL, liens linguistiques, métadonnées et entrées dans le plan du site. La démonstration présente les écrans du profil radio et du pseudo dans chaque langue. Changer de langue conserve le chapitre et la première visite respecte la langue de l’URL. Les firmwares et cartes restent inchangés.

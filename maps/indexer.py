@@ -7,11 +7,13 @@ m=json.loads((base/'manifest.json').read_text())
 s="""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cartes hors ligne pour T-Deck | PIM Mesh Community</title>
-<meta name="description" content="Télécharger les cartes XYZ pour T-Deck par pays ou par région. Villes, axes principaux, rivières et frontières. Zooms 4 à 10.">
+<meta name="description" content="Télécharger les cartes XYZ pour T-Deck par pays ou par région. Villes, axes principaux, rivières et frontières. Zooms 4 à 10 et cartes de rues jusqu’au zoom 15.">
 <link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../site.css">
 <style>main{max-width:880px;margin:2rem auto 4rem}main h1{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:1.2rem 0}main p,main details{margin:.85rem 0}main summary{cursor:pointer;font-weight:600}main article{border-top:1px solid #c5dadc;padding:.6rem 0}main article>a,main li a{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap;padding:.55rem .1rem}main article>a{font-weight:bold;font-size:1.2rem}main small{font-weight:400;color:#334e63;font-size:.88rem}main ul{list-style:none;padding-left:1rem}main li{border-top:1px solid #edf6f6}.credit{font-size:.9rem}.notice{background:#edf6f6;border-radius:12px;padding:.6rem 1rem;margin:1rem 0}main code{overflow-wrap:anywhere}</style></head>
 <body><main><a href="../">PIM Mesh Community</a>
 <h1>Cartes hors ligne pour T-Deck</h1>
+<p class="notice"><a href="../?lang=fr#streets"><strong>Cartes de rues jusqu’au zoom 15</strong></a> · Préparez un ZIP local ou téléchargez un pays complet avec OSM Bright. <a href="../nl/#streets">NL</a> · <a href="../en/#streets">EN</a> · <a href="../de/#streets">DE</a></p>
+<h2>Cartes régionales légères</h2>
 <p>Choisissez un pays ou dépliez sa liste de régions. Chaque ZIP contient les zooms 4 à 10. Plusieurs atlas peuvent partager les mêmes tuiles.</p>
 <div class="notice"><p><strong>Installation sur microSD</strong></p>
 <p>Sauvegardez vos cartes, décompressez le ZIP et fusionnez <code>tiles</code> avec <code>/tiles</code> à la racine de la carte. Conservez les fichiers plus détaillés déjà présents. Le dossier <code>/pimmap</code> est prioritaire.</p>

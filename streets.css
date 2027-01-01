@@ -1,0 +1,16 @@
+#streets{grid-template-columns:1fr 1fr;gap:2rem}
+#streets p{margin:.65rem 0}
+#streets h3{margin-top:0}
+#streets code{overflow-wrap:anywhere}
+#local-atlas{background:var(--mist);padding:1rem;border-radius:.9rem;margin:.9rem 0}
+#local-atlas fieldset{margin:0;padding:0;border:0;min-width:0}
+#local-atlas label,#local-atlas output{display:block;font-size:.88rem;font-weight:600;margin:.5rem 0}
+#local-atlas .pair{display:flex;gap:.7rem}
+#local-atlas .pair label{flex:1;min-width:0}
+#local-atlas input,#local-atlas select{color:inherit;background:white;font:inherit;width:100%;margin-top:.25rem;padding:.5rem;min-height:44px;border:1px solid #769296;border-radius:.45rem}
+#local-atlas button,#local-atlas a{padding:.68rem 1rem;margin-top:.5rem}
+#local-atlas [type=submit],#local-atlas a{background:var(--sea);color:white;font-weight:650;border-radius:.45rem}
+#local-atlas a:not([hidden]){display:inline-block}
+#local-atlas :disabled{opacity:.7;cursor:progress}
+#streets .packs a{min-height:44px}
+@media(max-width:895px){#streets{grid-template-columns:100%;gap:1.6rem}}

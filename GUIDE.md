@@ -62,6 +62,12 @@ Glissez depuis le haut pour accéder aux raccourcis. Les profils d’affichage r
 
 ## Cartes hors ligne par pays
 
+[Cartes de rues · Zoom 15](https://pimconsult.github.io/pim-mesh-community/?lang=fr#streets) · Pour les rues, préparez un ZIP local aux zooms 11 à 15 ou téléchargez un pays complet au format ZIP. Le fichier PMTiles seul ne convient pas.
+
+Le dossier /pimmap est prioritaire. Sur le T-Deck, le téléchargement Wi-Fi de la 9.1 fournit les cartes légères aux zooms 4 à 10. Les détails se préparent ici sur ordinateur.
+
+### Cartes régionales légères · Zooms 4 à 10
+
 Téléchargez un ZIP pour préparer la microSD sur ordinateur. Ces cartes servent à l’orientation régionale. Elles ne calculent pas d’itinéraires et ne détaillent pas les rues.
 
 [Belgique](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Pays-Bas](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxembourg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [France métropolitaine](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Allemagne](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Suisse](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Royaume-Uni](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)

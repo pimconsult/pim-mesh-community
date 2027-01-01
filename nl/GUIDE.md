@@ -62,6 +62,12 @@ Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de wee
 
 ## Offlinekaarten per land
 
+[Stratenkaart · Zoom 15](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#streets) · Maak een lokale ZIP met zoom 11 tot 15 voor straten of download een heel land als ZIP. Een los PMTiles-bestand werkt niet.
+
+De map /pimmap heeft voorrang. Via wifi haalt de T-Deck met versie 9.1 overzichtskaarten op van zoom 4 tot 10. Bereid de gedetailleerde kaarten hier op een computer voor.
+
+### Lichte regiokaarten · Zoom 4 tot 10
+
 Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.
 
 [België](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Nederland](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxemburg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Europees Frankrijk](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Duitsland](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Zwitserland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Verenigd Koninkrijk](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)

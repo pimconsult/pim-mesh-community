@@ -62,6 +62,12 @@ Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile r
 
 ## Offlinekarten nach Land
 
+[Straßenkarten · Zoom 15](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#streets) · Für Straßen erstellen Sie eine lokale ZIP-Datei mit Zoom 11 bis 15 oder laden ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht.
+
+Dateien unter /pimmap haben Vorrang. Über WLAN lädt das T-Deck mit Version 9.1 Übersichtskarten der Zoomstufen 4 bis 10. Erstellen Sie die Detailkarten hier am Computer.
+
+### Kleine Regionalkarten · Zoom 4 bis 10
+
 Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersichtskarten dienen der regionalen Orientierung. Sie bieten weder Routenberechnung noch Straßenpläne.
 
 [Belgien](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Niederlande](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxemburg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Frankreich in Europa](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Deutschland](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Schweiz](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Vereinigtes Königreich](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)

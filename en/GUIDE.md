@@ -62,6 +62,12 @@ Swipe down from the top for shortcuts. Display profiles adjust the screen and al
 
 ## Offline maps by country
 
+[Street maps · Zoom 15](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#streets) · For streets, prepare a local ZIP at zoom 11 to 15 or get an entire country as a ZIP. A standalone PMTiles file will not work.
+
+Files under /pimmap take priority. Wi-Fi on the T-Deck running 9.1 provides overview maps at zoom 4 to 10. Prepare street maps here on a computer.
+
+### Lightweight regional maps · Zoom 4 to 10
+
 Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.
 
 [Belgium](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Netherlands](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxembourg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Metropolitan France](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Germany](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Switzerland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [United Kingdom](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)

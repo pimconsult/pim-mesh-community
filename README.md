@@ -22,6 +22,7 @@ La distribution inclut les licences et le kit de réédition des liens pour Ardu
 
 Au premier démarrage, sélectionnez le pays et le réseau de vos correspondants. En dehors des zones reconnues par Auto GPS, vérifiez le profil manuellement. Téléchargez les cartes indépendamment du firmware et complétez les tuiles manquantes en Wi-Fi avec le T-Deck.
 
+- [Cartes détaillées OSM Bright jusqu’au zoom 15](https://pimconsult.github.io/pim-mesh-community/?lang=fr#streets) · ZIP local ou pays complet pour microSD. Le téléchargement Wi-Fi de la 9.1 reste limité à l’atlas régional.
 - [Cartes hors ligne par pays et par région](https://pimconsult.github.io/pim-mesh-community/?lang=fr#atlas)
 - [Communautés, profils radio et exemples de listes sur microSD](https://pimconsult.github.io/pim-mesh-community/?lang=fr#radio)
 
