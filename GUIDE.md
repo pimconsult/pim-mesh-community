@@ -94,9 +94,11 @@ Les dossiers indiquent les zooms présents, sans garantir la couverture de chaqu
 
 ## Une sortie, deux sens de réception
 
+![Sortie GPS](trip.png)
+
 Le relais vous entend-il aussi bien que vous l’entendez ? Les deux mesures peuvent être très différentes.
 
-Dans Outils → Sortie GPS, démarrez la sortie libre. Un appel direct aux relais est prévu toutes les 31 à 35 secondes pendant trois heures maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.
+Outils → Sortie GPS → Démarrer la sortie libre. Un appel direct aux relais est prévu toutes les 31 à 35 secondes pendant trois heures maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.
 
 Aller mesure la réception par le relais et Retour celle du T-Deck. Les valeurs sont des rapports signal sur bruit en dB. Sans réponse, on ignore lequel des deux trajets a échoué.
 

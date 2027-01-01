@@ -16,7 +16,7 @@ The name appears in adverts and channel messages. Keep the suggested name or pic
 
 GPS and location sharing are separate settings. Sharing is off by default at first start.
 
-At first setup choose Country / network. Later, open Settings → Radio profile. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.
+At first setup choose Country / network. Later, open Settings → Radio preset. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.
 
 The last step requires a country or network choice. Enable GPS to use Auto GPS.
 
@@ -40,7 +40,7 @@ GPS identifies a geographic area. Several networks may share that area. Before t
 
 ## Update profiles on microSD
 
-Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio profile → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.
+Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio preset → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.
 
 [Switzerland](../profiles/CH/profiles.txt) · [Great Britain](../profiles/GB/profiles.txt)
 
@@ -94,9 +94,11 @@ Folders show zoom levels but cannot guarantee local coverage. Check your start a
 
 ## One walk, both directions
 
+![GPS trip](trip.png)
+
 Can the repeater hear you as well as you can hear it? The readings can be very different.
 
-In Tools → GPS trip, start a free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.
+Tools → GPS trip → Start free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.
 
 Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.
 

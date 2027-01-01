@@ -19,7 +19,7 @@
 <meta property="og:title" content="Praxisleitfaden · MeshCore auf dem T-Deck | PIM Mesh 9.1">
 <meta property="og:description" content="Richten Sie Ihr T-Deck ein, wählen Sie das MeshCore-Netz und prüfen Sie beide Funkrichtungen auf einer GPS-Tour. Mit Checkliste und Fehlerhilfe.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/de/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/de/preview91.png">
 <meta property="og:image:alt" content="PIM Mesh Community · Offizielles Foto des T-Deck Plus von LILYGO">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -100,7 +100,7 @@
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/de/",
       "description": "PIM Mesh Community ist eine MeshCore-Firmware für LILYGO T-Deck und T-Deck Plus. Senden Sie Nachrichten über LoRa, nutzen Sie Offlinekarten und prüfen Sie unterwegs die Verbindung zum Repeater.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/de/preview91.png",
       "softwareHelp": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/de/guide/"
       }
@@ -112,7 +112,7 @@
 </head>
 <body class="manual">
 <a class="skip" href="#contenu">Zum Inhalt</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Sprache"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de" aria-current="page">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Praxisleitfaden · LILYGO T-Deck</h1><p>Richten Sie Ihr T-Deck ein, wählen Sie das MeshCore-Netz und prüfen Sie beide Funkrichtungen auf einer GPS-Tour. Mit Checkliste und Fehlerhilfe.</p><button hidden id="print">Drucken oder als PDF speichern</button></div>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Praxisleitfaden · LILYGO T-Deck</h1><p>Richten Sie Ihr T-Deck ein, wählen Sie das MeshCore-Netz und prüfen Sie beide Funkrichtungen auf einer GPS-Tour. Mit Checkliste und Fehlerhilfe.</p><div class="actions"><a class="pdf" download href="PIM-Mesh-9.1-DE.pdf">PDF-Leitfaden herunterladen</a><button hidden id="print">Drucken</button></div></div>
 <div class="pages"><nav id="toc" aria-label="Inhalt"><strong>Inhalt</strong><a href="#check">Vor dem Start</a>
 <a href="#start">Erster Start</a>
 <a href="#radio">Funknetz</a>
@@ -161,16 +161,16 @@
 <li>Prüfen Sie, ob die Antwort Test A zitiert. Die Nachrichten können über Repeater gelaufen sein. Eine GPS-Tour misst die direkte Verbindung zu einem Repeater.</li></ol><p>Zitieren Sie eine Nachricht in Ihrer Antwort. Kombinieren Sie Favoriten, letzte Aktivität, GPS-Entfernung und direkten Empfang zur Kontaktsuche. Die Archivierung auf microSD ist optional.</p>
 <p>Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile regeln Bildschirm und Hinweise. Prüfen Sie die Kopplung im Bluetooth-Protokoll oder öffnen Sie Funkanalyse und Akkudiagnose.</p>
 </section>
-<section id="gps"><h2>GPS-Tour</h2>
+<section id="gps"><h2>GPS-Tour</h2><img class="screen" src="../outils.png" width="320" height="240" alt="Werkzeuge · PIM Mesh Community 9.1">
 <h3>Test an zwei Messpunkten</h3><ol><li>Prüfen Sie Antenne und Funkprofil. Legen Sie die microSD ein und öffnen Sie SD-Karte und dann SD-Gebiete. Schalten Sie GPS ein und warten Sie auf eine gültige Position, um Messwerte zu verorten.</li>
-<li>Starten Sie die freie Tour unter Werkzeuge → GPS-Tour. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</li>
+<li>Werkzeuge → GPS-Tour → Freie Tour starten. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</li>
 <li>Warten Sie an Punkt A mehrere Funkabfragen ab. Notieren Sie Uhrzeit, Repeater und jedes Wertepaar für Hin- und Rückweg. Erfassen Sie auch unbeantwortete Anfragen.</li>
 <li>Verwenden Sie an Punkt B dasselbe Profil, dieselbe Antennenausrichtung und dieselbe Messdauer. Vergleichen Sie Messwerte desselben Repeaters. Erfassen Sie andere Repeater getrennt.</li>
 <li>Beenden und bestätigen Sie die Tour. Warten Sie, bis die microSD fertig beschrieben ist. Bei Schreibfehlern kann das Protokoll unvollständig sein. Entfernen Sie sensible Koordinaten vor der Weitergabe.</li></ol>
 </section>
 <section id="snr"><h2>Messwerte lesen</h2>
-<h3>Beispielmessung</h3><div class="directions"><div><strong>T-Deck → Repeater</strong>Hinweg &nbsp; +5,5 dB</div><div><strong>Repeater → T-Deck</strong>Rückweg &nbsp; +7,5 dB</div></div>
-<p>Der Hinweg misst den Empfang am Repeater, der Rückweg am T-Deck. Beide Werte geben den Signal-Rausch-Abstand in dB an. Fehlt die Antwort, bleibt offen, welche Richtung ausgefallen ist.</p><figure><img src="../../trip.png" width="320" height="240" alt="GPS-Tour · Community 9.0"><figcaption>Im französischen Beispiel (9.0) empfängt der Repeater den Ruf mit +5,5 dB und das T-Deck die Antwort mit +7,5 dB. Das GPS-Feld zeigt „--“. Der Messung fehlt eine gültige Position.</figcaption></figure><aside><p>Bei derselben Verbindung bedeuten etwa −5 dB auf dem Hinweg und −9 dB auf dem Rückweg einen geringeren Signal-Rausch-Abstand auf dem Rückweg. Diese Werte zeigen weder Entfernung noch Zustellrate an.</p></aside>
+<h3>Beispielmessung</h3><div class="directions"><div><strong>T-Deck → Repeater</strong>Hin &nbsp; +5,5 dB</div><div><strong>Repeater → T-Deck</strong>Zurück &nbsp; +7,5 dB</div></div>
+<p>Der Hinweg misst den Empfang am Repeater, der Rückweg am T-Deck. Beide Werte geben den Signal-Rausch-Abstand in dB an. Fehlt die Antwort, bleibt offen, welche Richtung ausgefallen ist.</p><figure><img src="../trip.png" width="320" height="240" alt="GPS-Tour · PIM Mesh Community 9.1"><figcaption>Im Beispiel aus 9.1 empfängt der Repeater den Ruf mit +5,5 dB und das T-Deck die Antwort mit +7,5 dB. Das GPS-Feld zeigt „--“. Der Messung fehlt eine gültige Position.</figcaption></figure><aside><p>Bei derselben Verbindung bedeuten etwa −5 dB auf dem Hinweg und −9 dB auf dem Rückweg einen geringeren Signal-Rausch-Abstand auf dem Rückweg. Diese Werte zeigen weder Entfernung noch Zustellrate an.</p></aside>
 </section>
 <section id="help"><h2>Fehlerbehebung</h2>
 <h3>Keine Antwort</h3><p>Gehen Sie zu Punkt A zurück. Vergleichen Sie Kanal und Profil beider Geräte und wiederholen Sie den Nahbereichstest. Eine fehlende Antwort allein zeigt die Ursache nicht.</p>
@@ -181,6 +181,6 @@
 <p><a href="https://pim-consult.be/#contact">Kontakt mit PIM</a></p></aside>
 </section>
 </article></div></main>
-<footer><span>PIM Consult SRL · Belgien</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Nach oben</a></footer>
+<footer><a href="../#community">Community</a><span>PIM Consult SRL · Belgien</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Nach oben</a></footer>
 <script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
 </body></html>

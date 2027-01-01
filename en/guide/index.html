@@ -19,7 +19,7 @@
 <meta property="og:title" content="Field guide · MeshCore on T-Deck | PIM Mesh 9.1">
 <meta property="og:description" content="Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview91.png">
 <meta property="og:image:alt" content="PIM Mesh Community · Official T-Deck Plus photo by LILYGO">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -100,7 +100,7 @@
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/en/",
       "description": "PIM Mesh Community is MeshCore firmware for the LILYGO T-Deck and T-Deck Plus. Send messages over LoRa, use offline maps and test your link to a repeater as you walk.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/en/preview91.png",
       "softwareHelp": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
       }
@@ -112,7 +112,7 @@
 </head>
 <body class="manual">
 <a class="skip" href="#contenu">Skip to content</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Language"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en" aria-current="page">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Field guide · LILYGO T-Deck</h1><p>Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.</p><button hidden id="print">Print or save as PDF</button></div>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Field guide · LILYGO T-Deck</h1><p>Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.</p><div class="actions"><a class="pdf" download href="PIM-Mesh-9.1-EN.pdf">Download the PDF guide</a><button hidden id="print">Print</button></div></div>
 <div class="pages"><nav id="toc" aria-label="Contents"><strong>Contents</strong><a href="#check">Before you leave</a>
 <a href="#start">First start</a>
 <a href="#radio">Radio network</a>
@@ -131,13 +131,13 @@
 <section id="start"><h2>First start</h2>
 <aside><strong>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</strong><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p></aside><img class="screen" src="../start91.png" width="320" height="240" alt="Nickname selection, LVGL test bench 9.1"><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p>
 <p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p>
-<p>At first setup choose Country / network. Later, open Settings → Radio profile. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p>
+<p>At first setup choose Country / network. Later, open Settings → Radio preset. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p>
 <p>The last step requires a country or network choice. Enable GPS to use Auto GPS.</p>
 </section>
 <section id="radio"><h2>Radio network</h2>
 <img class="screen" src="../radio91.png" width="320" height="240" alt="Countries and MeshCore networks"><p>Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.</p>
 <p>Outside the covered area, Auto GPS keeps the last profile and warns after three out-of-area fixes. Without a fix there is no warning. The warning does not prevent transmission.</p>
-<p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Great Britain · Essex MeshCore</a></li></ul><h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio profile → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p>
+<p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Great Britain · Essex MeshCore</a></li></ul><h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio preset → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p>
 <p><a href="../../profiles/CH/profiles.txt">Switzerland</a> · <a href="../../profiles/GB/profiles.txt">Great Britain</a></p>
 <p>SD replaces the saved extra list. The active network changes only after you select and confirm a profile.</p>
 <p>Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.</p>
@@ -161,16 +161,16 @@
 <li>Check that the reply quotes test A. The messages may have travelled via repeaters. Use a GPS trip to measure the direct link to a repeater.</li></ol><p>Quote a message in your reply. Combine favourites, recent activity, GPS distance and direct receptions to find a contact. You can optionally archive conversations on microSD.</p>
 <p>Swipe down from the top for shortcuts. Display profiles adjust the screen and alerts. Use the Bluetooth log to check pairing, or open radio analysis and battery diagnostics.</p>
 </section>
-<section id="gps"><h2>GPS trip</h2>
+<section id="gps"><h2>GPS trip</h2><img class="screen" src="../outils.png" width="320" height="240" alt="Tools · PIM Mesh Community 9.1">
 <h3>Two-point field test</h3><ol><li>Check your antenna and radio profile. Insert your microSD card and open SD card, then SD areas. Turn GPS on and wait for a valid fix to locate your readings.</li>
-<li>In Tools → GPS trip, start a free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.</li>
+<li>Tools → GPS trip → Start free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.</li>
 <li>At point A, wait for several exchanges. Record the time, repeater name and each pair of outbound and return readings. Include unanswered calls.</li>
 <li>At point B, keep the same profile, antenna orientation and observation time. Compare readings for the same repeater. Log other repeaters separately.</li>
 <li>End the trip, confirm and wait for the microSD write to finish. A write error may leave the log incomplete. Remove sensitive coordinates before sharing it.</li></ol>
 </section>
 <section id="snr"><h2>Read the results</h2>
-<h3>Example readings</h3><div class="directions"><div><strong>T-Deck → repeater</strong>Outbound &nbsp; +5.5 dB</div><div><strong>Repeater → T-Deck</strong>Return &nbsp; +7.5 dB</div></div>
-<p>Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.</p><figure><img src="../../trip.png" width="320" height="240" alt="GPS trip · Community 9.0"><figcaption>On this French demo screen (9.0), the repeater receives the call at +5.5 dB and the T-Deck receives the reply at +7.5 dB. GPS shows “--”, so the reading has no valid location.</figcaption></figure><aside><p>For example, −5 dB outbound and −9 dB return on the same link indicate a lower signal-to-noise ratio on the return path. These readings do not measure distance or delivery rate.</p></aside>
+<h3>Example readings</h3><div class="directions"><div><strong>T-Deck → repeater</strong>Out &nbsp; +5.5 dB</div><div><strong>Repeater → T-Deck</strong>Back &nbsp; +7.5 dB</div></div>
+<p>Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.</p><figure><img src="../trip.png" width="320" height="240" alt="GPS trip · PIM Mesh Community 9.1"><figcaption>In this 9.1 example, Out shows how the repeater received the call (+5.5 dB). Back shows how the T-Deck received the reply (+7.5 dB). GPS shows “--”, so the reading has no valid location.</figcaption></figure><aside><p>For example, −5 dB outbound and −9 dB return on the same link indicate a lower signal-to-noise ratio on the return path. These readings do not measure distance or delivery rate.</p></aside>
 </section>
 <section id="help"><h2>Troubleshooting</h2>
 <h3>No reply</h3><p>Return to point A. Check both devices for the same channel and profile, then repeat the short-range test. One missing reply cannot tell you where the exchange failed.</p>
@@ -181,6 +181,6 @@
 <p><a href="https://pim-consult.be/#contact">Contact PIM</a></p></aside>
 </section>
 </article></div></main>
-<footer><span>PIM Consult SRL · Belgium</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Back to top</a></footer>
+<footer><a href="../#community">Community</a><span>PIM Consult SRL · Belgium</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Back to top</a></footer>
 <script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
 </body></html>

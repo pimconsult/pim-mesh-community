@@ -55,7 +55,7 @@ Ces deux écrans proviennent du banc LVGL de la 9.1. Les données affichées son
 
 Vous entendez un relais depuis un sentier. Cela suffit-il pour qu’il reçoive votre réponse ? Quand une sonde obtient une réponse, **Aller** indique comment le relais a reçu l’appel et **Retour** indique comment le T-Deck a reçu la réponse. Quand rien ne revient, les deux situations restent possibles.
 
-### Les menus de Community 9.0
+### Les menus de Community 9.1
 
 Dans la [galerie interactive](https://pimconsult.github.io/pim-mesh-community/#demo), sélectionnez un menu pour l’afficher sur la [photo officielle du T-Deck Plus de LILYGO](https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/).
 
@@ -65,7 +65,7 @@ Dans la [galerie interactive](https://pimconsult.github.io/pim-mesh-community/#d
 | **Sortie GPS** | **Profils** | **Réglages** |
 | ![Sortie GPS](trip.png) | ![Profils](profiles.png) | ![Réglages](settings.png) |
 
-Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à partir du code de Community 9.0 sur banc de test. L’heure, les messages et les mesures de réception sont des données d’exemple. La photo est celle du fabricant, avec l’écran de PIM Mesh intégré sur la page.
+Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à partir du code de Community 9.1 sur banc de test. L’heure, les messages et les mesures de réception sont des données d’exemple. La photo est celle du fabricant, avec l’écran de PIM Mesh intégré sur la page.
 
 ## Périmètre et matériel
 

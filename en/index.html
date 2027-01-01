@@ -19,7 +19,7 @@
 <meta property="og:title" content="MeshCore on T-Deck · PIM Mesh Community 9.1">
 <meta property="og:description" content="MeshCore firmware for T-Deck and T-Deck Plus. Download offline maps by country, choose a local radio network and measure reception with GPS.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview91.png">
 <meta property="og:image:alt" content="PIM Mesh Community · Official T-Deck Plus photo by LILYGO">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -53,7 +53,7 @@
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/en/",
       "description": "PIM Mesh Community is MeshCore firmware for the LILYGO T-Deck and T-Deck Plus. Send messages over LoRa, use offline maps and test your link to a repeater as you walk.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/en/preview91.png",
       "softwareHelp": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
       }
@@ -115,7 +115,7 @@
           "name": "Where do the images come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LILYGO provides the photo. The six gallery menus come from the 9.0 LVGL test bench. The name and radio selection screens come from 9.1."
+            "text": "The T-Deck Plus photo is from LILYGO. All eight screens were rendered from Community 9.1 code on the PIM LVGL test bench using sample data."
           }
         },
         {
@@ -158,7 +158,7 @@
 <header>
  <a class="brand" href="https://pim-consult.be/"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
  <nav aria-label="Main navigation">
-  <a href="guide/">Field guide</a><a href="#streets">Maps</a><a href="#radio">Networks</a><a href="#version">T-Deck 9.1</a><a class="replink" href="../sensecap/"><span>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6 beta</span></a><a class="contact" href="https://pim-consult.be/#contact">Contact PIM</a>
+  <a href="guide/">Field guide</a><a href="#streets">Maps</a><a href="#radio">Networks</a><a href="#version">T-Deck 9.1</a><a class="replink" href="../sensecap/"><span>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6 beta</span></a><a class="contact" href="#community">Community</a>
  </nav>
 </header>
 <main id="contenu">
@@ -173,22 +173,22 @@
  <figure>
   <div class="device">
    <img class="photo" src="../apercu.png" fetchpriority="high" alt="Official T-Deck Plus photo by LILYGO" width="1200" height="630">
-   <img id="display" src="radio91.png" alt="Radio preset · Community 9.1" width="320" height="240">
+   <a class="zoom" href="home.png"><img id="display" src="home.png" alt="Home · PIM Mesh Community 9.1" width="320" height="240"></a>
   </div>
-  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Official T-Deck Plus photo by LILYGO</a><br>Profile and nickname in English (9.1) · Other menus in French (9.0)</figcaption>
+  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Official T-Deck Plus photo by LILYGO</a><br><a href="#ecrans">See all screens · 9.1</a></figcaption>
  </figure>
  <div class="picker">
   <strong>Show a menu on the T-Deck Plus</strong>
-  <div class="steps" role="group" aria-label="Show a menu on the T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="en/radio91" data-alt="Radio preset · Community 9.1">Radio preset</button>
-<button type="button" aria-pressed="false" data-screen="en/start91" data-alt="Nickname · Community 9.1">Nickname</button>
-<button type="button" aria-pressed="false" data-screen="home" data-alt="Home, radio status and GPS trip shortcut">Home</button>
-<button type="button" aria-pressed="false" data-screen="quick" data-alt="Brightness, sound, GPS and screen lock">Quick access</button>
-<button type="button" aria-pressed="false" data-screen="outils" data-alt="Radio analysis, history, SD areas, GPS trip, battery and SD card">Tools</button>
-<button type="button" aria-pressed="false" data-screen="trip" data-alt="Signal readings in both directions">GPS trip</button>
-<button type="button" aria-pressed="false" data-screen="profiles" data-alt="Home, outdoor, night and power-saving profiles">Profiles</button>
-<button type="button" aria-pressed="false" data-screen="settings" data-alt="Settings and keyboard shortcuts">Settings</button></div>
+  <div class="steps" role="group" aria-label="Show a menu on the T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="en/home" data-alt="Home · PIM Mesh Community 9.1">Home</button>
+<button type="button" aria-pressed="false" data-screen="en/start91" data-alt="Device name · PIM Mesh Community 9.1">Device name</button>
+<button type="button" aria-pressed="false" data-screen="en/radio91" data-alt="Radio preset · PIM Mesh Community 9.1">Radio preset</button>
+<button type="button" aria-pressed="false" data-screen="en/quick" data-alt="Quick controls · PIM Mesh Community 9.1">Quick controls</button>
+<button type="button" aria-pressed="false" data-screen="en/outils" data-alt="Tools · PIM Mesh Community 9.1">Tools</button>
+<button type="button" aria-pressed="false" data-screen="en/trip" data-alt="GPS trip · PIM Mesh Community 9.1">GPS trip</button>
+<button type="button" aria-pressed="false" data-screen="en/profiles" data-alt="Usage profiles · PIM Mesh Community 9.1">Usage profiles</button>
+<button type="button" aria-pressed="false" data-screen="en/settings" data-alt="Settings · PIM Mesh Community 9.1">Settings</button></div>
   <span id="report" class="sr" aria-live="polite"></span>
-  <noscript><a href="#ecrans">See all screens</a></noscript>
+
  </div>
 </div>
 <section id="repeater">
@@ -198,8 +198,15 @@
 <section id="guide">
  <div><nav class="jump"><a href="guide/#check">Before you leave</a><a href="guide/#message">First message</a><a href="guide/#gps">GPS trip</a><a href="guide/#help">Troubleshooting</a></nav><h2>One walk, both directions</h2><p>Can the repeater hear you as well as you can hear it? The readings can be very different.</p><p><a href="guide/">Open the field guide</a> · <a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p></div>
  <div><h3>Plan your walk</h3><p>Check your antenna and radio profile. Insert your microSD card and open SD card, then SD areas. Turn GPS on and wait for a valid fix to locate your readings.</p>
- <h3>Start the test</h3><p>In Tools → GPS trip, start a free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.</p>
+ <h3>Start the test</h3><p>Tools → GPS trip → Start free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.</p>
  <h3>Read the reply</h3><p>Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.</p><p>End the trip, confirm and wait for the microSD write to finish. A write error may leave the log incomplete. Remove sensitive coordinates before sharing it.</p></div>
+</section>
+<section id="community"><h2>Community MeshCore</h2><div><p>Find your local network and arrange a first test with another user. When reporting an issue, include the model, version, steps and result. Keep keys, conversations and GPS coordinates private.</p><div class="actions"><a href="#radio">Find a local group</a><a href="https://github.com/pimconsult/pim-mesh-community/issues">View or report issues on GitHub</a></div></div></section>
+<section id="version">
+ <div><h2>Download 9.1</h2><h3>Back up your T-Deck</h3><p>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</p><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0">Firmware and SHA-256 on GitHub</a></p><details class="hardware"><summary>Choosing compatible hardware</summary><p>Check the radio variant, model and memory before choosing. Search results may include incompatible devices.</p><p><strong>LILYGO T-Deck Plus</strong><br><a href="https://lilygo.cc/products/t-deck-plus-1">LILYGO</a> · <a href="https://www.amazon.fr/s?k=LILYGO+T-Deck+Plus+868+MHz">Search Amazon.fr</a></p><p><strong>SenseCAP Solar Node P1-Pro · MeshCore</strong><br><a href="https://www.seeedstudio.com/SenseCAP-Solar-Node-P1-Pro-for-Meshcore-p-6741.html">Seeed Studio</a> · <a href="https://www.amazon.fr/s?k=SenseCAP+Solar+Node+P1-Pro+MeshCore">Search Amazon.fr</a></p></details></div>
+ <div><h3>First start</h3><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p><p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p>
+ <img loading="lazy" src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Nickname selection, LVGL test bench 9.1">
+ <p>Community uses MeshCore. This edition excludes the private Duo bridge to Meshtastic, weather station feed and internal PIM updates.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests and limitations (FR)</a></p></div>
 </section>
 <section id="streets">
  <div><h2>Street maps · Zoom 15</h2><p>Add streets and buildings where mapped in OpenStreetMap. Choose a city or enter a pair of decimal coordinates.</p>
@@ -230,8 +237,8 @@
 </section>
 <section id="radio">
  <div><h2>Countries and MeshCore networks</h2><img src="radio91.png" alt="Countries and MeshCore networks · 9.1" width="320" height="240" style="width:min(100%,320px);height:auto;margin:1.1rem 0"><p>Communities and local settings</p><ul class="netlinks"><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Great Britain · Essex MeshCore</a></li></ul></div>
- <div><h3>First start</h3><p>At first setup choose Country / network. Later, open Settings → Radio profile. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p><p>The last step requires a country or network choice. Enable GPS to use Auto GPS.</p><p>Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.</p><p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p>
- <h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio profile → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p><p><a href="../profiles/CH/profiles.txt" download="profiles.txt">Switzerland ↓</a> · <a href="../profiles/GB/profiles.txt" download="profiles.txt">Great Britain ↓</a></p><p>SD replaces the saved extra list. The active network changes only after you select and confirm a profile.</p><p>Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.</p>
+ <div><h3>First start</h3><p>At first setup choose Country / network. Later, open Settings → Radio preset. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p><p>The last step requires a country or network choice. Enable GPS to use Auto GPS.</p><p>Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.</p><p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p>
+ <h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio preset → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p><p><a href="../profiles/CH/profiles.txt" download="profiles.txt">Switzerland ↓</a> · <a href="../profiles/GB/profiles.txt" download="profiles.txt">Great Britain ↓</a></p><p>SD replaces the saved extra list. The active network changes only after you select and confirm a profile.</p><p>Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.</p>
  <p><code>PIM91,1</code></p><p><code>ch-fr</code> <code>ch-de</code> <code>ch-it</code> <code>gb-est</code> <code>gb-sco</code> <code>gb-eng</code></p></div>
 </section>
 <section id="fonctions">
@@ -239,25 +246,21 @@
  <div><h3>Messages and contacts</h3><p>Quote a message in your reply. Combine favourites, recent activity, GPS distance and direct receptions to find a contact. You can optionally archive conversations on microSD.</p>
  <h3>Settings and diagnostics</h3><p>Swipe down from the top for shortcuts. Display profiles adjust the screen and alerts. Use the Bluetooth log to check pairing, or open radio analysis and battery diagnostics.</p><p>Test a nearby exchange first. Without a GPS fix, readings lack coordinates. For Bluetooth drops, note the phone, system, lock state and log. Do not calibrate the battery from a USB reading alone.</p></div>
 </section>
-<div class="gallery" id="ecrans"><h2>French menus from Community 9.0</h2><p>These 320 × 240 screens come from the LVGL test bench. Time and signal readings are examples. Open a screen to see it at its original size.</p><div><a href="../home.png"><img loading="lazy" src="../home.png" width="320" height="240" alt="Home, radio status and GPS trip shortcut">Home</a>
-<a href="../quick.png"><img loading="lazy" src="../quick.png" width="320" height="240" alt="Brightness, sound, GPS and screen lock">Quick access</a>
-<a href="../outils.png"><img loading="lazy" src="../outils.png" width="320" height="240" alt="Radio analysis, history, SD areas, GPS trip, battery and SD card">Tools</a>
-<a href="../trip.png"><img loading="lazy" src="../trip.png" width="320" height="240" alt="Signal readings in both directions">GPS trip</a>
-<a href="../profiles.png"><img loading="lazy" src="../profiles.png" width="320" height="240" alt="Home, outdoor, night and power-saving profiles">Profiles</a>
-<a href="../settings.png"><img loading="lazy" src="../settings.png" width="320" height="240" alt="Settings and keyboard shortcuts">Settings</a></div></div>
-<section id="version">
- <div><h2>Download 9.1</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0">Firmware and SHA-256 on GitHub</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p></div>
- <div><h3>Back up your T-Deck</h3><p>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</p><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p>
- <h3>First start</h3><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p><p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p>
- <img loading="lazy" src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Nickname selection, LVGL test bench 9.1">
- <p>Community uses MeshCore. This edition excludes the private Duo bridge to Meshtastic, weather station feed and internal PIM updates.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests and limitations (FR)</a></p></div>
-</section>
+<div class="gallery" id="ecrans"><h2>Community 9.1 screens</h2><p>These 320 × 240 screens come from the LVGL test bench. Time and signal readings are examples. Open a screen to see it at its original size.</p><div><a href="home.png"><img loading="lazy" src="home.png" width="320" height="240" alt="Home · PIM Mesh Community 9.1">Home</a>
+<a href="start91.png"><img loading="lazy" src="start91.png" width="320" height="240" alt="Device name · PIM Mesh Community 9.1">Device name</a>
+<a href="radio91.png"><img loading="lazy" src="radio91.png" width="320" height="240" alt="Radio preset · PIM Mesh Community 9.1">Radio preset</a>
+<a href="quick.png"><img loading="lazy" src="quick.png" width="320" height="240" alt="Quick controls · PIM Mesh Community 9.1">Quick controls</a>
+<a href="outils.png"><img loading="lazy" src="outils.png" width="320" height="240" alt="Tools · PIM Mesh Community 9.1">Tools</a>
+<a href="trip.png"><img loading="lazy" src="trip.png" width="320" height="240" alt="GPS trip · PIM Mesh Community 9.1">GPS trip</a>
+<a href="profiles.png"><img loading="lazy" src="profiles.png" width="320" height="240" alt="Usage profiles · PIM Mesh Community 9.1">Usage profiles</a>
+<a href="settings.png"><img loading="lazy" src="settings.png" width="320" height="240" alt="Settings · PIM Mesh Community 9.1">Settings</a></div></div>
+
 <section id="questions"><h2>Practical questions</h2><div><details id="disponibilite" open><summary>Where can I download firmware 9.1?</summary><p>On the GitHub v9.1.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing.</p></details>
 <details><summary>How do I message someone without internet?</summary><p>Use a LoRa T-Deck and a MeshCore contact on a compatible profile. Messages can travel directly or through repeaters. Use the keyboard to write without a phone.</p></details>
 <details><summary>Do maps require GPS?</summary><p>You can browse maps stored on microSD without GPS. A GPS receiver with a valid fix lets you recenter and locate measurements.</p></details>
 <details><summary>Why do signal bars disappear?</summary><p>Bars fade as the reading ages. Missing bars do not mean every repeater is out of range. A name appears when the repeater can be identified.</p></details>
 <details><summary>Does Community work with Meshtastic?</summary><p>Community uses MeshCore. This edition excludes the private Duo bridge to Meshtastic, weather station feed and internal PIM updates.</p></details>
-<details><summary>Where do the images come from?</summary><p>LILYGO provides the photo. The six gallery menus come from the 9.0 LVGL test bench. The name and radio selection screens come from 9.1.</p></details>
+<details><summary>Where do the images come from?</summary><p>The T-Deck Plus photo is from LILYGO. All eight screens were rendered from Community 9.1 code on the PIM LVGL test bench using sample data.</p></details>
 <details><summary>Which firmware is for the SenseCAP Solar Node P1-Pro repeater?</summary><p>PIM Mesh RC6 beta runs on the 868 MHz solar repeater. Check the indicator lights and prepare the UF2 file for transfer over USB-C. This file is incompatible with the T-Deck.</p></details></div></section>
 <section id="pim">
  <h2>The project at PIM</h2>

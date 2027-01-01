@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Community 9.1 · Captures et parcours multilingues
+
+Avant, six menus et la mesure GPS restaient en français dans les autres langues. Les huit vues de chaque langue viennent désormais de deux rendus identiques du banc LVGL de Community 9.1. La galerie, les guides HTML et PDF téléchargeables et les aperçus de partage suivent la langue choisie. Les libellés reprennent les menus de l’app. L’accueil rapproche les réseaux locaux et les retours GitHub. Les prérequis et la sauvegarde précèdent le téléchargement. Les références du matériel sont regroupées séparément. Aucun changement de firmware.
+
 ## Cartes de rues jusqu’au zoom 15
 
 Le catalogue ne proposait que des fonds régionaux aux zooms 4 à 10. Les quatre pages et guides permettent désormais de préparer sur ordinateur un ZIP local pour microSD aux zooms 11 à 15, ou de télécharger des archives nationales OSM Bright via Oxed. Le firmware et les cartes Wi-Fi restent inchangés.

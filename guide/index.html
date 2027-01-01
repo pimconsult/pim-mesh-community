@@ -19,7 +19,7 @@
 <meta property="og:title" content="Guide terrain · MeshCore sur T-Deck | PIM Mesh 9.1">
 <meta property="og:description" content="Préparez votre T-Deck, choisissez le réseau MeshCore, testez un message et lisez les mesures GPS aller-retour. Guide illustré avec dépannage et liste à cocher.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/preview91.png">
 <meta property="og:image:alt" content="PIM Mesh Community · Photo officielle du T-Deck Plus par LILYGO">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -100,7 +100,7 @@
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/",
       "description": "PIM Mesh Community est un firmware MeshCore pour LILYGO T-Deck et T-Deck Plus. Envoyez des messages par radio LoRa, consultez vos cartes hors ligne et testez la liaison avec un relais pendant votre marche.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/preview91.png",
       "softwareHelp": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/guide/"
       }
@@ -112,7 +112,7 @@
 </head>
 <body class="manual">
 <a class="skip" href="#contenu">Aller au contenu</a><header><a class="brand" href="../"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Langue"><a lang="fr" hreflang="fr" href="../guide/?lang=fr" aria-current="page">Français</a><a lang="nl" hreflang="nl" href="../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../en/guide/?lang=en">English</a><a lang="de" hreflang="de" href="../de/guide/?lang=de">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Guide terrain · LILYGO T-Deck</h1><p>Préparez votre T-Deck, choisissez le réseau MeshCore, testez un message et lisez les mesures GPS aller-retour. Guide illustré avec dépannage et liste à cocher.</p><button hidden id="print">Imprimer ou enregistrer en PDF</button></div>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Guide terrain · LILYGO T-Deck</h1><p>Préparez votre T-Deck, choisissez le réseau MeshCore, testez un message et lisez les mesures GPS aller-retour. Guide illustré avec dépannage et liste à cocher.</p><div class="actions"><a class="pdf" download href="PIM-Mesh-9.1-FR.pdf">Télécharger le guide PDF</a><button hidden id="print">Imprimer</button></div></div>
 <div class="pages"><nav id="toc" aria-label="Sommaire"><strong>Sommaire</strong><a href="#check">Avant le départ</a>
 <a href="#start">Premier démarrage</a>
 <a href="#radio">Réseau radio</a>
@@ -161,16 +161,16 @@
 <li>Vérifiez que la réponse cite bien le test A. Cet échange peut avoir emprunté des relais. Pour mesurer la liaison directe avec un relais, lancez la sortie GPS.</li></ol><p>Citez un message dans votre réponse. Combinez favoris, activité récente, distance GPS et réceptions directes pour retrouver un contact. L’archivage sur microSD est facultatif.</p>
 <p>Glissez depuis le haut pour accéder aux raccourcis. Les profils d’affichage règlent l’écran et les alertes. Le journal Bluetooth aide à suivre le jumelage. Consultez aussi l’analyse radio et la batterie.</p>
 </section>
-<section id="gps"><h2>Sortie GPS</h2>
+<section id="gps"><h2>Sortie GPS</h2><img class="screen" src="../outils.png" width="320" height="240" alt="Outils · PIM Mesh Community 9.1">
 <h3>Exercice sur deux points</h3><ol><li>Vérifiez l’antenne et le profil radio. Insérez votre microSD, ouvrez Carte SD puis Zones SD. Activez le GPS et attendez une position valide pour localiser les mesures.</li>
-<li>Dans Outils → Sortie GPS, démarrez la sortie libre. Un appel direct aux relais est prévu toutes les 31 à 35 secondes pendant trois heures maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.</li>
+<li>Outils → Sortie GPS → Démarrer la sortie libre. Un appel direct aux relais est prévu toutes les 31 à 35 secondes pendant trois heures maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.</li>
 <li>Au point A, attendez plusieurs échanges. Notez l’heure, le nom du relais et chaque paire de valeurs Aller et Retour. Notez aussi les appels sans réponse.</li>
 <li>Au point B, gardez le même profil, la même orientation de l’antenne et la même durée d’observation. Comparez les mesures du même relais. Si le nom change, séparez les relevés.</li>
 <li>Terminez la sortie, confirmez et attendez la fin de l’écriture sur microSD. En cas d’erreur, le journal peut être incomplet. Retirez les coordonnées sensibles avant de le partager.</li></ol>
 </section>
 <section id="snr"><h2>Lire les résultats</h2>
 <h3>Exemple de lecture</h3><div class="directions"><div><strong>T-Deck → relais</strong>Aller &nbsp; +5,5 dB</div><div><strong>Relais → T-Deck</strong>Retour &nbsp; +7,5 dB</div></div>
-<p>Aller mesure la réception par le relais et Retour celle du T-Deck. Les valeurs sont des rapports signal sur bruit en dB. Sans réponse, on ignore lequel des deux trajets a échoué.</p><figure><img src="../trip.png" width="320" height="240" alt="Sortie GPS · Community 9.0"><figcaption>Sur cet écran de démonstration en français (9.0), le relais reçoit l’appel à +5,5 dB et le T-Deck reçoit la réponse à +7,5 dB. Le champ GPS affiche « -- ». Ce relevé n’a donc pas de position valide.</figcaption></figure><aside><p>Exemple pour la même liaison, −5 dB à l’aller et −9 dB au retour. Le rapport signal sur bruit est plus faible au retour. Ces valeurs ne mesurent ni distance ni taux de livraison.</p></aside>
+<p>Aller mesure la réception par le relais et Retour celle du T-Deck. Les valeurs sont des rapports signal sur bruit en dB. Sans réponse, on ignore lequel des deux trajets a échoué.</p><figure><img src="../trip.png" width="320" height="240" alt="Sortie GPS · PIM Mesh Community 9.1"><figcaption>Sur cet écran de la 9.1, le relais reçoit l’appel à +5,5 dB et le T-Deck reçoit la réponse à +7,5 dB. Le champ GPS affiche « -- ». Le relevé n’a donc pas de position valide.</figcaption></figure><aside><p>Exemple pour la même liaison, −5 dB à l’aller et −9 dB au retour. Le rapport signal sur bruit est plus faible au retour. Ces valeurs ne mesurent ni distance ni taux de livraison.</p></aside>
 </section>
 <section id="help"><h2>Dépannage</h2>
 <h3>Pas de réponse</h3><p>Revenez au point A. Comparez le canal et le profil des deux appareils, puis refaites le test de proximité. Un seul silence ne permet pas de localiser la panne.</p>
@@ -181,6 +181,6 @@
 <p><a href="https://pim-consult.be/#contact">Contacter PIM</a></p></aside>
 </section>
 </article></div></main>
-<footer><span>PIM Consult SRL · Belgique</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Retour en haut</a></footer>
+<footer><a href="../#community">Communauté</a><span>PIM Consult SRL · Belgique</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Retour en haut</a></footer>
 <script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
 </body></html>

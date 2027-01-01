@@ -94,9 +94,11 @@ De mappen tonen zoomniveaus, zonder dekking van elke plek te garanderen. Control
 
 ## Eén route, twee richtingen
 
+![GPS-rit](trip.png)
+
 Hoort de repeater u even goed als u hem hoort? De twee metingen kunnen sterk verschillen.
 
-Start de vrije rit via Tools → GPS-rit. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.
+Tools → GPS-rit → Vrije rit starten. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.
 
 Heen meet de ontvangst bij de repeater en Terug die bij de T-Deck. Beide waarden geven de signaal-ruisverhouding in dB. Zonder antwoord blijft onduidelijk in welke richting de verbinding uitviel.
 

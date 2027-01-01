@@ -94,9 +94,11 @@ Ordner zeigen Zoomstufen, garantieren jedoch keine vollständige Abdeckung. Prü
 
 ## Eine Tour, beide Richtungen
 
+![GPS-Tour](trip.png)
+
 Empfängt der Repeater Sie genauso gut wie Sie ihn? Die Messwerte können stark voneinander abweichen.
 
-Starten Sie die freie Tour unter Werkzeuge → GPS-Tour. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.
+Werkzeuge → GPS-Tour → Freie Tour starten. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.
 
 Der Hinweg misst den Empfang am Repeater, der Rückweg am T-Deck. Beide Werte geben den Signal-Rausch-Abstand in dB an. Fehlt die Antwort, bleibt offen, welche Richtung ausgefallen ist.
 
