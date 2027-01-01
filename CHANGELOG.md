@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Répéteur RC6 · Téléchargement de l’UF2 depuis le navigateur
+
+Le kit source demandait de compiler localement avec Python et Git. Le [nouveau bouton](https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2) effectue la liaison dans le navigateur avec la bibliothèque ARM d’origine récupérée chez Adafruit. L’UF2 est vérifié avant téléchargement. Les sources correspondantes, les notices et les instructions de réédition des liens sont disponibles dans [sensecap/uf2](sensecap/uf2/). La version radio et la procédure USB restent les mêmes.
+
 ## Community 9.0.1 · Bluetooth et premier démarrage
 
 La 9.0 décrivait la visibilité du nom. La [9.0.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.1) recommande aussi un pseudo court et rappelle de ne pas utiliser de données personnelles. Le T-Deck demande plus tôt au téléphone un délai de supervision adapté. Une interruption temporaire des notifications peut désormais être suivie d’une nouvelle tentative d’envoi. Le guide indique les limites des essais.

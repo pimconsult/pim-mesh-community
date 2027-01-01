@@ -10,6 +10,8 @@
 <link rel="icon" href="../favicon.svg">
 <link rel="stylesheet" href="guide.css">
 <script defer src="guide.js"></script>
+<script defer src="linker.js"></script>
+<script defer src="download.js"></script>
 </head>
 <body>
 <a class="skip" href="#guide">Aller au guide</a>
@@ -23,7 +25,7 @@
 <p class="tag"><b></b>Bêta publique &nbsp; / &nbsp; RC6</p>
 <h1>Le répéteur<br>solaire <em>PIM Mesh</em></h1>
 <p>Sur le <strong>SenseCAP Solar Node P1-Pro</strong>, repérez une perte de réception, lisez les voyants et préservez la batterie quand le soleil manque.</p>
-<div class="actions"><a class="btn" href="#installer">Préparer la RC6 <span>↓</span></a><a href="#boitier">Explorer le boîtier</a></div>
+<div class="actions"><a class="btn" href="#uf2">Télécharger l’UF2 <span>↓</span></a><a href="#boitier">Explorer le boîtier</a></div>
 <small>MeshCore Repeater 1.19.0 · 868 MHz · Installation USB-C</small>
 </div></section>
 <section class="chapter" id="boitier">
@@ -77,13 +79,20 @@
 <details><summary>Conserver les réglages et reprendre après un blocage</summary><p>Avant de remplacer les préférences, les régions ou les accès, la RC6 écrit et contrôle la nouvelle copie. Elle sauvegarde aussi les connexions récentes à l’arrêt. Conservez votre propre sauvegarde.</p><p>Un minuteur matériel redémarre la carte si le programme cesse de le réarmer pendant 30 s. La version intègre aussi les corrections MeshCore de dérive au débordement du compteur de temps et de gestion des permissions. Aucun réglage supplémentaire.</p></details>
 </div></div></section>
 <div class="night"><section id="installer" class="chapter wrap">
-<p class="tag">04 &nbsp; / &nbsp; Installation sur table</p><h2>Préparer son P1-Pro</h2>
-<p class="intro">Ce ZIP contient les sources modifiées et le programme qui crée votre fichier UF2 sur ordinateur. Prévoyez Python 3.9 ou plus récent, Git, Internet et un câble USB-C de données. Aucune mise à jour par radio LoRa avec la RC6.</p>
-<div class="actions"><a class="btn" href="pim-mesh-rc6.zip" download>Télécharger le kit RC6 <span>↓</span></a><a href="SHA256SUMS">Somme SHA-256</a></div>
+<p class="tag">04 &nbsp; / &nbsp; Installation sur table</p><h2 id="uf2">Préparer son P1-Pro</h2>
+<div>
+<p class="intro">Votre navigateur prépare le fichier USB-C du <strong>SenseCAP Solar Node P1-Pro 868 MHz</strong>. Un clic suffit, sans installer de logiciel ni compiler. Laissez le répéteur débranché pendant le téléchargement.</p>
+<div class="actions"><button type="button" class="btn" id="build-uf2" disabled>Télécharger la RC6 en UF2 <span aria-hidden="true">↓</span></button><a href="uf2/SHA256SUMS">SHA-256 de l’UF2</a></div>
+<p role="status" id="progress"></p>
+<a id="save-uf2" hidden>Enregistrer le fichier UF2 vérifié</a>
+<noscript>Activez JavaScript pour obtenir le fichier UF2 ou utilisez le kit source.</noscript>
+<p class="terms">Internet requis. Au clic, le navigateur récupère la <a href="https://github.com/adafruit/Adafruit_nRFCrypto/blob/2be11062ac56cf75a9a8b8ed087ad495421403f4/src/cortex-m4/license.txt">bibliothèque ARM</a> chez Adafruit via GitHub. Il effectue la liaison sur votre appareil et vérifie l’empreinte finale avant de lancer le téléchargement. Aucun accès au répéteur. La RC6 ne permet pas la mise à jour par radio LoRa.</p>
+<p class="terms">Cette version utilise des bibliothèques sous LGPL, dont le cœur Arduino nRF52, MicroNMEA et Arduino_LPS22HB. Consultez les <a href="uf2/NOTICES.txt">licences et mentions</a>, les <a href="uf2/pim-rc6-deps.zip" download>sources correspondantes</a> et les <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/uf2">instructions de modification et de liaison</a>.</p>
+</div>
 <div class="pair">
 <figure><div class="device ports"><img loading="lazy" src="device.png" alt="Repère 8 pour le bouton RST et 15 pour le connecteur USB-C"><i></i><i></i></div><figcaption>8 · RST, deuxième bouton en partant de la gauche &nbsp; / &nbsp; 15 · USB-C</figcaption>
 <p><strong>Uniquement pour le SenseCAP Solar Node P1-Pro 868 MHz.</strong> Le T-Deck utilise <a href="../">PIM Mesh Community</a>. Cette bêta a été compilée et contrôlée hors ligne. La procédure complète sur votre matériel reste à valider.</p></figure>
-<div><details open><summary>1. Sauvegarder et créer l’UF2</summary><p>Gardez votre ancien firmware, l’identité et les réglages en lieu sûr. Vérifiez que vous savez les restaurer. Sans retour arrière possible, restez à l’étape de compilation.</p><p>Comparez le SHA-256 du ZIP au fichier fourni. Extrayez dans un chemin court sans espace. Lisez README.md et NOTICES.md. Sous Windows, lancez <code>Construire.cmd</code>. Sinon, lancez <code>python3 -B construire.py</code>. Attendez le fichier <code>PIM-Mesh-RC6-*.uf2</code>. Le programme n’écrit rien sur la carte.</p></details>
+<div><details open><summary>1. Vérifier le fichier et sauvegarder</summary><p>Le fichier attendu est <code>PIM-Mesh-SenseCAP-P1-Pro-v1.19.0-pim1rc6.uf2</code>. Comparez son empreinte avec le SHA-256 indiqué ci-dessus en cas de doute. Ne copiez aucun ZIP sur la carte.</p><p>Conservez votre ancien firmware, votre identité et vos réglages. Vérifiez que vous savez les restaurer. Sans retour arrière possible, arrêtez-vous avant le flash.</p></details>
 <details><summary>2. Installer par USB-C et vérifier les accès</summary><p>Vérifiez antenne, fréquence et puissance avant mise sous tension. Une annonce radio peut partir dès le démarrage. Connectez le P1-Pro, appuyez rapidement deux fois sur RST, puis copiez uniquement l’UF2 sur le volume du chargeur. Si le volume n’apparaît pas, arrêtez-vous. Attendez la fin du transfert et le redémarrage.</p><p>Console USB à 115200 bauds, tapez <code>ver</code> et vérifiez <code>v1.19.0-pim1rc6</code>. Sur une installation neuve, l’accès administrateur reste fermé jusqu’à la définition du mot de passe. Tapez <code>password &lt;secret&gt;</code> en remplaçant le paramètre par 8 à 15 caractères ASCII aléatoires. La console locale permet également la gestion des clés. Protégez son accès. Le secret s’affiche en clair. Ne partagez pas la console. Vérifiez les accès existants lors d’une mise à jour.</p></details>
 <details><summary>3. Choisir le profil du réseau</summary><p>En USB uniquement, utilisez la commande correspondant au réseau visé. Vérifiez que la réponse confirme l’enregistrement puis tapez <code>reboot</code> et contrôlez avec <code>get radio</code>.</p>
 <table><caption>869,618 MHz · largeur 62,5 kHz</caption><thead><tr><th>Pays</th><th>Commande</th><th>SF / CR</th></tr></thead><tbody><tr><td>Belgique</td><td><code>country be</code></td><td>8 / 8</td></tr><tr><td>France</td><td><code>country fr</code></td><td>8 / 8</td></tr><tr><td>Luxembourg</td><td><code>country lu</code></td><td>8 / 8</td></tr><tr><td>Pays-Bas</td><td><code>country nl</code></td><td>7 / 5</td></tr></tbody></table>
@@ -93,7 +102,8 @@
 </main>
 <footer class="wrap">
 <h2>Sources et crédits</h2>
-<p>Développement indépendant de PIM Consult basé sur <a href="https://github.com/meshcore-dev/MeshCore/tree/repeater-v1.19.0">MeshCore Repeater 1.19.0</a>. Les <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/kit">sources du kit</a> sont sous licence MIT. Les bibliothèques nécessaires à la compilation ont leurs propres conditions, détaillées dans NOTICES.md.</p>
+<p>Pour modifier le firmware ou le compiler vous-même, téléchargez le <a href="pim-mesh-rc6.zip" download>kit source RC6</a> et sa <a href="SHA256SUMS">somme SHA-256</a>. Cette option demande Python 3.9 ou plus récent, Git et Internet. Consultez le fichier README.md inclus.</p>
+<p>Développement indépendant de PIM Consult basé sur <a href="https://github.com/meshcore-dev/MeshCore/tree/repeater-v1.19.0">MeshCore Repeater 1.19.0</a>. Les <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/kit">sources du kit</a> sont sous licence MIT. Les composants tiers conservent leurs propres licences. La disponibilité du fichier pour votre P1-Pro ne vaut pas autorisation de le redistribuer.</p>
 <p>Vues du Solar Node par <a href="https://wiki.seeedstudio.com/meshtastic_solar_node/">Seeed Studio</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/solar-node.png">Panneau</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/interactive.png">Commandes</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/part-list.png">Kit</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/install-bat-gps.png">Batterie</a>. Conformément à la <a href="https://wiki.seeedstudio.com/License/">licence du wiki</a>, les vues et leurs adaptations par PIM (cadrage, repères, légendes et simulation lumineuse) sont diffusées sous <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Les indications lumineuses de cette page concernent la RC6.</p>
 <nav aria-label="Liens utiles"><a href="../">PIM Mesh Community</a><a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a><a href="https://pim-consult.be/#contact">Contacter PIM</a></nav></footer>
 </body></html>

@@ -1,0 +1,4 @@
+*.objpack binary
+layout.json -text
+NOTICES.txt -text
+SHA256SUMS -text
