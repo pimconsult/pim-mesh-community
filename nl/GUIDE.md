@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.2 · Veldgids
+# PIM Mesh Community 9.3 · Veldgids
 
 **[Veldgids openen](https://pimconsult.github.io/pim-mesh-community/nl/guide/?lang=nl)**
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests en beperkingen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Tests en beperkingen (FR)](../VALIDATION.md)
 
 [Installatie en herstel](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de wee
 
 ## Offlinekaarten per land
 
-[Stratenkaart · Zoom 15](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#streets) · Maak op uw computer een lokale ZIP voor zoomniveau 11 tot 15 of download een heel land als ZIP. Een los PMTiles-bestand werkt niet. Bestanden in /pimmap hebben voorrang op /tiles.
+[Stratenkaart · Zoom 15](https://pimconsult.github.io/pim-mesh-community/nl/t-deck/?lang=nl#streets) · Maak op uw computer een lokale ZIP voor zoomniveau 11 tot 15 of download een heel land als ZIP. Een los PMTiles-bestand werkt niet. Bestanden in /pimmap hebben voorrang op /tiles.
 
-Met versie 9.2 kunt u via wifi op de T-Deck een gebied van 2, 4 of 6 km rond het midden van de kaart downloaden. Kies Straten Z15 voor straatdetails. De landkaarten blijven beschikbaar op zoomniveau 4 tot 10.
+Kies op de T-Deck via wifi Land Z15 voor een gedetailleerde landkaart, Licht Z10 voor een overzicht of Straten Z15 voor een vierkant van 2, 4 of 6 km rond het getoonde middelpunt.
+
+![Land Z15 · Controleer de downloadgrootte en de vrije ruimte. (LVGL 9.3)](size93.png)
 
 ![Straten Z15 · Controleer het middelpunt en de breedte voordat u op OK HTTPS tikt. (LVGL 9.2)](streets92.png)
 
@@ -74,7 +76,7 @@ Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bie
 
 [België](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Nederland](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxemburg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Europees Frankrijk](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Duitsland](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Zwitserland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Verenigd Koninkrijk](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
 
-[Regio’s](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#atlas) · [Grootte, zoom en SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+[Regio’s](https://pimconsult.github.io/pim-mesh-community/nl/t-deck/?lang=nl#atlas) · [Grootte, zoom en SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
 [Made with Natural Earth](https://www.naturalearthdata.com/) · Plaatsnamen bewerkt op basis van [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
@@ -82,11 +84,29 @@ Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit.
 
 Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.
 
+### Een land downloaden via wifi
+
+Sluit de T-Deck aan op de stroom, maak een back-up van de microSD en controleer de beveiligde wifi en de klok. Open Kaart → SD-zones → Land / straat. Kies België, Nederland, Frankrijk, Duitsland, Zwitserland of het Verenigd Koninkrijk (Britannië) en tik op Land Z15 → Grootte. Als wifi opstart, wacht dan op de verbinding en tik opnieuw op Grootte.
+
+De grootte in MB geldt voor de maandelijkse ZIP van Oxed voor zoomniveau 0 tot 15. De T-Deck leest het bestand in delen via HTTPS en bewaart de tegels in /pimmap. Bestaande bestanden in /pimmap en /tiles blijven behouden. De server bundle.tiles.coalition.space ontvangt uw IP-adres en de aanvraag voor het gekozen land.
+
+Controleer de vrije ruimte op de microSD voordat u op Download tikt. De Belgische ZIP van januari 2027 is 1,09 GB groot en bevat 81.220 tegels, waarvan 60.507 op zoomniveau 15. Met clusters van 32 KiB nemen de tegels alleen al 2,73 GB in beslag, zonder de mappen. Houd extra ruimte vrij. De grootte verschilt per maand en per kaart.
+
+Houd dit scherm open en actief. De overdracht stopt als u op Stop tikt, het scherm verlaat of de pincodevergrendeling ingaat. Kies om te hervatten hetzelfde land en daarna Land Z15 → Grootte → Download. Het laatste hervattingspunt geldt alleen voor hetzelfde archief. Als de maandversie verandert, begint het lezen van voren af aan en blijven bestaande tegels voorrang houden.
+
+Oxed biedt geen Land Z15-archief voor Luxemburg. Kies voor een overzicht van een van de zeven landen Licht Z10 → OK HTTPS (zoomniveau 4 tot 10).
+
+Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen.
+
+Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.
+
+### Straten in de buurt downloaden
+
 Gebruik een microSD, beveiligde wifi en de juiste tijd. Open Tools → SD-zones voor uw huidige positie. Voor een andere plaats centreert u de kaart op die plaats en tikt u op SD-zones op de kaart. Open Land / straat → Straten Z15. Controleer de getoonde coördinaten, kies een breedte van 2, 4 of 6 km en tik op OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik opnieuw op OK HTTPS.
 
 De T-Deck vraagt de ontbrekende tegels op zoomniveau 11 tot 15 op bij Oxed, met een maximum van 180 tegels. Kies een kleiner gebied als u de limiet overschrijdt. Bestaande bestanden blijven behouden. Houd het scherm actief als u een pincode hebt ingesteld. Tik op Stop om te onderbreken. Selecteer hetzelfde gebied opnieuw om verder te gaan.
 
-Kies voor een volledig land het land in Land / straat en bevestig met OK HTTPS. De landkaarten dekken zoomniveau 4 tot 10. Kies voor 7 × 5 tegels op alleen het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik voor de bevestiging opnieuw op Internet. Op zoomniveau 11 tot 15 gebruikt deze optie standaard Oxed. Alleen de optie Internet geeft voorrang aan een eigen server.
+Kies voor 7 × 5 tegels op alleen het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik voor de bevestiging opnieuw op Internet. Op zoomniveau 11 tot 15 gebruikt deze optie standaard Oxed. Alleen de optie Internet geeft voorrang aan een eigen server.
 
 Voor stratenkaarten ontvangt de server van Oxed (tiles.coalition.space) uw IP-adres en de nummers van de opgevraagde tegels. De T-Deck stuurt uw exacte gps-positie niet mee met deze download. De tegelnummers kunnen het bekeken gebied onthullen.
 

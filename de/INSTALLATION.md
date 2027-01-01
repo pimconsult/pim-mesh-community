@@ -1,8 +1,8 @@
-# PIM Mesh Community 9.2 · Installation und Wiederherstellung
+# PIM Mesh Community 9.3 · Installation und Wiederherstellung
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
 
 **Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.**
 
@@ -10,9 +10,9 @@
 
 ## Gerät vorbereiten
 
-Wählen Sie unter GitHub Release v9.2.0 die ZIP-Datei von PIM Mesh Community für T-Deck 16 MiB und die SHA-256-Prüfsumme. Die automatischen Quellcodearchive enthalten keine Firmware. Sichern Sie Ihr Gerät vor dem Schreiben.
+Wählen Sie unter GitHub Release v9.3.0 die ZIP-Datei von PIM Mesh Community für T-Deck 16 MiB und die SHA-256-Prüfsumme. Die automatischen Quellcodearchive enthalten keine Firmware. Sichern Sie Ihr Gerät vor dem Schreiben.
 
-[PIM-Mesh-Community-9.2-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · `PIM-Mesh-Community-9.2-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.3-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
 
 Sichern Sie die microSD separat. Speichern Sie die Flash-Sicherung auf einem verschlüsselten, nicht freigegebenen Laufwerk. Sie enthält vertrauliche Daten. Geben Sie sie nicht weiter und verwenden Sie sie nur auf dem Originalgerät.
 
@@ -21,13 +21,13 @@ Schließen Sie die passende Antenne an und verwenden Sie ein USB-Datenkabel und 
 Vergleichen Sie den SHA-256-Wert der ZIP-Datei mit der .zip.sha256-Datei der Veröffentlichung. Entpacken Sie das ZIP und prüfen Sie das Abbild mit PowerShell oder unter Linux mit sha256sum.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
+Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.3-T-Deck-16MB.factory.bin
 ```
 
 SHA-256 · 16 777 216 B
 
 ```text
-3d31b2beb5ffbb8e92e36eac5ad8d4320ca881c34e3772ed5872569ab3e4ce54
+f93a2c965b82719f6f8464a771b639f82177cf0ba7bdcc747cbd1220ce29154b
 ```
 
 ## Sichern Sie Ihr T-Deck
@@ -53,8 +53,8 @@ esptool --chip esp32s3 --port PORT verify-flash 0x0 my-tdeck-backup.bin
 Fahren Sie nur nach erfolgreicher Prüfung der Sicherung fort. Bei Fehlern abbrechen. Schreiben Sie aus dem entpackten Verzeichnis nur die .factory.bin-Datei an 0x0. Schreiben Sie niemals ein ZIP, eine Objektdatei oder eine einzelne Anwendung an diese Adresse.
 
 ```text
-esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
-esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.3-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.3-T-Deck-16MB.factory.bin
 ```
 
 Prüfen Sie die 16 MiB vor dem ersten normalen Start. Anschließend ändert die Initialisierung den Speicher. Warten Sie, bis sie abgeschlossen ist.
@@ -74,7 +74,7 @@ GPS bestimmt ein Gebiet, in dem mehrere Netze aktiv sein können. Vergleichen Si
 USB-Prüfung mit 115200 Baud, Befehl PIM6 mit Zeilenumbruch
 
 ```text
-PIMPROD 90200
+PIMPROD 90300
 PIMCOMMUNITY T-Deck
 ```
 

@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.2 · Praxisleitfaden
+# PIM Mesh Community 9.3 · Praxisleitfaden
 
 **[Praxisleitfaden öffnen](https://pimconsult.github.io/pim-mesh-community/de/guide/?lang=de)**
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
 
 [Installation und Wiederherstellung](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile r
 
 ## Offlinekarten nach Land
 
-[Straßenkarten · Zoom 15](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#streets) · Erstellen Sie am Computer eine lokale ZIP-Datei für Zoomstufen 11 bis 15 oder laden Sie ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht. Dateien unter /pimmap haben Vorrang vor /tiles.
+[Straßenkarten · Zoom 15](https://pimconsult.github.io/pim-mesh-community/de/t-deck/?lang=de#streets) · Erstellen Sie am Computer eine lokale ZIP-Datei für Zoomstufen 11 bis 15 oder laden Sie ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht. Dateien unter /pimmap haben Vorrang vor /tiles.
 
-Mit Version 9.2 lädt das T-Deck über WLAN einen Ausschnitt von 2, 4 oder 6 km um die Kartenmitte. Wählen Sie Straßen Z15 für Straßendetails. Länderkarten decken weiterhin die Zoomstufen 4 bis 10 ab.
+Wählen Sie am T-Deck über WLAN Land Z15 für eine detaillierte Landeskarte, Klein Z10 für die Übersicht oder Straßen Z15 für einen quadratischen Ausschnitt von 2, 4 oder 6 km um den angezeigten Mittelpunkt.
+
+![Land Z15 · Downloadgröße und freien Speicher prüfen. (LVGL 9.3)](size93.png)
 
 ![Straßen Z15 · Prüfen Sie Mittelpunkt und Breite vor dem Tippen auf OK HTTPS. (LVGL 9.2)](streets92.png)
 
@@ -74,7 +76,7 @@ Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersich
 
 [Belgien](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Niederlande](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxemburg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Frankreich in Europa](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Deutschland](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Schweiz](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Vereinigtes Königreich](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
 
-[Regionen](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#atlas) · [Größen, Zoomstufen und SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+[Regionen](https://pimconsult.github.io/pim-mesh-community/de/t-deck/?lang=de#atlas) · [Größen, Zoomstufen und SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
 [Made with Natural Earth](https://www.naturalearthdata.com/) · Ortsdaten bearbeitet nach [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
@@ -82,11 +84,29 @@ Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv
 
 Bei gleicher Kachel hat /pimmap Vorrang vor /tiles. Falls Sie das Gebiet bereits per WLAN geladen haben, sichern Sie /pimmap und aktualisieren Sie auch dort die betreffenden Dateien. Behalten Sie andere Karten bei.
 
+### Ein Land über WLAN herunterladen
+
+Schließen Sie das T-Deck an die Stromversorgung an. Sichern Sie die microSD und prüfen Sie das passwortgeschützte WLAN und die Uhrzeit. Öffnen Sie Karte → SD-Gebiete → Land / Wege. Wählen Sie Belgien, die Niederlande, Frankreich, Deutschland, die Schweiz oder das Vereinigte Königreich (Britannien) und dann Land Z15 → Größe. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie erneut auf Größe.
+
+Die Größe in MB bezieht sich auf das monatliche ZIP-Archiv von Oxed für die Zoomstufen 0 bis 15. Das T-Deck liest es blockweise über HTTPS und speichert die Kacheln unter /pimmap. Vorhandene Dateien unter /pimmap und /tiles bleiben erhalten. Der Server bundle.tiles.coalition.space erhält Ihre IP-Adresse und die Anfrage für das ausgewählte Land.
+
+Prüfen Sie den freien Speicherplatz auf der microSD, bevor Sie auf Laden tippen. Das belgische ZIP-Archiv vom Januar 2027 ist 1,09 GB groß und enthält 81.220 Kacheln, davon 60.507 auf Zoomstufe 15. Bei einer Clustergröße von 32 KiB belegen allein die Kacheln 2,73 GB, ohne Ordner. Planen Sie zusätzlichen Speicherplatz ein. Die Größe hängt vom Monat und von der Speicherkarte ab.
+
+Lassen Sie diese Ansicht geöffnet und den Bildschirm aktiv. Stopp, ein Wechsel der Ansicht oder die PIN-Sperre unterbrechen die Übertragung. Wählen Sie zum Fortsetzen dasselbe Land und dann Land Z15 → Größe → Laden. Der letzte Speicherpunkt gilt nur für dasselbe Archiv. Bei einer neuen Monatsversion beginnt das Lesen von vorn. Vorhandene Kacheln behalten Vorrang.
+
+Oxed bietet für Luxemburg kein Land-Z15-Archiv an. Für die Übersicht eines der sieben Länder wählen Sie Klein Z10 → OK HTTPS (Zoomstufen 4 bis 10).
+
+Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen.
+
+„Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.
+
+### Straßen in der Umgebung herunterladen
+
 Verwenden Sie eine microSD, passwortgeschütztes WLAN und die richtige Uhrzeit. Öffnen Sie für Ihren Standort Werkzeuge → SD-Gebiete. Für einen anderen Ort zentrieren Sie die Karte dort und tippen direkt auf der Karte auf SD-Gebiete. Öffnen Sie Land / Wege → Straßen Z15. Prüfen Sie die angezeigten Koordinaten, wählen Sie eine Breite von 2, 4 oder 6 km und tippen Sie auf OK HTTPS. Wenn das WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf OK HTTPS.
 
 Das T-Deck fordert bei Oxed die fehlenden Kacheln der Zoomstufen 11 bis 15 an, höchstens 180 Kacheln. Wählen Sie bei Überschreitung einen kleineren Ausschnitt. Vorhandene Dateien bleiben erhalten. Wenn Sie eine PIN eingerichtet haben, halten Sie das Display aktiv. Tippen Sie zum Unterbrechen auf Stopp. Wählen Sie zum Fortsetzen denselben Ausschnitt erneut aus.
 
-Wählen Sie für ein ganzes Land unter Land / Wege das Land aus und bestätigen Sie mit OK HTTPS. Länderkarten decken die Zoomstufen 4 bis 10 ab. Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.
+Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.
 
 Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.
 

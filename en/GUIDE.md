@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.2 · Field guide
+# PIM Mesh Community 9.3 · Field guide
 
 **[Open the field guide](https://pimconsult.github.io/pim-mesh-community/en/guide/?lang=en)**
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
 
 [Installation and recovery](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Swipe down from the top for shortcuts. Display profiles adjust the screen and al
 
 ## Offline maps by country
 
-[Street maps · Zoom 15](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#streets) · On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.
+[Street maps · Zoom 15](https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#streets) · On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.
 
-With version 9.2, your T-Deck can download a 2, 4 or 6 km area around the map centre over Wi-Fi. Select Streets Z15 for street detail. Country maps still cover zoom levels 4 to 10.
+Over Wi-Fi on the T-Deck, select Country Z15 for a detailed country map, Light Z10 for an overview or Streets Z15 for a 2, 4 or 6 km square around the displayed centre.
+
+![Country Z15 · Check the download size and free space first. (LVGL 9.3)](size93.png)
 
 ![Streets Z15 · Check the centre and width before tapping OK HTTPS. (LVGL 9.2)](streets92.png)
 
@@ -74,7 +76,7 @@ Download a ZIP to prepare your microSD card on a computer. These regional overvi
 
 [Belgium](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Netherlands](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxembourg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Metropolitan France](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Germany](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Switzerland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [United Kingdom](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
 
-[Regions](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#atlas) · [Sizes, zoom levels and SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+[Regions](https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#atlas) · [Sizes, zoom levels and SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
 [Made with Natural Earth](https://www.naturalearthdata.com/) · Town data adapted from [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
@@ -82,11 +84,29 @@ Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder
 
 For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.
 
+### Download a country over Wi-Fi
+
+Connect the T-Deck to power, back up your microSD card and check your password-protected Wi-Fi and clock. Open Map → SD areas → Maps / streets. Select Belgium, the Netherlands, France, Germany, Switzerland or the United Kingdom (Great Britain), then Country Z15 → Check size. If Wi-Fi is starting, wait for the connection and tap Check size again.
+
+The size in MB is the size of the monthly Oxed ZIP for zoom levels 0 to 15. The T-Deck reads it in chunks over HTTPS and saves tiles in /pimmap. It keeps existing files in /pimmap and /tiles. The server at bundle.tiles.coalition.space receives your IP address and the request for the selected country.
+
+Check the free space on the microSD card before tapping Download. The January 2027 Belgium ZIP is 1.09 GB and contains 81,220 tiles, including 60,507 at zoom 15. With 32 KiB allocation units, the tiles alone take 2.73 GB, excluding folders. Allow extra space. Sizes vary by month and card.
+
+Keep this screen open and awake. Tapping Stop, leaving the page or triggering the PIN lock interrupts the transfer. To resume, select the same country, then Country Z15 → Check size → Download. The last checkpoint only applies to the same archive. If the monthly version changes, reading restarts from the beginning and existing tiles keep priority.
+
+Oxed does not provide a Country Z15 archive for Luxembourg. For an overview of any of the seven countries, select Light Z10 → OK HTTPS (zoom levels 4 to 10).
+
+If “Retry · HTTPS” appears, check the clock and Wi-Fi. Wait a moment, then select the same country, Check size and Download. The T-Deck rejects incomplete blocks and responses that do not match the requested file.
+
+“Partial” means one or more local files could not be read. The T-Deck keeps them and continues downloading. Back up the microSD before repairing any files.
+
+### Download nearby streets
+
 Use a microSD card, password-protected Wi-Fi and the correct time. For your current position, open Tools → SD areas. For a different location, centre the map there and tap SD areas directly on the map. Open Maps / streets → Streets Z15. Check the displayed coordinates, choose a width of 2, 4 or 6 km and tap OK HTTPS. If Wi-Fi is starting, wait for the connection and tap OK HTTPS again.
 
 The T-Deck requests missing tiles at zoom levels 11 to 15 from Oxed, up to 180 tiles. If the area exceeds the limit, select a smaller one. Existing files are kept. If you have set a PIN, keep the screen awake. Tap Stop to interrupt the download. Select the same area again to resume.
 
-For a whole country, select it in Maps / streets and confirm with OK HTTPS. Country maps cover zoom levels 4 to 10. For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.
+For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.
 
 For street maps, the Oxed server (tiles.coalition.space) receives your IP address and the requested tile IDs. The T-Deck does not send your precise GPS position for this download. The tile IDs can reveal the area you are viewing.
 

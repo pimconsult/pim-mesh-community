@@ -1,4 +1,4 @@
-# PIM Mesh Community 9.2 pour LILYGO T-Deck
+# PIM Mesh Community 9.3 pour LILYGO T-Deck
 
 [Français](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [Nederlands](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [English](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [Deutsch](https://pimconsult.github.io/pim-mesh-community/de/?lang=de)
 
@@ -12,17 +12,18 @@ PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio L
 
 **[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/t-deck/#demo)** · [Guide terrain illustré](https://pimconsult.github.io/pim-mesh-community/guide/) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
-## [Télécharger Community 9.2 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0)
+## [Télécharger Community 9.3 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0)
 
-**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.2-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub ne contiennent pas le firmware du T-Deck.
+**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.3-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub ne contiennent pas le firmware du T-Deck.
 
 La distribution inclut les licences et le kit de réédition des liens pour Arduino-ESP32 et MicroNMEA sous GNU LGPL. Le code source complet de l’application PIM n’est pas publié.
 
-## Cartes et réseaux en 9.2
+## Cartes et réseaux en 9.3
 
 Au premier démarrage, sélectionnez le pays et le réseau de vos correspondants. En dehors des zones reconnues par Auto GPS, vérifiez le profil manuellement. Téléchargez les cartes indépendamment du firmware et complétez les tuiles manquantes en Wi-Fi avec le T-Deck.
 
-- [Cartes détaillées OSM Bright jusqu’au zoom 15](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#streets) · Sur le T-Deck, ouvrez **Outils → Zones SD → Pays / rues → Rues Z15**. Vérifiez le centre, choisissez une largeur de 2, 4 ou 6 km et confirmez avec **OK HTTPS**. Oxed reçoit les références des tuiles demandées, qui peuvent révéler la zone consultée. Le T-Deck complète les zooms 11 à 15. Les pays entiers restent aux zooms 4 à 10 en Wi-Fi. Le ZIP pour microSD reste disponible sur ordinateur.
+- [Pays Z15 en Wi-Fi](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#wifi-maps) · **Carte → Zones SD → Pays / rues**. Choisissez un pays puis **Pays Z15 → Voir taille → Télécharger**. Les archives Oxed couvrent les zooms 0 à 15 pour la Belgique, les Pays-Bas, la France, l’Allemagne, la Suisse et le Royaume-Uni. Prévoyez plus de place sur la microSD que la taille du ZIP affichée. Gardez le T-Deck alimenté et l’écran actif. En cas d’interruption, relancez le même pays pour reprendre avec la même archive. **Léger Z10** reste disponible pour les sept pays, Luxembourg compris.
+- [Cartes détaillées OSM Bright jusqu’au zoom 15](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#streets) · Sur le T-Deck, ouvrez **Outils → Zones SD → Pays / rues → Rues Z15**. Vérifiez le centre, choisissez une largeur de 2, 4 ou 6 km et confirmez avec **OK HTTPS**. Oxed reçoit les références des tuiles demandées, qui peuvent révéler la zone consultée. Le T-Deck complète les zooms 11 à 15. Le ZIP pour microSD reste disponible sur ordinateur.
 - [Cartes hors ligne par pays et par région](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#atlas)
 - [Communautés, profils radio et exemples de listes sur microSD](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#radio)
 
@@ -69,7 +70,7 @@ Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à p
 
 ## Périmètre et matériel
 
-- Le projet vise les **LILYGO T-Deck et T-Deck Plus** équipés d’un ESP32-S3, d’une radio SX1262 et de 16 Mio de flash. Seul le T-Deck Plus a été essayé physiquement pour cette version.
+- Le projet vise les **LILYGO T-Deck et T-Deck Plus** équipés d’un ESP32-S3, d’une radio SX1262 et de 16 Mio de flash.
 - Le GPS est nécessaire pour géolocaliser les mesures. Le partage de position est désactivé par défaut au premier paramétrage.
 - Prévoyez une **microSD** pour les fonds de carte et la conservation des sorties.
 - Community utilise **MeshCore**. Le pont Duo vers Meshtastic, les photos, la météo de station et les outils de mise à jour internes de PIM sont exclus de cette édition.

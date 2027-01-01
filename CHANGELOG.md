@@ -1,5 +1,11 @@
 # Historique de la publication
 
+## Community 9.3 · Pays détaillés en Wi-Fi
+
+La 9.2 proposait un aperçu national aux zooms 4 à 10 et les rues d’une zone locale aux zooms 11 à 15. La [9.3](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) ajoute le téléchargement en Wi-Fi d’un pays aux zooms 0 à 15 pour les six pays proposés par Oxed. La taille affichée correspond à l’archive réseau. La microSD peut nécessiter plus d’espace. La reprise est manuelle et nécessite la même archive mensuelle. Les tuiles existantes restent prioritaires.
+
+La rubrique des essais distingue les deux démarrages sur T-Deck Plus des transferts simulés sur le banc. Les guides en quatre langues montrent le choix du pays, la taille et la reprise après une interruption HTTPS.
+
 ## Choisir une radio MeshCore et retrouver le répéteur
 
 Avant, le menu omettait SenseCAP et les débutants devaient identifier seuls la bonne variante. Les quatre accueils distinguent désormais la radio Bluetooth MeshCore du T-Deck Plus livré avec Meshtastic, avec photos créditées et fiches chez les fournisseurs. Le menu indique le nom complet du répéteur. La page du P1-Pro rapproche ses références de la photo.

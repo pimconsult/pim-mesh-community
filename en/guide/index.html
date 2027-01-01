@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Field guide · MeshCore on T-Deck | PIM Mesh 9.2</title>
+<title>Field guide · MeshCore on T-Deck | PIM Mesh 9.3</title>
 <meta name="description" content="Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/en/guide/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/guide/">
@@ -16,10 +16,10 @@
 <meta name="theme-color" content="#102c48">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Field guide · MeshCore on T-Deck | PIM Mesh 9.2">
+<meta property="og:title" content="Field guide · MeshCore on T-Deck | PIM Mesh 9.3">
 <meta property="og:description" content="Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview92.png">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview93.png">
 <meta property="og:image:alt" content="PIM Mesh Community · Official T-Deck Plus photo by LILYGO">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -40,7 +40,7 @@
       "@type": "TechArticle",
       "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/",
       "url": "https://pimconsult.github.io/pim-mesh-community/en/guide/",
-      "headline": "Field guide · MeshCore on T-Deck | PIM Mesh 9.2",
+      "headline": "Field guide · MeshCore on T-Deck | PIM Mesh 9.3",
       "inLanguage": "en",
       "description": "Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.",
       "author": {
@@ -85,8 +85,8 @@
       "@type": "SoftwareApplication",
       "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
       "name": "PIM Mesh Community",
-      "softwareVersion": "9.2",
-      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0",
+      "softwareVersion": "9.3",
+      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0",
       "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
       "applicationCategory": "CommunicationApplication",
       "author": {
@@ -100,7 +100,7 @@
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/en/",
       "description": "PIM Mesh Community is MeshCore firmware for the LILYGO T-Deck and T-Deck Plus. Send messages over LoRa, use offline maps and test your link to a repeater as you walk.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/en/preview92.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/en/preview93.png",
       "softwareHelp": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
       }
@@ -112,7 +112,7 @@
 </head>
 <body class="manual">
 <a class="skip" href="#contenu">Skip to content</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Language"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en" aria-current="page">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.2</a><h1>Field guide · LILYGO T-Deck</h1><p>Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.</p><div class="actions"><a href="../#community">New to MeshCore without a radio?</a><a class="pdf" download href="PIM-Mesh-9.2-EN.pdf">PDF 9.2</a><button hidden id="print">Print</button></div></div>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.3</a><h1>Field guide · LILYGO T-Deck</h1><p>Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.</p><div class="actions"><a href="../#community">New to MeshCore without a radio?</a><a class="pdf" download href="PIM-Mesh-9.3-EN.pdf">PDF 9.3</a><button hidden id="print">Print</button></div></div>
 <div class="pages"><nav id="toc" aria-label="Contents"><strong>Contents</strong><a href="#start">First start</a>
 <a href="#radio">Radio network</a>
 <a href="#message">First message</a>
@@ -152,12 +152,12 @@
 <label><input type="checkbox">Reply to the test message received.</label><p><a href="#gps">Two-point field test</a></p>
 </section>
 <section id="maps"><h2>Offline maps</h2>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#streets">Street maps · Zoom 15</a> · On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.</p><p>With version 9.2, your T-Deck can download a 2, 4 or 6 km area around the map centre over Wi-Fi. Select Streets Z15 for street detail. Country maps still cover zoom levels 4 to 10.</p><figure><img src="../countries92.png" alt="1 · Streets Z15" width="320" height="240"><img src="../streets92.png" alt="2 · Streets Z15 · Check the centre and width before tapping OK HTTPS." width="320" height="240"></figure><p>Streets Z15 · Check the centre and width before tapping OK HTTPS. (LVGL 9.2)</p><h3>Lightweight regional maps · Zoom 4 to 10</h3><p>Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.</p>
+<p><a href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#streets">Street maps · Zoom 15</a> · On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.</p><p>Over Wi-Fi on the T-Deck, select Country Z15 for a detailed country map, Light Z10 for an overview or Streets Z15 for a 2, 4 or 6 km square around the displayed centre.</p><h3>Lightweight regional maps · Zoom 4 to 10</h3><p>Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.</p>
 <p><a href="https://pimconsult.github.io/pim-mesh-community/maps/BE.zip">Belgium</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/NL.zip">Netherlands</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/LU.zip">Luxembourg</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/FR.zip">Metropolitan France</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/DE.zip">Germany</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/CH.zip">Switzerland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/GB.zip">United Kingdom</a></p>
 <p><a href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#atlas">Regions</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/manifest.json">Sizes, zoom levels and SHA-256</a></p>
 <p><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Town data adapted from <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p><h3>From a computer</h3><p>Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder to the root of the microSD card. Keep existing files unless you intend to replace them. Repeat with a new ZIP to update an atlas.</p>
-<p>For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.</p><h3>Wi-Fi on the T-Deck</h3><p>Use a microSD card, password-protected Wi-Fi and the correct time. For your current position, open Tools → SD areas. For a different location, centre the map there and tap SD areas directly on the map. Open Maps / streets → Streets Z15. Check the displayed coordinates, choose a width of 2, 4 or 6 km and tap OK HTTPS. If Wi-Fi is starting, wait for the connection and tap OK HTTPS again.</p>
-<p>The T-Deck requests missing tiles at zoom levels 11 to 15 from Oxed, up to 180 tiles. If the area exceeds the limit, select a smaller one. Existing files are kept. If you have set a PIN, keep the screen awake. Tap Stop to interrupt the download. Select the same area again to resume.</p><p>For a whole country, select it in Maps / streets and confirm with OK HTTPS. Country maps cover zoom levels 4 to 10. For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.</p>
+<p>For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.</p><h3 id="wifi-maps">Download a country over Wi-Fi</h3><p>Connect the T-Deck to power, back up your microSD card and check your password-protected Wi-Fi and clock. Open Map → SD areas → Maps / streets. Select Belgium, the Netherlands, France, Germany, Switzerland or the United Kingdom (Great Britain), then Country Z15 → Check size. If Wi-Fi is starting, wait for the connection and tap Check size again.</p><figure><img src="../belgium93.png" alt="Country Z15" width="320" height="240"><img src="../size93.png" alt="Country Z15 · Check the download size and free space first." width="320" height="240"></figure><p>Country Z15 · Check the download size and free space first. (LVGL 9.3)</p><p>The size in MB is the size of the monthly Oxed ZIP for zoom levels 0 to 15. The T-Deck reads it in chunks over HTTPS and saves tiles in /pimmap. It keeps existing files in /pimmap and /tiles. The server at bundle.tiles.coalition.space receives your IP address and the request for the selected country.</p><p>Check the free space on the microSD card before tapping Download. The January 2027 Belgium ZIP is 1.09 GB and contains 81,220 tiles, including 60,507 at zoom 15. With 32 KiB allocation units, the tiles alone take 2.73 GB, excluding folders. Allow extra space. Sizes vary by month and card.</p><p>Keep this screen open and awake. Tapping Stop, leaving the page or triggering the PIN lock interrupts the transfer. To resume, select the same country, then Country Z15 → Check size → Download. The last checkpoint only applies to the same archive. If the monthly version changes, reading restarts from the beginning and existing tiles keep priority.</p><p>Oxed does not provide a Country Z15 archive for Luxembourg. For an overview of any of the seven countries, select Light Z10 → OK HTTPS (zoom levels 4 to 10).</p><p>If “Retry · HTTPS” appears, check the clock and Wi-Fi. Wait a moment, then select the same country, Check size and Download. The T-Deck rejects incomplete blocks and responses that do not match the requested file.</p><p>“Partial” means one or more local files could not be read. The T-Deck keeps them and continues downloading. Back up the microSD before repairing any files.</p><h3>Download nearby streets</h3><p>Use a microSD card, password-protected Wi-Fi and the correct time. For your current position, open Tools → SD areas. For a different location, centre the map there and tap SD areas directly on the map. Open Maps / streets → Streets Z15. Check the displayed coordinates, choose a width of 2, 4 or 6 km and tap OK HTTPS. If Wi-Fi is starting, wait for the connection and tap OK HTTPS again.</p><figure><img src="../countries92.png" alt="1 · Streets Z15" width="320" height="240"><img src="../streets92.png" alt="2 · Streets Z15 · Check the centre and width before tapping OK HTTPS." width="320" height="240"></figure><p>Streets Z15 · Check the centre and width before tapping OK HTTPS. (LVGL 9.2)</p>
+<p>The T-Deck requests missing tiles at zoom levels 11 to 15 from Oxed, up to 180 tiles. If the area exceeds the limit, select a smaller one. Existing files are kept. If you have set a PIN, keep the screen awake. Tap Stop to interrupt the download. Select the same area again to resume.</p><p>For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.</p>
 <p>For street maps, the Oxed server (tiles.coalition.space) receives your IP address and the requested tile IDs. The T-Deck does not send your precise GPS position for this download. The tile IDs can reveal the area you are viewing.</p><h3>Your own maps</h3><p>For custom maps use 256 × 256 PNG tiles licensed for offline storage.</p>
 <p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
 <p>Folders show zoom levels but cannot guarantee local coverage. Check your start and end points at several levels. Drag the map and tap Recenter for the best available detail at your position. The radar can locate known repeaters without tiles.</p>

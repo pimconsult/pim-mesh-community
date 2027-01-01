@@ -7,29 +7,29 @@ PIM develops software. Hardware references point to independent suppliers. Start
 ## Français
 
 - [Débuter avec MeshCore | Communauté, radios et premier message](https://pimconsult.github.io/pim-mesh-community/): Trouvez un groupe MeshCore, choisissez entre le SenseCAP T1000-E et le LILYGO T-Deck Plus, puis envoyez votre premier message radio sans réseau mobile.
-- [MeshCore sur LILYGO T-Deck Plus | Installation et cartes](https://pimconsult.github.io/pim-mesh-community/t-deck/): Vérifiez votre LILYGO T-Deck ou T-Deck Plus, installez PIM Mesh Community 9.2, configurez le réseau radio et préparez vos cartes hors ligne.
-- [Guide terrain · PIM Mesh 9.2](https://pimconsult.github.io/pim-mesh-community/guide/): Préparer une sortie, vérifier la liaison radio et interpréter les mesures GPS avec PIM Mesh.
+- [MeshCore sur LILYGO T-Deck Plus | Installation et cartes](https://pimconsult.github.io/pim-mesh-community/t-deck/): Vérifiez votre LILYGO T-Deck ou T-Deck Plus, installez PIM Mesh Community 9.3, configurez le réseau radio et préparez vos cartes hors ligne.
+- [Guide terrain · PIM Mesh 9.3](https://pimconsult.github.io/pim-mesh-community/guide/): Préparer une sortie, vérifier la liaison radio et interpréter les mesures GPS avec PIM Mesh.
 - [Répéteur SenseCAP Solar Node P1-Pro](https://pimconsult.github.io/pim-mesh-community/sensecap/): Comparer les versions, identifier les voyants et installer la bêta RC6 du répéteur solaire.
 
 ## Nederlands
 
 - [Starten met MeshCore | Groepen, radio’s en je eerste bericht](https://pimconsult.github.io/pim-mesh-community/nl/): Vind een MeshCore-groep, kies tussen de SenseCAP T1000-E en de LILYGO T-Deck Plus en verstuur je eerste radiobericht zonder mobiel netwerk.
-- [MeshCore op de LILYGO T-Deck Plus | Installatie en kaarten](https://pimconsult.github.io/pim-mesh-community/nl/t-deck/): Controleer uw LILYGO T-Deck of T-Deck Plus, installeer PIM Mesh Community 9.2, stel de radio in en bereid offlinekaarten voor.
-- [Veldgids · PIM Mesh 9.2](https://pimconsult.github.io/pim-mesh-community/nl/guide/): Bereid een tocht voor, test je radioverbinding en lees de gps-metingen in PIM Mesh.
+- [MeshCore op de LILYGO T-Deck Plus | Installatie en kaarten](https://pimconsult.github.io/pim-mesh-community/nl/t-deck/): Controleer uw LILYGO T-Deck of T-Deck Plus, installeer PIM Mesh Community 9.3, stel de radio in en bereid offlinekaarten voor.
+- [Veldgids · PIM Mesh 9.3](https://pimconsult.github.io/pim-mesh-community/nl/guide/): Bereid een tocht voor, test je radioverbinding en lees de gps-metingen in PIM Mesh.
 - [Repeater SenseCAP Solar Node P1-Pro](https://pimconsult.github.io/pim-mesh-community/nl/sensecap/): Vergelijk versies, herken de ledpatronen en installeer de RC6-bèta op de repeater.
 
 ## English
 
 - [Getting started with MeshCore | Groups, radios and messaging](https://pimconsult.github.io/pim-mesh-community/en/): Find a local MeshCore group, choose between the SenseCAP T1000-E and LILYGO T-Deck Plus, then send your first radio message without mobile coverage.
-- [MeshCore on LILYGO T-Deck Plus | Setup and offline maps](https://pimconsult.github.io/pim-mesh-community/en/t-deck/): Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.2, configure the radio and prepare offline maps.
-- [Field guide · PIM Mesh 9.2](https://pimconsult.github.io/pim-mesh-community/en/guide/): Prepare for a trip, check your radio link and interpret GPS measurements in PIM Mesh.
+- [MeshCore on LILYGO T-Deck Plus | Setup and offline maps](https://pimconsult.github.io/pim-mesh-community/en/t-deck/): Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.3, configure the radio and prepare offline maps.
+- [Field guide · PIM Mesh 9.3](https://pimconsult.github.io/pim-mesh-community/en/guide/): Prepare for a trip, check your radio link and interpret GPS measurements in PIM Mesh.
 - [Repeater SenseCAP Solar Node P1-Pro](https://pimconsult.github.io/pim-mesh-community/en/sensecap/): Compare firmware, identify LED patterns and install the RC6 beta on the solar repeater.
 
 ## Deutsch
 
 - [Einstieg in MeshCore | Gruppen, Funkgeräte und erste Nachricht](https://pimconsult.github.io/pim-mesh-community/de/): Finde eine MeshCore-Gruppe, wähle zwischen SenseCAP T1000-E und LILYGO T-Deck Plus und sende deine erste Funknachricht ohne Mobilfunknetz.
-- [MeshCore auf dem LILYGO T-Deck Plus | Einrichtung und Karten](https://pimconsult.github.io/pim-mesh-community/de/t-deck/): Prüfen Sie Ihr LILYGO T-Deck oder T-Deck Plus, installieren Sie PIM Mesh Community 9.2 und richten Sie Funknetz und Offlinekarten ein.
-- [Praxisleitfaden · PIM Mesh 9.2](https://pimconsult.github.io/pim-mesh-community/de/guide/): Bereite einen Ausflug vor, prüfe die Funkverbindung und lies GPS-Messwerte in PIM Mesh ab.
+- [MeshCore auf dem LILYGO T-Deck Plus | Einrichtung und Karten](https://pimconsult.github.io/pim-mesh-community/de/t-deck/): Prüfen Sie Ihr LILYGO T-Deck oder T-Deck Plus, installieren Sie PIM Mesh Community 9.3 und richten Sie Funknetz und Offlinekarten ein.
+- [Praxisleitfaden · PIM Mesh 9.3](https://pimconsult.github.io/pim-mesh-community/de/guide/): Bereite einen Ausflug vor, prüfe die Funkverbindung und lies GPS-Messwerte in PIM Mesh ab.
 - [Repeater SenseCAP Solar Node P1-Pro](https://pimconsult.github.io/pim-mesh-community/de/sensecap/): Vergleiche Versionen, deute LED-Signale und installiere die RC6-Beta auf dem Solar-Repeater.
 
 ## Optional

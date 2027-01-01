@@ -2,6 +2,18 @@
 
 [Présentation](README.md) · [Guide terrain](GUIDE.md) · [Site de PIM](https://pim-consult.be/)
 
+## Community 9.3
+
+| Contrôle | Résultat et limites |
+|---|---|
+| Logiciel | Deux compilations ESP32-S3 (90300). Deux contrôles du format et des exclusions de la version publique. |
+| Catalogue et réseau | Depuis le banc, deux séries de lectures HTTPS par plages sur les six archives nationales, dont des positions au-delà de 4 Gio. Le Luxembourg ne figure pas dans le catalogue national du fournisseur. |
+| Pays entier | Deux parcours de l’archive belge du 1er janvier 2027, soit 81 220 PNG uniques et 60 507 au zoom 15. Les autres pays ont été contrôlés par échantillonnage. |
+| Interface | Deux parcours par langue sur le simulateur LVGL, avec reprise après interruption, erreur réseau, espace insuffisant, changement de révision et fichier local illisible. Le transport et la microSD sont simulés sur ce banc. |
+| Installation sur T-Deck Plus | La 9.3 a démarré deux fois après mise à jour du second emplacement. Les contrôles confirment la 9.2 intacte dans le premier, les données internes conservées, la microSD reconnue, la radio en écoute et des annonces Bluetooth aux deux démarrages. |
+| Réponse du fournisseur | Lors d’un contrôle supplémentaire sur ordinateur, le serveur a proposé le ZIP français entier au lieu du bloc demandé. Le contrôle a refusé la réponse. Deux nouvelles séries ont réussi sur les six pays. En cas d’erreur HTTPS, relancez le même pays. |
+| Essai à effectuer | Téléchargement complet en Wi-Fi vers une vraie microSD depuis le T-Deck, puis relecture hors ligne après redémarrage. La durée réelle dépend du réseau et de la carte. L’installation 9.3 après effacement intégral n’a pas été testée sur l’appareil. |
+
 ## Community 9.2
 
 | Vérification | Résultat et limites |
@@ -55,6 +67,6 @@
 
 ## Distribution
 
-[Télécharger la version 9.2](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [Sauvegarder et installer](INSTALLATION.md)
+[Télécharger la version 9.3](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [Sauvegarder et installer](INSTALLATION.md)
 
 Le paquet contient l’image d’usine, les licences, les mentions d’attribution et un kit de réédition des liens. Deux reconstructions avec ce kit ont produit des applications ESP32-S3 valides au contrôle de format. Les fichiers de reconstruction sont décrits dans le guide inclus dans l’archive. Les applications reconstruites avec le kit n’ont pas été installées sur le T-Deck.
