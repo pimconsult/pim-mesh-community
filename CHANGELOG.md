@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Accueil · Découvrir le réseau MeshCore
+
+Avant, la démo du T-Deck et le firmware du répéteur se suivaient sans expliquer le rôle de chaque appareil. Les quatre accueils présentent désormais un échange radio sur le terrain, la liaison directe et le relais facultatif. Le visiteur peut trouver un réseau local, envoyer un premier message ou préparer son T-Deck. Le SenseCAP Solar Node P1-Pro et ses liens matériel ont leur propre rubrique. Les liens partagés vers les écrans ouvrent directement la démo. Les aperçus de partage de l’accueil reprennent la scène de terrain. Les guides, fichiers radio et firmwares restent inchangés.
+
 ## Community 9.1 · Captures et parcours multilingues
 
 Avant, six menus et la mesure GPS restaient en français dans les autres langues. Les huit vues de chaque langue viennent désormais de deux rendus identiques du banc LVGL de Community 9.1. La galerie, les guides HTML et PDF téléchargeables et les aperçus de partage suivent la langue choisie. Les libellés reprennent les menus de l’app. L’accueil rapproche les réseaux locaux et les retours GitHub. Les prérequis et la sauvegarde précèdent le téléchargement. Les références du matériel sont regroupées séparément. Aucun changement de firmware.

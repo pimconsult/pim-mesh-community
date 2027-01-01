@@ -31,5 +31,9 @@ photo.addEventListener('error', standalone);
 if (photo.complete && !photo.naturalWidth) standalone();
 const requested = new URL(location.href).searchParams.get('screen');
 const selected = Array.from(buttons).find(b => b.dataset.screen.split('/').pop() === requested);
-if (selected) showMenu(selected);
+if (selected) {
+  showMenu(selected);
+  // Shared screens belong to the device demo below the community overview.
+  if (!location.hash) document.getElementById('demo').scrollIntoView();
+}
 steps.hidden = false;

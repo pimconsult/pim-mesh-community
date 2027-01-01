@@ -1,0 +1,106 @@
+/* Community overview. Keep the field guide and the device demo independent. */
+body.home header{display:grid;grid-template-columns:auto 1fr auto;align-items:center;margin:0;padding:0;min-height:0}
+body.home header .brand{margin:0 0 0 -18px;width:132px;transform:none}
+body.home header nav{display:flex;justify-content:center;gap:clamp(.65rem,2.4vw,2rem);width:auto;margin:0;padding:0}
+body.home header nav a{display:flex;align-items:center;min-height:44px;color:var(--ink)}
+body.home header .langs{gap:.15rem;justify-content:flex-end}
+body.home .langs a{justify-content:center;min-width:40px;padding:.3rem;border-radius:.6rem}
+body.home .langs a[aria-current]{color:white}
+.home h2{line-height:1.13}
+.home .actions a,#liaison a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px}
+.home svg{flex-shrink:0}
+.landscape{isolation:isolate;position:relative;display:flex;align-items:center;padding:clamp(2rem,4vw,3.8rem) 4%;min-height:clamp(440px,41vw,535px);border:0;border-radius:1.2rem;background:#eff8f6;overflow:hidden}
+.landscape>div{width:50%}
+.landscape .identity{font-size:1.15rem;font-weight:700;color:var(--sea);letter-spacing:-.02em}
+.landscape h1{font-size:clamp(2.6rem,4.7vw,3.6rem);letter-spacing:-.055em;line-height:1.04;margin:.33em 0;hyphens:none;text-wrap:pretty}
+.landscape h1+p{max-width:42ch;font-size:1.06rem}
+.landscape .actions{gap:.25rem 1rem;margin-top:1.35rem;font-size:.9rem}
+.landscape img{position:absolute;right:0;bottom:0;z-index:-1;width:56%;height:100%;mask-image:linear-gradient(to right,transparent,#000 26%)}
+#liaison{padding:2.5rem 4%;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 7%}
+#liaison h2{grid-column:1/-1;font-size:clamp(1.7rem,3vw,2.3rem)}
+#liaison>div{display:flex;flex-direction:column;align-items:flex-start;height:100%}
+#liaison>div>svg{margin:0 0 .8rem;max-width:100%;height:auto;color:var(--sea)}
+#liaison p{margin-bottom:.55rem}
+#liaison a{margin-top:auto;font-size:.92rem;font-weight:650}
+#community{background:var(--deep);color:white;grid-template-columns:42fr 58fr;padding:2.25rem 4%;border:0;border-radius:1rem}
+#community .netlinks{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+#community li{border-color:#426079}
+#community li a{display:flex;align-items:center;min-height:48px;line-height:1.4;color:white}
+#community a{color:var(--mint)}
+#community p{color:#e1f3f5}
+#community .actions{gap:0 1rem}
+.home #demo{margin-top:2rem;border-radius:1rem;scroll-margin-top:.5rem}
+.home .intro{align-self:center}
+.home .intro h2{font-size:clamp(2rem,3.3vw,2.7rem)}
+.home .hero .device:not(.standalone){width:min(72%,275px)}
+#guide{margin-top:1.4rem;scroll-margin-top:1rem;font-size:.95rem}
+#guide .jump{margin:.65rem 0 0;gap:.3rem .8rem}
+#guide a{font-weight:600}
+#guide .jump a{background:transparent;padding:.42rem 0;border-bottom:1px solid #b1ced1;border-radius:0;text-align:left}
+.home .picker{padding-top:0;text-align:left}
+.home #version{grid-template-columns:34fr 66fr}
+#version ol{margin:0;list-style:none;padding:0 0 0 2.7rem;counter-reset:stage}
+#version li{counter-increment:stage;position:relative}
+#version li+li{margin-top:2rem}
+#version li::before{content:counter(stage);position:absolute;left:-2.7rem;top:-.25rem;width:1.9rem;line-height:1.9rem;border-radius:50%;text-align:center;background:var(--sea);color:white;font-weight:700}
+#version .warning{background:#fff5e3;border-left:4px solid #b3651f;padding:.8rem;margin:.9rem 0}
+#version .actions{margin-top:.7rem;gap:.25rem 1rem}
+#version>div p{font-size:.87rem;color:var(--muted);margin-top:.65rem}
+.home #repeater{border-radius:1rem}
+.home #repeater img{height:auto;align-self:center;border-radius:0 .7rem .7rem 0}
+@media(max-width:680px){.home #repeater img{border-radius:0}}
+#repeater h3{margin-top:1.2rem;color:var(--mint);line-height:1.18}
+#repeater summary{color:white}
+#repeater .hardware{border-color:#496474}
+#feedback{background:var(--mist)}
+@media(max-width:1050px){
+ .landscape h1+p{font-size:1rem}
+ .landscape .actions{margin-top:1rem}
+ .landscape img{width:54%;max-height:440px;mask-image:linear-gradient(to right,transparent,#000 26%),linear-gradient(transparent,#000 10%);mask-composite:intersect}
+ #community .netlinks{grid-template-columns:1fr}
+ body.home header nav{font-size:.85rem;gap:.8rem}
+}
+@media(max-width:895px){
+ body.home header{grid-template-columns:1fr auto}
+ body.home header .brand{width:112px}
+ body.home header nav:not(.langs){grid-row:2;grid-column:1/-1;justify-content:space-between;font-size:.89rem;gap:.1rem .75rem;margin-bottom:.6rem}
+ body.home header .langs{grid-column:2;grid-row:1}
+ .landscape{display:block;padding:1.6rem 6% 0}
+ .landscape>div{width:auto}
+ .landscape h1{font-size:clamp(2.2rem,8vw,3.2rem);text-wrap:balance}
+ .landscape img{position:relative;display:block;width:114%;height:auto;margin:0 -7%;max-height:none;mask-image:linear-gradient(transparent,#000 11%);mask-composite:add}
+ .landscape .actions{margin-bottom:.4rem}
+ .home #version,#community{grid-template-columns:100%}
+ #community{gap:.8rem}
+ #community .netlinks{grid-template-columns:1fr 1fr}
+ #version>div img{float:right;width:36%;margin-left:.8rem}
+ .home .hero .device:not(.standalone){width:min(74%,220px)}
+ #liaison{padding:2rem 3%}
+ #guide .jump{display:grid;text-align:left}
+ .home .hero .picker{text-align:center}
+}
+@media(max-width:580px){
+ body.home header nav:not(.langs){font-size:.83rem;gap:0 .35rem;justify-content:space-around;line-height:1.15;margin:0 0 .35rem}
+ body.home header nav:not(.langs) a{padding:.1rem}
+ body.home header .brand{width:99px;margin-left:-15px}
+ body.home .langs a{min-width:42px}
+ #version>div img{float:none;width:min(100%,240px);margin:0}
+ .landscape h1{font-size:clamp(2rem,8.35vw,2.6rem);text-wrap:pretty}
+ .landscape .actions{flex-direction:column;align-items:stretch;gap:0}
+ .landscape .actions a{justify-content:center;min-height:46px;font-size:1rem}
+ .landscape .identity{font-size:1.02rem}
+ #liaison{grid-template-columns:100%}
+ #liaison>div>svg{width:182px;margin-bottom:.5rem}
+ #community{padding:1.65rem 6%}
+ #community .netlinks{grid-template-columns:1fr}
+ .home #version{padding-inline:1.5%}
+ #version ol{padding:0}
+ #version li::before{left:0}
+ #version li h3{padding-left:2.6rem;min-height:1.6rem}
+}
+@media(max-width:410px){
+ body.home header nav:not(.langs){display:grid;grid-template-columns:1fr 1.15fr 1.5fr .8fr;gap:0}
+ body.home header nav:not(.langs) a{justify-content:center}
+ body.home header nav:not(.langs) a:first-child{display:none}
+}
+
