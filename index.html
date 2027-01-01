@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS</title>
+  <meta name="description" content="Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.">
+  <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS">
+  <meta property="og:description" content="Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.">
+  <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/">
+  <meta property="og:locale" content="fr_BE">
+  <meta name="theme-color" content="#00695d">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://pimconsult.github.io/pim-mesh-community/",
+  "name": "PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS",
+  "description": "Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.",
+  "inLanguage": "fr",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "PIM Mesh Community",
+    "softwareVersion": "9.0",
+    "operatingSystem": "Firmware embarqué pour LILYGO T-Deck",
+    "applicationCategory": "CommunicationApplication"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Peut-on installer PIM Mesh Community 9.0 aujourd’hui ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La validation sur un T-Deck vierge reste à faire. Aucun fichier de firmware à installer n’est proposé pour le moment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que faut-il pour envoyer un message sans Internet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un T-Deck équipé pour la radio LoRa et un correspondant MeshCore avec des réglages radio compatibles. Le correspondant doit être joignable directement ou par des relais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment lire une carte hors ligne ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Préparez sur la carte microSD les fonds de carte de votre zone et les niveaux de zoom utiles avant de partir. Les détails disponibles hors ligne dépendent des fichiers présents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que signifient les barres de réception ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elles décrivent le dernier signal reçu. Une bonne réception à un endroit ne garantit ni la réception du message suivant ni le passage de la réponse en sens inverse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La démo utilise-t-elle ma position GPS ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Le parcours et les signaux sont fictifs. La démo fonctionne dans votre navigateur sans demander votre position ni contacter une radio."
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="38" height="38">PIM Mesh <span>Community 9.0</span></a>
+    <nav aria-label="Page">
+      <a href="#demo">Parcours</a>
+      <a href="#questions">Questions</a>
+      <a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <div class="hero">
+      <div class="intro">
+        <h1>Un message depuis la crête.</h1>
+        <p><strong>PIM Mesh Community 9.0</strong> est un firmware alternatif basé sur MeshCore pour le <strong>LILYGO T-Deck</strong>. Échangez des messages par radio et consultez vos cartes hors ligne, même loin du réseau mobile.</p>
+        <a class="cta" href="#disponibilite">Où en est la version 9.0 ?</a>
+      </div>
+      <figure id="demo">
+        <div class="map">
+          <img src="parcours.svg" width="600" height="360" alt="Carte fictive du sentier de la passerelle à la crête, via le bois.">
+          <span id="point" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <div class="topline"><strong>Parcours fictif</strong><span>Simulation radio</span></div>
+          <div class="steps" role="group" aria-label="Choisir une étape pour simuler la réception" hidden>
+            <button type="button" aria-pressed="false">Passerelle</button>
+            <button type="button" aria-pressed="false">Bois</button>
+            <button type="button" aria-pressed="true">Crête</button>
+          </div>
+          <div class="signal" aria-live="polite" aria-atomic="true">
+            <svg width="32" height="28" viewBox="0 0 32 28" aria-hidden="true" fill="currentColor">
+              <rect x="1" y="20" width="6" height="8" rx="1"/><rect x="9" y="14" width="6" height="14" rx="1"/><rect x="17" y="7" width="6" height="21" rx="1"/><rect x="25" width="6" height="28" rx="1"/>
+            </svg>
+            <span id="report">Crête · Signal fort. « On vous voit d’ici ! »</span>
+          </div>
+          <noscript>Activez JavaScript pour changer d’étape.</noscript>
+        </figcaption>
+      </figure>
+    </div>
+    <section class="field" aria-labelledby="usage">
+      <h2 id="usage">Que reçoit-on en chemin ?</h2>
+      <div>
+        <p>Pour tester une liaison, partez avec le T-Deck et laissez une autre radio MeshCore au départ. Avec un GPS, vous pouvez garder une trace locale du parcours et comparer la réception à différents endroits.</p>
+        <p>Essayez les étapes de la simulation. Dans le bois, aucun message n’arrive. Sur la crête, un message passe. Pour vérifier le trajet inverse, envoyez une réponse et demandez à votre correspondant de confirmer sa réception.</p>
+      </div>
+    </section>
+    <section id="questions" aria-labelledby="faq">
+      <h2 id="faq">Questions pratiques</h2>
+      <div>
+        <details id="disponibilite" open><summary>Peut-on installer PIM Mesh Community 9.0 aujourd’hui ?</summary><p>La validation sur un T-Deck vierge reste à faire. Aucun fichier de firmware à installer n’est proposé pour le moment.</p></details>
+        <details><summary>Que faut-il pour envoyer un message sans Internet ?</summary><p>Un T-Deck équipé pour la radio LoRa et un correspondant MeshCore avec des réglages radio compatibles. Le correspondant doit être joignable directement ou par des relais.</p></details>
+        <details><summary>Comment lire une carte hors ligne ?</summary><p>Préparez sur la carte microSD les fonds de carte de votre zone et les niveaux de zoom utiles avant de partir. Les détails disponibles hors ligne dépendent des fichiers présents.</p></details>
+        <details><summary>Que signifient les barres de réception ?</summary><p>Elles décrivent le dernier signal reçu. Une bonne réception à un endroit ne garantit ni la réception du message suivant ni le passage de la réponse en sens inverse.</p></details>
+        <details><summary>La démo utilise-t-elle ma position GPS ?</summary><p>Non. Le parcours et les signaux sont fictifs. La démo fonctionne dans votre navigateur sans demander votre position ni contacter une radio.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>PIM Mesh Community 9.0</span>
+    <a href="https://github.com/meshcore-dev/MeshCore">Projet d’origine MeshCore</a>
+  </footer>
+</body>
+</html>
