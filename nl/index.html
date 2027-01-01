@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PIM Mesh Community · MeshCore zonder mobiel bereik</title>
-<meta name="description" content="Vind een MeshCore-groep, probeer voor aankoop een radio uit en controleer of uw eerste bericht is aangekomen.">
+<title>Starten met MeshCore | Groepen, radio’s en je eerste bericht</title>
+<meta name="description" content="Vind een MeshCore-groep, kies tussen de SenseCAP T1000-E en de LILYGO T-Deck Plus en verstuur je eerste radiobericht zonder mobiel netwerk.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/nl/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/">
 <link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/">
@@ -16,8 +16,8 @@
 <meta name="theme-color" content="#102c48">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_NL">
-<meta property="og:title" content="PIM Mesh Community · MeshCore zonder mobiel bereik">
-<meta property="og:description" content="Vind een MeshCore-groep, probeer voor aankoop een radio uit en controleer of uw eerste bericht is aangekomen.">
+<meta property="og:title" content="Starten met MeshCore | Groepen, radio’s en je eerste bericht">
+<meta property="og:description" content="Vind een MeshCore-groep, kies tussen de SenseCAP T1000-E en de LILYGO T-Deck Plus en verstuur je eerste radiobericht zonder mobiel netwerk.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/nl/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/nl/community.png">
 <meta property="og:image:alt" content="Twee wandelaars wisselen radioberichten uit via een repeater op de heuvel tussen hen in.">
@@ -36,10 +36,10 @@
     },
     {
       "@type": "WebPage",
-      "name": "PIM Mesh Community · MeshCore zonder mobiel bereik",
+      "name": "Starten met MeshCore | Groepen, radio’s en je eerste bericht",
       "url": "https://pimconsult.github.io/pim-mesh-community/nl/",
       "inLanguage": "nl",
-      "description": "Vind een MeshCore-groep, probeer voor aankoop een radio uit en controleer of uw eerste bericht is aangekomen.",
+      "description": "Vind een MeshCore-groep, kies tussen de SenseCAP T1000-E en de LILYGO T-Deck Plus en verstuur je eerste radiobericht zonder mobiel netwerk.",
       "image": "https://pimconsult.github.io/pim-mesh-community/nl/community.png",
       "publisher": {
         "@id": "https://pim-consult.be/#pim"
@@ -62,7 +62,7 @@
 <a class="skip" href="#contenu">Naar de inhoud</a>
 <header>
  <a class="brand" href="#contenu"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
- <nav aria-label="Hoofdnavigatie"><a href="#community">Aan de slag</a><a href="t-deck/">T-Deck</a><a href="guide/">Veldgids</a><a href="sensecap/">Repeater P1-Pro</a></nav>
+ <nav aria-label="Hoofdnavigatie"><a href="#community">Aan de slag</a><a href="#equipment">Materiaal</a><a href="t-deck/">T-Deck</a><a href="guide/">Veldgids</a><a href="sensecap/">Repeater SenseCAP Solar Node P1-Pro</a></nav>
  <nav class="langs" aria-label="Taal"><a href="../?lang=fr" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl" aria-current="page" aria-label="Nederlands" title="Nederlands">NL</a><a href="../en/?lang=en" lang="en" hreflang="en" aria-label="English" title="English">EN</a><a href="../de/?lang=de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav>
 </header>
 
@@ -84,10 +84,25 @@
  <a class="next" href="#equipment">Mijn radio kiezen</a>
 </section>
 <section class="stage" id="equipment">
- <div><h2>Een radio uitproberen</h2><p>Voor een test met twee personen hebt u elk een MeshCore-radio nodig. Kunt u een ingestelde radio lenen van een groepslid? Ga dan meteen naar uw eerste bericht. Een telefoon alleen kan niet via LoRa zenden.</p><p>Vraag voor aankoop welke frequentieband de groep gebruikt en kies een geschikte antenne.</p></div>
- <div class="choices"><h3>Met mijn telefoon</h3><p>Kies een radio met MeshCore Companion Bluetooth. Installeer de MeshCore-app en maak vanuit de app verbinding met de radio.</p>
- <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android">Android</a><a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/meshcore/id6742354151">iPhone</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/nl/get-started/">Een Bluetooth-radio instellen</a></div>
- <h3>Zonder telefoon</h3><p>Een MeshCore-radio met toetsenbord en scherm, zoals de LILYGO T-Deck Plus, werkt zelfstandig. Staat MeshCore al op uw T-Deck? Behoud dan de software voor deze test.</p><div class="outlets"><a href="t-deck/#version">Compatibiliteit met PIM Mesh controleren</a></div></div>
+ <div class="gear-intro"><h2>Welke MeshCore-radio past bij mij?</h2><p>Heeft je gesprekspartner al een radio? Dan heb je er zelf maar één nodig. Een telefoon alleen zendt geen LoRa-signaal uit. Vraag je groep eerst welke frequentieband ze gebruikt.</p><p class="ready">Heb je al een ingestelde radio? <a href="#message">Mijn eerste bericht versturen</a></p></div>
+ <p class="independent">PIM ontwikkelt software. De links gaan naar onafhankelijke leveranciers. PIM verkoopt deze apparaten niet.</p>
+ <article class="kit">
+  <h3>Met mijn telefoon</h3>
+  <img loading="lazy" decoding="async" width="800" height="674" src="../sensecap-t1000-e.webp" alt="SenseCAP T1000-E naast een telefoon met de MeshCore-app">
+  <h4>Seeed SenseCAP Card Tracker T1000-E <span>for MeshCore · 100094307</span></h4>
+  <p><strong>MeshCore is al geïnstalleerd</strong> · Kies de versie ‘for MeshCore’. De accu en antenne zijn ingebouwd. Laad de radio op met de meegeleverde magnetische kabel en maak in de MeshCore-app verbinding via Bluetooth.</p>
+  <div class="sources"><strong>Bij de leveranciers</strong><a href="https://www.antratek.nl/sensecap-card-tracker-t1000-e-for-meshcore" rel="noopener noreferrer" target="_blank">Antratek</a><a href="https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-MeshCore-p-7048.html" rel="noopener noreferrer" target="_blank">Seeed Studio</a></div>
+  <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android">Android</a><a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/meshcore/id6742354151">iPhone</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/nl/get-started/">Een Bluetooth-radio instellen</a></div>
+ </article>
+ <article class="kit">
+  <h3>Zonder telefoon</h3>
+  <img loading="lazy" decoding="async" width="800" height="800" src="../lilygo-t-deck-plus.webp" alt="Voor- en achterkant van de LILYGO T-Deck Plus met toetsenbord, scherm en antenneaansluiting">
+  <h4>LILYGO T-Deck Plus <span>868 MHz · H736-03</span></h4>
+  <p><strong>Installatie nodig</strong> · Met ingebouwd scherm en toetsenbord. Deze uitvoering wordt geleverd met Meshtastic. Voor MeshCore heb je een computer en een USB-C-datakabel nodig. Maak eerst een back-up en sluit de antenne aan voordat je uitzendt.</p>
+  <div class="sources"><strong>Bij de leveranciers</strong><a href="https://www.passion-radio.fr/module/tdeck-plus-868-3043.html" rel="noopener noreferrer" target="_blank">Passion Radio</a><a href="https://lilygo.cc/products/t-deck-plus-meshtastic?variant=45420290932917" rel="noopener noreferrer" target="_blank">LILYGO</a></div>
+  <div class="outlets"><a href="t-deck/#version">De T-Deck controleren en instellen</a></div>
+ </article>
+ <small class="photo-credit">Foto’s · <a href="https://wiki.seeedstudio.com/t1000e_meshcore_contact_sharing_companion_repeat/">Seeed Studio</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">LILYGO</a> · WebP</small>
  <a class="next" href="#message">Mijn eerste bericht versturen</a>
 </section>
 <section class="stage" id="message">

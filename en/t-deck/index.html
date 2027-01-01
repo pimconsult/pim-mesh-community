@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>T-Deck · Software, installation and maps | PIM Mesh</title>
+<title>MeshCore on LILYGO T-Deck Plus | Setup and offline maps</title>
 <meta name="description" content="Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.2, configure the radio and prepare offline maps.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/en/t-deck/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/t-deck/">
@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#102c48">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="T-Deck · Software, installation and maps | PIM Mesh">
+<meta property="og:title" content="MeshCore on LILYGO T-Deck Plus | Setup and offline maps">
 <meta property="og:description" content="Check your LILYGO T-Deck or T-Deck Plus, install PIM Mesh Community 9.2, configure the radio and prepare offline maps.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/t-deck/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/preview92.png">
@@ -135,7 +135,7 @@
 
 <header>
  <a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
- <nav aria-label="Main navigation"><a href="../">Get started</a><a href="#version">T-Deck 9.2</a><a href="../guide/">Field guide</a><a href="#radio">Radio network</a><a href="#streets">Maps</a></nav>
+ <nav aria-label="Main navigation"><a href="../">Get started</a><a href="#version">T-Deck 9.2</a><a href="../guide/">Field guide</a><a href="#radio">Radio network</a><a href="#streets">Maps</a><a href="../sensecap/">Repeater SenseCAP Solar Node P1-Pro</a></nav>
  <nav class="langs" aria-label="Language"><a href="../../t-deck/?lang=fr" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a><a href="../../nl/t-deck/?lang=nl" lang="nl" hreflang="nl" aria-label="Nederlands" title="Nederlands">NL</a><a href="../../en/t-deck/?lang=en" lang="en" hreflang="en" aria-current="page" aria-label="English" title="English">EN</a><a href="../../de/t-deck/?lang=de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav>
 </header>
 <main id="contenu">
@@ -170,7 +170,7 @@
 <section id="version">
  <div><h2>Prepare my T-Deck</h2><p>A MeshCore radio with a keyboard and screen, such as the LILYGO T-Deck Plus, works on its own. If your T-Deck already runs MeshCore, keep its software for the test. <a href="../#message">See the first exchange</a></p><img loading="lazy" src="../start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Nickname selection, LVGL test bench 9.1"><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests and limitations (FR)</a></p></div>
  <ol>
-  <li><h3>Check my model</h3><p>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</p><details class="hardware"><summary>Choosing compatible hardware</summary><p>Check the radio variant, model and memory before choosing. Search results may include incompatible devices.</p><p><strong>LILYGO T-Deck Plus</strong><br><a href="https://lilygo.cc/products/t-deck-plus-1">LILYGO</a> · <a href="https://www.amazon.fr/s?k=LILYGO+T-Deck+Plus+868+MHz">Search Amazon.fr</a></p></details></li>
+  <li><h3>Check my model</h3><p>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</p><p><a href="../#equipment">Radios for beginners</a></p><details class="hardware"><summary>Choosing compatible hardware</summary><p>Check the radio variant, model and memory before choosing. Search results may include incompatible devices.</p><p><strong>LILYGO T-Deck Plus · 868 MHz · H736-03 · Meshtastic</strong><br><a href="https://www.passion-radio.fr/module/tdeck-plus-868-3043.html" rel="noopener noreferrer" target="_blank">Passion Radio</a> · <a href="https://lilygo.cc/products/t-deck-plus-meshtastic?variant=45420290932917">LILYGO</a> · <a href="https://www.amazon.fr/s?k=LILYGO+T-Deck+Plus+868+MHz">Search Amazon.fr</a></p></details></li>
   <li><h3>Back up and install</h3><div class="warning"><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p></div><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0">Firmware and SHA-256 on GitHub</a></p></li>
   <li><h3>Set up the radio</h3><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p><p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p><div class="actions"><a href="#radio">Choose my network</a><a href="../guide/#message">Send my first message</a></div></li>
  </ol>

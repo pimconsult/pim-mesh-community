@@ -92,7 +92,7 @@ body.home .langs a[aria-current]{color:white}
 #community .outlets a{color:var(--sea)}
 .path details{border-top:1px solid var(--line);margin-top:1rem}
 .path details p{padding:0 0 .45rem}
-.path .choices h3:not(:first-child){margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+
 
 #message ol{padding-left:1.4rem}
 #message li{margin:.6rem 0}
@@ -126,4 +126,37 @@ body.home .langs a[aria-current]{color:white}
  body.home header nav:not(.langs) a{justify-content:center}
  body.deck header nav:not(.langs) a:first-child{grid-column:1/-1}
  .path .next{justify-self:stretch;justify-content:center}
+}
+
+/* Keep both radio paths together and the repeater in the navigation. */
+body.home header nav:not(.langs){gap:.25rem clamp(.55rem,1.3vw,1.35rem);font-size:.9rem}
+body.home header nav:not(.langs) a{line-height:1.25;text-align:center;justify-content:center;text-wrap:balance}
+.path #equipment{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 3%}
+.gear-intro,.photo-credit,.independent,#equipment .next{grid-column:1/-1}
+.gear-intro p{max-width:79ch}
+.gear-intro .ready{font-size:.94rem}
+#equipment .independent{margin:0;color:var(--muted);font-size:.91rem}
+.kit{border:1px solid var(--line);border-radius:1rem;padding:1.15rem;align-self:stretch;display:flex;flex-direction:column;min-width:0}
+.path .kit h3{font-size:1.28rem;color:var(--sea)}
+.kit img{width:100%;height:clamp(170px,17vw,224px);object-fit:contain;display:block;margin:1.1rem 0}
+.kit h4{font-size:1.07rem;line-height:1.4;margin:0}
+.kit h4 span{display:block;color:var(--muted);font-size:.94rem;font-weight:500}
+.kit p{font-size:.96rem;padding-bottom:1rem}
+.kit .sources{margin-top:auto;border-top:1px solid var(--line);padding-top:.75rem;font-size:.88rem}
+.kit .sources strong{display:block}
+.kit .sources a{margin-right:1rem;display:inline-flex;align-items:center;min-height:44px}
+.path .kit .outlets{margin:0;border-top:1px solid var(--line)}
+.photo-credit{color:var(--muted);font-size:.78rem}
+@media(min-width:896px) and (max-width:1150px){
+ body.home header nav:not(.langs){font-size:.81rem;gap:.55rem}
+ body.home header nav:not(.langs) a:last-child{max-width:12rem}
+}
+@media(max-width:895px){
+ .path #equipment{grid-template-columns:100%}
+ .kit img{height:185px}
+}
+@media(max-width:680px){
+ body.home header nav:not(.langs){display:grid;grid-template-columns:1fr 1fr;gap:0;font-size:.89rem}
+ body.home header nav:not(.langs) a:last-child,body.deck header nav:not(.langs) a:first-child{grid-column:1/-1}
+ .kit{padding:1rem}
 }

@@ -1,5 +1,11 @@
 # Historique de la publication
 
+## Choisir une radio MeshCore et retrouver le répéteur
+
+Avant, le menu omettait SenseCAP et les débutants devaient identifier seuls la bonne variante. Les quatre accueils distinguent désormais la radio Bluetooth MeshCore du T-Deck Plus livré avec Meshtastic, avec photos créditées et fiches chez les fournisseurs. Le menu indique le nom complet du répéteur. La page du P1-Pro rapproche ses références de la photo.
+
+Les titres et descriptions de l’accueil, les titres T-Deck, les aperçus du répéteur et les métadonnées des cartes ont été revus. Les cartes pointent directement vers les outils T-Deck. Le fichier llms.txt répertorie les pages du projet et l’accueil inclut les balises de validation disponibles pour les moteurs.
+
 ## Accueil · De la découverte au premier message
 
 Avant, les liens de communauté menaient à des réglages et la page mêlait installation, cartes et répéteur. Le nouveau parcours explique comment trouver un groupe indépendant sans matériel, demander un essai à un membre, choisir une radio et confirmer une réponse. Les outils et cartes du T-Deck ont leur propre page dans chaque langue. Les anciens liens et écrans partagés mènent à cette page. Le guide place le premier message avant la sortie. Les contacts d’assistance PIM ont été retirés des parcours et des PDF, les signalements GitHub sont réservés aux bugs logiciels. Aucun changement de firmware.
