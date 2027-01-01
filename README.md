@@ -1,4 +1,4 @@
-# PIM Mesh Community 9.0 pour LILYGO T-Deck
+# PIM Mesh Community 9.0.1 pour LILYGO T-Deck
 
 Vous utilisez un **SenseCAP Solar Node P1-Pro** ? Consultez le [guide illustré du répéteur PIM Mesh RC6 et son kit bêta](https://pimconsult.github.io/pim-mesh-community/sensecap/). Les fichiers du T-Deck et du répéteur sont incompatibles.
 
@@ -6,15 +6,23 @@ Vous utilisez un **SenseCAP Solar Node P1-Pro** ? Consultez le [guide illustré 
 
 PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio LoRa**. Il associe la messagerie [MeshCore](https://github.com/meshcore-dev/MeshCore), des cartes hors ligne sur microSD et un test de réception GPS dans les deux sens. La messagerie fonctionne sans téléphone et sans réseau mobile lorsqu’un correspondant est joignable.
 
-[![PIM Mesh Community 9.0 sur la photo du T-Deck Plus de LILYGO](apercu.png)](https://pimconsult.github.io/pim-mesh-community/)
+[![PIM Mesh Community sur la photo du T-Deck Plus de LILYGO](apercu.png)](https://pimconsult.github.io/pim-mesh-community/)
 
-**[Explorer les menus de la 9.0](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
+**[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
-## [Télécharger Community 9.0 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.0)
+## [Télécharger Community 9.0.1 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.1)
 
-**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.0-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub contiennent le site et sa documentation.
+**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.0.1-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub ne contiennent pas le firmware du T-Deck.
 
 La distribution inclut les licences et le kit de réédition des liens pour Arduino-ESP32 et MicroNMEA sous GNU LGPL. Le code source complet de l’application PIM n’est pas publié.
+
+## Ce qui change en 9.0.1
+
+Le premier écran explique comment choisir un nom visible sur le réseau. Après authentification, le T-Deck demande plus tôt au téléphone de tolérer les interruptions radio. Les réponses en attente sont conservées pendant une coupure temporaire des notifications, dans la limite des tentatives prévues.
+
+![Écran de choix du pseudo de la 9.0.1, export LVGL avec nom d’exemple](premier-demarrage.png)
+
+Les six menus de la galerie proviennent de la version 9.0. Le premier écran ci-dessus est exporté du moteur graphique de la 9.0.1.
 
 ## Ce que vous pouvez faire avec le T-Deck
 

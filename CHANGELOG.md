@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Community 9.0.1 · Bluetooth et premier démarrage
+
+La 9.0 décrivait la visibilité du nom. La [9.0.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.1) recommande aussi un pseudo court et rappelle de ne pas utiliser de données personnelles. Le T-Deck demande plus tôt au téléphone un délai de supervision adapté. Une interruption temporaire des notifications peut désormais être suivie d’une nouvelle tentative d’envoi. Le guide indique les limites des essais.
+
 ## Répéteur RC6 · Bêta publique pour SenseCAP Solar Node P1-Pro
 
 Le site présentait uniquement Community pour T-Deck. Le [guide du P1-Pro](sensecap/) ajoute des vues du produit, une simulation des voyants, les commandes, les limites et la procédure de retour arrière. Le ZIP contient les modifications de MeshCore Repeater 1.19.0 et un générateur local d’UF2. La version T-Deck conserve son téléchargement et sa procédure.
