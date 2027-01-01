@@ -1,15 +1,59 @@
 # PIM Mesh Community 9.0 pour LILYGO T-Deck
 
-PIM Mesh Community est un firmware alternatif basé sur [MeshCore](https://github.com/meshcore-dev/MeshCore). Il réunit sur le T-Deck la messagerie radio, la cartographie hors ligne sur microSD et le suivi de réception en cours de parcours avec GPS.
+**[PIM Consult](https://pim-consult.be/) · Belgique** &nbsp; / &nbsp; [Nos logiciels](https://pim-consult.be/#plateforme) &nbsp; / &nbsp; [L’équipe](https://pim-consult.be/#equipe) &nbsp; / &nbsp; [Contacter PIM](https://pim-consult.be/#contact)
 
-**Publication du firmware en attente.** La validation sur un T-Deck vierge reste à faire. Ce dépôt contient uniquement le site de présentation. Aucun binaire à installer n’est disponible ici.
+PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio LoRa**. Il associe la messagerie [MeshCore](https://github.com/meshcore-dev/MeshCore), des cartes hors ligne sur microSD et un test de réception GPS dans les deux sens. La messagerie fonctionne sans téléphone et sans réseau mobile lorsqu’un correspondant est joignable.
 
-[Voir la démonstration et la FAQ](https://pimconsult.github.io/pim-mesh-community/)
+[![PIM Mesh Community 9.0 sur la photo du T-Deck Plus de LILYGO](apercu.png)](https://pimconsult.github.io/pim-mesh-community/)
 
-## Essayer la démo chez soi
+**[Explorer les menus de la 9.0](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
-Ouvrez `index.html` dans un navigateur. Sélectionnez une étape pour comparer les réceptions fictives. Les illustrations et les données de démonstration sont locales. Aucun GPS, appareil radio ou compte n’est nécessaire.
+> **État de la publication**
+> La documentation et la galerie interactive sont publics. La 9.0 a démarré sur un T-Deck déjà configuré. Le firmware reste en validation. Il n’y a actuellement ni binaire installable ni sources du firmware dans ce dépôt. Les archives « Code » de GitHub contiennent uniquement le site et sa documentation. Les futures images seront annoncées dans [Releases](https://github.com/pimconsult/pim-mesh-community/releases).
 
-## Historique du site
+## Ce que vous pouvez faire avec le T-Deck
 
-Avant cette première édition, aucune démonstration de Community ne figurait dans ce dépôt. La page présente maintenant le parcours interactif, les prérequis matériels et l’état de publication.
+| Sur le terrain | Fonction de Community |
+| --- | --- |
+| Répondre à une équipe | Écrire au clavier, citer le message d’origine et retrouver les conversations. Activer au besoin l’archivage sur microSD. |
+| Trouver un correspondant | Combiner favoris, activité récente, distance GPS et réception directe. |
+| Se repérer sans Internet | Lire les tuiles PNG de la microSD, vérifier les niveaux de zoom et recentrer la carte sur sa position. |
+| Comprendre une liaison radio | Identifier le relais lorsque les données le permettent et distinguer un signal récent d’une ancienne réception. |
+| Tester une zone en marchant | Utiliser **Sortie GPS** pour comparer la qualité du signal à l’aller et au retour et conserver les mesures sur microSD. |
+| Adapter l’appareil | Ouvrir les raccourcis tactiles, changer de profil, programmer le silence et verrouiller l’écran. |
+| Diagnostiquer un incident | Consulter le journal Bluetooth, l’analyse radio et les informations batterie. |
+
+### Pourquoi mesurer les deux sens ?
+
+Vous entendez un relais depuis un sentier. Cela suffit-il pour qu’il reçoive votre réponse ? Quand une sonde obtient une réponse, **Aller** indique comment le relais a reçu l’appel et **Retour** indique comment le T-Deck a reçu la réponse. Quand rien ne revient, les deux situations restent possibles.
+
+### Les menus de Community 9.0
+
+Dans la [galerie interactive](https://pimconsult.github.io/pim-mesh-community/#demo), sélectionnez un menu pour l’afficher sur la [photo officielle du T-Deck Plus de LILYGO](https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/).
+
+| Accueil | Accès rapide | Outils |
+| --- | --- | --- |
+| ![Accueil](home.png) | ![Raccourcis](quick.png) | ![Outils](outils.png) |
+| **Sortie GPS** | **Profils** | **Réglages** |
+| ![Sortie GPS](trip.png) | ![Profils](profiles.png) | ![Réglages](settings.png) |
+
+Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à partir du code de Community 9.0 sur banc de test. L’heure, les messages et les mesures de réception sont des données d’exemple. La photo est celle du fabricant, avec l’écran de PIM Mesh intégré sur la page.
+
+## Périmètre et matériel
+
+- Le projet vise le **LILYGO T-Deck** avec un profil radio compatible avec vos correspondants. Les autres variantes ne sont pas qualifiées ici.
+- Le GPS est nécessaire pour géolocaliser les mesures. Le partage de position est désactivé par défaut au premier paramétrage.
+- Prévoyez une **microSD** pour les fonds de carte et la conservation des sorties.
+- Community utilise **MeshCore**. Le pont Duo vers Meshtastic, les photos, la météo de station et les outils de mise à jour internes de PIM sont exclus de cette édition.
+
+## Utiliser ce dépôt
+
+Ouvrez [la page publique](https://pimconsult.github.io/pim-mesh-community/) ou téléchargez les fichiers du site et ouvrez `index.html`. Les menus sont inclus dans le dépôt. La photo du T-Deck Plus est chargée depuis la documentation LILYGO si une connexion est disponible. Aucune installation sur le T-Deck n’est nécessaire.
+
+Pour signaler un problème, précisez le modèle, la version, les étapes, le résultat attendu et le résultat observé. Masquez vos identifiants, clés, messages privés et coordonnées GPS. [Contacter PIM](https://pim-consult.be/#contact).
+
+## À propos de PIM
+
+[PIM Consult](https://pim-consult.be/) est un intégrateur et consultant drone basé à Nivelles, en Belgique. PIM développe l’interface et les outils de terrain de PIM Mesh à partir de [MeshCore](https://github.com/meshcore-dev/MeshCore). Merci à Scott Powell et aux contributeurs de MeshCore pour le projet d’origine.
+
+[Découvrir PIM](https://pim-consult.be/) · [Logiciels PIM](https://pim-consult.be/#plateforme) · [L’équipe](https://pim-consult.be/#equipe) · [Parler de votre projet](https://pim-consult.be/#contact)

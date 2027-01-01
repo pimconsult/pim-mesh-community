@@ -1,74 +1,108 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr-BE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS</title>
-  <meta name="description" content="Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.">
+  <title>PIM Mesh Community 9.0 pour LILYGO T-Deck | PIM Consult</title>
+  <meta name="description" content="Firmware MeshCore pour LILYGO T-Deck développé par PIM en Belgique. Explorez la messagerie LoRa, les cartes hors ligne et le test radio aller-retour avec GPS.">
   <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
+  <meta name="theme-color" content="#102c48">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS">
-  <meta property="og:description" content="Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.">
-  <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/">
   <meta property="og:locale" content="fr_BE">
-  <meta name="theme-color" content="#00695d">
+  <meta property="og:title" content="PIM Mesh Community 9.0 pour LILYGO T-Deck">
+  <meta property="og:description" content="Sur le terrain avec MeshCore. Explorez les menus et le suivi GPS de la réception dans les deux sens. Un projet de PIM Consult en Belgique.">
+  <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/">
+  <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+  <meta property="og:image:alt" content="PIM Mesh Community sur la photo officielle du T-Deck Plus avec le menu Accueil">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "url": "https://pimconsult.github.io/pim-mesh-community/",
-  "name": "PIM Mesh Community 9.0 pour T-Deck | Radio MeshCore et GPS",
-  "description": "Découvrez PIM Mesh Community pour LILYGO T-Deck, sa messagerie MeshCore et ses cartes hors ligne. Explorez la réception radio sur un parcours GPS fictif.",
-  "inLanguage": "fr",
-  "about": {
-    "@type": "SoftwareApplication",
-    "name": "PIM Mesh Community",
-    "softwareVersion": "9.0",
-    "operatingSystem": "Firmware embarqué pour LILYGO T-Deck",
-    "applicationCategory": "CommunicationApplication"
-  },
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Peut-on installer PIM Mesh Community 9.0 aujourd’hui ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La validation sur un T-Deck vierge reste à faire. Aucun fichier de firmware à installer n’est proposé pour le moment."
-      }
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
     },
     {
-      "@type": "Question",
-      "name": "Que faut-il pour envoyer un message sans Internet ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Un T-Deck équipé pour la radio LoRa et un correspondant MeshCore avec des réglages radio compatibles. Le correspondant doit être joignable directement ou par des relais."
-      }
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
+      "name": "PIM Mesh Community",
+      "softwareVersion": "9.0",
+      "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
+      "applicationCategory": "CommunicationApplication",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "url": "https://pimconsult.github.io/pim-mesh-community/",
+      "description": "Firmware MeshCore en cours de validation sur T-Deck avec messagerie LoRa, cartes hors ligne et suivi GPS de la réception."
     },
     {
-      "@type": "Question",
-      "name": "Comment lire une carte hors ligne ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Préparez sur la carte microSD les fonds de carte de votre zone et les niveaux de zoom utiles avant de partir. Les détails disponibles hors ligne dépendent des fichiers présents."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Que signifient les barres de réception ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Elles décrivent le dernier signal reçu. Une bonne réception à un endroit ne garantit ni la réception du message suivant ni le passage de la réponse en sens inverse."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "La démo utilise-t-elle ma position GPS ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. Le parcours et les signaux sont fictifs. La démo fonctionne dans votre navigateur sans demander votre position ni contacter une radio."
-      }
+      "@type": "FAQPage",
+      "inLanguage": "fr-BE",
+      "name": "PIM Mesh Community 9.0 pour LILYGO T-Deck",
+      "url": "https://pimconsult.github.io/pim-mesh-community/",
+      "publisher": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "about": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Où télécharger le firmware 9.0 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aucun binaire n’est encore proposé. La version 9.0 a démarré sur un T-Deck déjà configuré. L’installation sur un appareil vierge et le contrôle des licences de distribution restent à terminer. Le dépôt public contient la démonstration et la documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que faut-il pour envoyer un message sans Internet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un LILYGO T-Deck équipé d’une radio LoRa et un correspondant MeshCore utilisant un profil radio compatible. Le message peut passer directement ou par des relais. Un téléphone n’est pas nécessaire pour rédiger le message."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il un GPS pour lire une carte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On peut parcourir les fonds de carte de la microSD sans GPS. Un récepteur GPS et une position valide sont nécessaires pour se recentrer sur sa position et localiser les mesures d’une sortie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi les barres de signal disparaissent-elles ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les barres décrivent une réception récente. Lorsque la mesure vieillit, elles s’effacent. Une barre absente ne prouve pas qu’il n’y a aucun relais à portée. Le nom apparaît quand le relais peut être identifié."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Community fonctionne-t-il sur Meshtastic ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cette édition utilise MeshCore. Elle n’intègre pas le pont expérimental Duo vers Meshtastic, ni les services privés de PIM, comme la météo de station ou la mise à jour interne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "D’où viennent les visuels du T-Deck Plus ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La photo vient de LILYGO. Les menus sont exportés par le moteur graphique LVGL à partir du code de Community 9.0. Les données affichées sont des exemples du banc de test."
+          }
+        }
+      ]
     }
   ]
 }
@@ -76,65 +110,94 @@
   <script defer src="demo.js"></script>
 </head>
 <body>
-  <a class="skip" href="#contenu">Aller au contenu</a>
-  <header>
-    <a class="brand" href="./"><img src="favicon.svg" alt="" width="38" height="38">PIM Mesh <span>Community 9.0</span></a>
-    <nav aria-label="Page">
-      <a href="#demo">Parcours</a>
-      <a href="#questions">Questions</a>
-      <a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a>
-    </nav>
-  </header>
-  <main id="contenu">
-    <div class="hero">
-      <div class="intro">
-        <h1>Un message depuis la crête.</h1>
-        <p><strong>PIM Mesh Community 9.0</strong> est un firmware alternatif basé sur MeshCore pour le <strong>LILYGO T-Deck</strong>. Échangez des messages par radio et consultez vos cartes hors ligne, même loin du réseau mobile.</p>
-        <a class="cta" href="#disponibilite">Où en est la version 9.0 ?</a>
-      </div>
-      <figure id="demo">
-        <div class="map">
-          <img src="parcours.svg" width="600" height="360" alt="Carte fictive du sentier de la passerelle à la crête, via le bois.">
-          <span id="point" aria-hidden="true"></span>
-        </div>
-        <figcaption>
-          <div class="topline"><strong>Parcours fictif</strong><span>Simulation radio</span></div>
-          <div class="steps" role="group" aria-label="Choisir une étape pour simuler la réception" hidden>
-            <button type="button" aria-pressed="false">Passerelle</button>
-            <button type="button" aria-pressed="false">Bois</button>
-            <button type="button" aria-pressed="true">Crête</button>
-          </div>
-          <div class="signal" aria-live="polite" aria-atomic="true">
-            <svg width="32" height="28" viewBox="0 0 32 28" aria-hidden="true" fill="currentColor">
-              <rect x="1" y="20" width="6" height="8" rx="1"/><rect x="9" y="14" width="6" height="14" rx="1"/><rect x="17" y="7" width="6" height="21" rx="1"/><rect x="25" width="6" height="28" rx="1"/>
-            </svg>
-            <span id="report">Crête · Signal fort. « On vous voit d’ici ! »</span>
-          </div>
-          <noscript>Activez JavaScript pour changer d’étape.</noscript>
-        </figcaption>
-      </figure>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="brand" href="https://pim-consult.be/"><img src="pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#guide">Guide terrain</a><a href="#version">Version 9.0</a><a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a><a class="contact" href="https://pim-consult.be/#contact">Contacter PIM</a>
+  </nav>
+</header>
+<main id="contenu">
+<div class="hero" id="demo">
+  <div class="intro">
+    <h1>PIM Mesh<br>Community</h1>
+    <p class="lead">La radio MeshCore, la carte et le GPS sur votre LILYGO T-Deck.</p>
+    <p>Envoyez un message hors réseau mobile. Pendant votre marche, vérifiez où votre radio entend le relais et où le relais vous entend.</p>
+    <p class="by">Développé en Belgique par <a href="https://pim-consult.be/">PIM Consult</a>.</p>
+    <div class="actions"><a class="cta" href="#guide">Ouvrir le guide terrain</a><a href="#version">État de la 9.0</a></div>
+    <p class="notice">Firmware en validation · Téléchargement à venir</p>
+  </div>
+  <figure>
+    <div class="device">
+      <img class="photo" src="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg" referrerpolicy="no-referrer" alt="LILYGO T-Deck Plus, vue de face du fabricant" width="1000" height="1000">
+      <img id="display" src="home.png" alt="Accueil, état de la radio et raccourci Sortie GPS" width="320" height="240">
     </div>
-    <section class="field" aria-labelledby="usage">
-      <h2 id="usage">Que reçoit-on en chemin ?</h2>
-      <div>
-        <p>Pour tester une liaison, partez avec le T-Deck et laissez une autre radio MeshCore au départ. Avec un GPS, vous pouvez garder une trace locale du parcours et comparer la réception à différents endroits.</p>
-        <p>Essayez les étapes de la simulation. Dans le bois, aucun message n’arrive. Sur la crête, un message passe. Pour vérifier le trajet inverse, envoyez une réponse et demandez à votre correspondant de confirmer sa réception.</p>
-      </div>
-    </section>
-    <section id="questions" aria-labelledby="faq">
-      <h2 id="faq">Questions pratiques</h2>
-      <div>
-        <details id="disponibilite" open><summary>Peut-on installer PIM Mesh Community 9.0 aujourd’hui ?</summary><p>La validation sur un T-Deck vierge reste à faire. Aucun fichier de firmware à installer n’est proposé pour le moment.</p></details>
-        <details><summary>Que faut-il pour envoyer un message sans Internet ?</summary><p>Un T-Deck équipé pour la radio LoRa et un correspondant MeshCore avec des réglages radio compatibles. Le correspondant doit être joignable directement ou par des relais.</p></details>
-        <details><summary>Comment lire une carte hors ligne ?</summary><p>Préparez sur la carte microSD les fonds de carte de votre zone et les niveaux de zoom utiles avant de partir. Les détails disponibles hors ligne dépendent des fichiers présents.</p></details>
-        <details><summary>Que signifient les barres de réception ?</summary><p>Elles décrivent le dernier signal reçu. Une bonne réception à un endroit ne garantit ni la réception du message suivant ni le passage de la réponse en sens inverse.</p></details>
-        <details><summary>La démo utilise-t-elle ma position GPS ?</summary><p>Non. Le parcours et les signaux sont fictifs. La démo fonctionne dans votre navigateur sans demander votre position ni contacter une radio.</p></details>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <span>PIM Mesh Community 9.0</span>
-    <a href="https://github.com/meshcore-dev/MeshCore">Projet d’origine MeshCore</a>
-  </footer>
+    <figcaption>Photo du <a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">T-Deck Plus par LILYGO</a><br>Écran intégré depuis Community 9.0</figcaption>
+  </figure>
+  <div class="picker">
+    <strong>Afficher un menu sur le T-Deck Plus</strong>
+    <div class="steps" role="group" aria-label="Choisir le menu affiché" hidden>
+      <button type="button" aria-pressed="true" data-screen="home" data-alt="Accueil, état de la radio et raccourci Sortie GPS">Accueil</button>
+      <button type="button" aria-pressed="false" data-screen="quick" data-alt="Luminosité, son, GPS et verrouillage">Accès rapide</button>
+      <button type="button" aria-pressed="false" data-screen="outils" data-alt="Analyse radio, historique, zones SD, sortie GPS, batterie et carte SD">Outils</button>
+      <button type="button" aria-pressed="false" data-screen="trip" data-alt="Exemple de sortie et réception à l’aller et au retour">Sortie GPS</button>
+      <button type="button" aria-pressed="false" data-screen="profiles" data-alt="Profils Maison, Extérieur, Nuit et Économie">Profils</button>
+      <button type="button" aria-pressed="false" data-screen="settings" data-alt="Réglages et raccourcis clavier">Réglages</button>
+    </div>
+    <span id="report" class="sr" aria-live="polite"></span>
+    <noscript><a href="#ecrans">Voir tous les écrans</a></noscript>
+  </div>
+</div>
+<section id="guide">
+  <div><h2>Une sortie, deux sens de réception</h2><p>Le relais vous entend-il aussi bien que vous l’entendez ? Les deux mesures peuvent être très différentes.</p></div>
+  <div>
+    <h3>Préparer le trajet</h3>
+    <p>Copiez les cartes de la zone sur microSD. Ouvrez <b>Carte SD</b>, puis <b>Zones SD</b>. Activez le GPS et attendez une position valide pour localiser les mesures.</p>
+    <h3>Lancer la mesure</h3>
+    <p>Dans <b>Outils</b>, ouvrez <b>Sortie GPS</b> puis touchez <b>Démarrer la sortie libre</b>. Le T-Deck programme ses appels directs aux relais à intervalles de 31 à 35 secondes, pendant trois heures au maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.</p>
+    <h3>Lire la réponse</h3>
+    <p><b>Aller</b> indique comment le relais a reçu votre appel. <b>Retour</b> indique comment le T-Deck a reçu sa réponse. Les valeurs expriment le rapport signal sur bruit en dB. Sans réponse, on ignore lequel des deux trajets a échoué.</p>
+    <p>Choisissez <b>Terminer</b> et confirmez. Le journal sur microSD permet de conserver les relevés. Gardez les traces GPS confidentielles.</p>
+  </div>
+</section>
+<section id="fonctions">
+  <h2>À bord du T-Deck</h2>
+  <div>
+    <h3>Messages et contacts</h3><p>Répondez en citant un message. Pour retrouver un correspondant, combinez les favoris, l’activité récente, la distance GPS et les réceptions directes. L’archivage des conversations sur microSD est facultatif.</p>
+    <h3>Cartes sans réseau mobile</h3><p>Préparez vos tuiles PNG de 256 × 256 pixels dans <code>/tiles/{z}/{x}/{y}.png</code>. La liste des zooms distingue les séries de niveaux disponibles. Un dossier présent ne garantit pas que toute la zone est couverte.</p>
+    <p>Déplacez la carte du doigt et utilisez <b>Recentrer</b> pour revenir au niveau le plus détaillé disponible à votre position. Sans tuile, le radar reste utile pour situer les relais connus.</p>
+    <h3>Réglages et diagnostic</h3><p>Balayez depuis le haut pour accéder aux raccourcis. Les profils règlent l’écran et les alertes. Le journal Bluetooth aide à suivre le jumelage. L’analyse radio et le diagnostic batterie sont accessibles sur l’appareil.</p>
+  </div>
+</section>
+<div class="gallery" id="ecrans">
+  <h2>Les menus de Community 9.0</h2>
+  <p>Ces écrans de 320 × 240 pixels sont produits par le code de l’interface sur banc LVGL. Les données de réception et l’heure sont celles du test. Ouvrez un écran pour le voir à sa taille d’origine.</p>
+  <div><a href="home.png"><img src="home.png" width="320" height="240" alt="Accueil, état de la radio et raccourci Sortie GPS">Accueil</a><a href="quick.png"><img src="quick.png" width="320" height="240" alt="Luminosité, son, GPS et verrouillage">Accès rapide</a><a href="outils.png"><img src="outils.png" width="320" height="240" alt="Analyse radio, historique, zones SD, sortie GPS, batterie et carte SD">Outils</a><a href="trip.png"><img src="trip.png" width="320" height="240" alt="Exemple de sortie et réception à l’aller et au retour">Sortie GPS</a><a href="profiles.png"><img src="profiles.png" width="320" height="240" alt="Profils Maison, Extérieur, Nuit et Économie">Profils</a><a href="settings.png"><img src="settings.png" width="320" height="240" alt="Réglages et raccourcis clavier">Réglages</a></div>
+</div>
+<section id="version">
+  <div><h2>Où en est la 9.0 ?</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases">Versions publiées sur GitHub</a></p></div>
+  <div><h3>Community 9.0 sur matériel</h3><p>Sur un T-Deck déjà configuré, nous avons contrôlé le démarrage, la détection de la microSD, l’activité du récepteur et les annonces Bluetooth. Le partage de position est désactivé par défaut lors de la configuration initiale.</p>
+  <h3>Correctif 9.0.1 en développement</h3><p>Les essais logiciels couvrent la récupération après coupure Bluetooth et la reprise des notifications. Il reste à mesurer la stabilité avec un téléphone réel.</p>
+  <h3>Avant le téléchargement</h3><p>L’installation vierge, le retour arrière et les licences de distribution restent à vérifier. La portée et la précision de la jauge de batterie restent à mesurer sur le terrain.</p>
+  <p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Lire le compte rendu des essais</a></p></div>
+</section>
+<section id="questions">
+  <h2>Questions pratiques</h2><div>
+  <details id="disponibilite" open><summary>Où télécharger le firmware 9.0 ?</summary><p>Aucun binaire n’est encore proposé. La version 9.0 a démarré sur un T-Deck déjà configuré. L’installation sur un appareil vierge et le contrôle des licences de distribution restent à terminer. Le dépôt public contient la démonstration et la documentation.</p></details>
+  <details><summary>Que faut-il pour envoyer un message sans Internet ?</summary><p>Un LILYGO T-Deck équipé d’une radio LoRa et un correspondant MeshCore utilisant un profil radio compatible. Le message peut passer directement ou par des relais. Un téléphone n’est pas nécessaire pour rédiger le message.</p></details>
+  <details><summary>Faut-il un GPS pour lire une carte ?</summary><p>On peut parcourir les fonds de carte de la microSD sans GPS. Un récepteur GPS et une position valide sont nécessaires pour se recentrer sur sa position et localiser les mesures d’une sortie.</p></details>
+  <details><summary>Pourquoi les barres de signal disparaissent-elles ?</summary><p>Les barres décrivent une réception récente. Lorsque la mesure vieillit, elles s’effacent. Une barre absente ne prouve pas qu’il n’y a aucun relais à portée. Le nom apparaît quand le relais peut être identifié.</p></details>
+  <details><summary>Community fonctionne-t-il sur Meshtastic ?</summary><p>Cette édition utilise MeshCore. Elle n’intègre pas le pont expérimental Duo vers Meshtastic, ni les services privés de PIM, comme la météo de station ou la mise à jour interne.</p></details>
+  <details><summary>D’où viennent les visuels du T-Deck Plus ?</summary><p>La photo vient de LILYGO. Les menus sont exportés par le moteur graphique LVGL à partir du code de Community 9.0. Les données affichées sont des exemples du banc de test.</p></details>
+  </div>
+</section>
+<section id="pim">
+  <h2>Le projet chez PIM</h2>
+  <div><p><a href="https://pim-consult.be/">PIM Consult</a> est un intégrateur et consultant drone basé à Nivelles, en Belgique. Avec PIM Mesh, notre équipe explore un besoin de terrain très concret. Comment garder le contact et vérifier une liaison radio quand la couverture mobile disparaît ?</p>
+  <p>Le firmware s’appuie sur le projet <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a>. PIM développe l’interface tactile, la cartographie et les outils de mesure présentés ici.</p>
+  <p><a href="https://pim-consult.be/#plateforme">Les logiciels PIM</a> · <a href="https://pim-consult.be/#equipe">L’équipe</a> · <a href="https://pim-consult.be/#contact">Parler de votre projet</a></p></div>
+</section>
+</main>
+<footer><span>PIM Consult SRL · Belgique</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh sur GitHub</a><a href="#contenu">Retour en haut</a></footer>
 </body>
 </html>

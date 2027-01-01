@@ -1,24 +1,19 @@
 'use strict';
-const stages = [
-  [88, 274, 2, 'Passerelle · Signal faible. « Départ confirmé. »'],
-  [301, 184, 0, 'Bois · Aucun message reçu à cette étape.'],
-  [500, 70, 4, 'Crête · Signal fort. « On vous voit d’ici ! »']
-];
 const steps = document.querySelector('.steps');
 const buttons = steps.querySelectorAll('button');
-const point = document.getElementById('point');
-const bars = document.querySelectorAll('.signal rect');
+const display = document.getElementById('display');
+const photo = document.querySelector('.photo');
 const report = document.getElementById('report');
-function showStage(index) {
-  const [x, y, level, label] = stages[index];
-  point.style.left = (x / 600 * 100) + '%';
-  point.style.top = (y / 360 * 100) + '%';
-  buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-  bars.forEach((bar, i) => bar.style.opacity = i < level ? 1 : 0.18);
-  report.textContent = label;
+function showMenu(button) {
+  display.src = button.dataset.screen + '.png';
+  display.alt = button.dataset.alt;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  report.textContent = display.alt;
 }
-buttons.forEach((button, i) => button.addEventListener('click', () => showStage(i)));
+buttons.forEach(b => b.addEventListener('click', () => showMenu(b)));
+function standalone() {
+  photo.parentElement.classList.add('standalone');
+}
+photo.addEventListener('error', standalone);
+if (photo.complete && !photo.naturalWidth) standalone();
 steps.hidden = false;
-document.querySelector('.cta').addEventListener('click', () => {
-  document.getElementById('disponibilite').open = true;
-});
