@@ -64,7 +64,7 @@
 .matrix .subject th{grid-column:1/-1;padding:.9rem .65rem .28rem}
 .matrix .subject th button{font-size:1rem}
 .matrix .subject td:last-child{grid-row:3;grid-column:1/-1;padding-top:.45rem;padding-bottom:.9rem}
-.subject td:last-child:before{content:"Origine  ·  ";font-size:.8rem;color:#485f72}
+.subject td:last-child:before{content:attr(data-label) "  ·  ";font-size:.8rem;color:#485f72}
 .matrix td[data-version]:before{display:block;content:attr(data-version);font-size:.79rem;font-weight:700;margin-bottom:.3rem}
 .matrix td[data-version]{font-size:.88rem;overflow-wrap:anywhere}
 .spread{grid-template-columns:1fr;padding:1.15rem;gap:1.2rem}

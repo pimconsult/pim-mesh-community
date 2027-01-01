@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Répéteur RC6 · Guide en quatre langues
+
+Le guide du SenseCAP Solar Node P1-Pro était disponible uniquement en français. Comme pour le T-Deck, le sélecteur conserve la langue et la rubrique à l’écran. Le comparatif, les fiches illustrées, les séquences lumineuses, le mode d’emploi et les messages du téléchargement UF2 existent désormais en [français](sensecap/), [néerlandais](nl/sensecap/), [anglais](en/sensecap/) et [allemand](de/sensecap/). Les quatre pages utilisent les mêmes composants de la RC6.
+
 ## Cartes de rues jusqu’au zoom 15
 
 Le catalogue ne proposait que des fonds régionaux aux zooms 4 à 10. Les quatre pages et guides permettent désormais de préparer sur ordinateur un ZIP local pour microSD aux zooms 11 à 15, ou de télécharger des archives nationales OSM Bright via Oxed. Le firmware et les cartes Wi-Fi restent inchangés.

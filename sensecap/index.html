@@ -5,9 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Répéteur SenseCAP Solar Node P1-Pro | PIM Mesh RC6 bêta</title>
 <meta name="description" content="Comparez MeshCore Repeater 1.19.0 et PIM Mesh RC6 sur le SenseCAP Solar Node P1-Pro. Découvrez les contributions de PIM, les commandes et les photos du boîtier.">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/sensecap/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/sensecap/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/sensecap/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/sensecap/panel.png">
 <meta property="og:title" content="Répéteur SenseCAP Solar Node P1-Pro | PIM Mesh RC6 bêta">
+<meta property="og:locale" content="fr_BE">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/sensecap/">
 <meta property="og:description" content="Guide illustré du répéteur solaire MeshCore 868 MHz. Voyants, batterie, diagnostic et installation du fichier UF2 par USB-C.">
@@ -25,6 +31,7 @@
     },
     {
       "@type": "SoftwareApplication",
+      "inLanguage": "fr",
       "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
       "name": "PIM Mesh RC6",
       "softwareVersion": "1.19.0-pim1rc6",
@@ -42,15 +49,17 @@
 }
 </script>
 <link rel="icon" href="../favicon.svg">
-<link rel="stylesheet" href="guide.css">
-<link rel="stylesheet" href="comparatif.css">
-<script defer src="comparatif.js"></script>
-<script defer src="guide.js"></script>
+<link rel="stylesheet" href="guide.css?v=rc6-i18n">
+<link rel="stylesheet" href="comparatif.css?v=rc6-i18n">
+<script defer src="../lang.js"></script>
+<script defer src="comparatif.js?v=rc6-i18n"></script>
+<script defer src="guide.js?v=rc6-i18n"></script>
 <script defer src="linker.js"></script>
-<script defer src="download.js"></script>
+<script defer src="download.js?v=rc6-i18n"></script>
 </head>
 <body>
 <a class="skip" href="#guide">Aller au guide</a>
+<nav class="wrap langs" aria-label="Langue"><a lang="fr" hreflang="fr" href="../sensecap/?lang=fr" aria-current="page">Français</a><a lang="nl" hreflang="nl" href="../nl/sensecap/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../en/sensecap/?lang=en">English</a><a lang="de" hreflang="de" href="../de/sensecap/?lang=de">Deutsch</a></nav>
 <header class="wrap"><a href="../" class="brand"><img src="../pim.png" width="108" height="73" alt="PIM · Expert Drone Solutions"><span>PIM Mesh</span></a>
 <nav aria-label="Sommaire"><a href="#comparatif">Comparatif</a><a href="#boitier">Voyants</a><a href="#radio">Radio</a><a href="#energie">Batterie</a><a href="#installer">Installation</a><a class="repo" href="https://github.com/pimconsult/pim-mesh-community">GitHub ↗</a></nav></header>
 <main id="guide">
@@ -73,7 +82,7 @@
 <button type="button" data-filter="all" aria-pressed="true">Tout comparer</button>
 <button type="button" data-filter="pim" aria-pressed="false">Développé par PIM</button>
 <button type="button" data-filter="other" aria-pressed="false">Contributions et intégrations</button>
-<span role="status" id="count"></span>
+<span role="status" id="count" data-pattern="{n} sur {total} fonctions"></span>
 </div>
 <p class="hint">Sélectionnez une fonction pour voir la photo du produit, l’explication et les sources.</p>
 <table class="matrix">
@@ -84,7 +93,7 @@
 <th scope="row"><a href="#vue-veille" id="ligne-veille">Surveillance de l’écoute</a></th>
 <td data-version="MeshCore 1.19.0">Pas de contrôle périodique de l’état réel de la puce.</td>
 <td data-version="PIM Mesh RC6">Contrôle toutes les 10 s quand la radio est disponible.</td>
-<td><span class="by mix">PIM + communauté</span></td></tr>
+<td data-label="Origine"><span class="by mix">PIM + communauté</span></td></tr>
 <tr class="story" id="vue-veille"><td colspan="4">
 <div class="spread">
 <figure><div class="photo panel"><img loading="lazy" src="panel.png" alt="Panneau solaire et fixation du P1-Pro sur un mât."><i aria-hidden="true"></i></div><figcaption>Le P1-Pro fixé sur son support, panneau orienté vers le ciel.</figcaption></figure>
@@ -95,7 +104,7 @@
 <th scope="row"><a href="#vue-reveil" id="ligne-reveil">Réveil de la radio</a></th>
 <td data-version="MeshCore 1.19.0">La réinitialisation périodique est réglable et désactivée sur une installation neuve.</td>
 <td data-version="PIM Mesh RC6">Intervalle initial de 4 s et vérification du réveil.</td>
-<td><span class="by mix">PIM + communauté</span></td></tr>
+<td data-label="Origine"><span class="by mix">PIM + communauté</span></td></tr>
 <tr class="story" id="vue-reveil"><td colspan="4">
 <div class="spread">
 <figure><div class="photo board"><img loading="lazy" src="cells.png" alt="Carte électronique du P1-Pro, sous les cellules."><i aria-hidden="true"></i></div><figcaption>La carte du répéteur, sous le compartiment batterie.</figcaption></figure>
@@ -106,7 +115,7 @@
 <th scope="row"><a href="#vue-diag" id="ligne-diag">Diagnostic détaillé</a></th>
 <td data-version="MeshCore 1.19.0">Les statistiques générales ne donnent pas la durée des réinitialisations radio.</td>
 <td data-version="PIM Mesh RC6">Une commande affiche erreurs, durées et tentatives de réveil.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-diag"><td colspan="4">
 <div class="spread">
 <figure><div class="photo usb"><img loading="lazy" src="device.png" alt="Repère 15, connecteur USB-C sous le panneau."><i aria-hidden="true"></i></div><figcaption>Repère 15, connecteur USB-C sous le panneau.</figcaption></figure>
@@ -117,7 +126,7 @@
 <th scope="row"><a href="#vue-guard" id="ligne-guard">Signal voisin puissant</a></th>
 <td data-version="MeshCore 1.19.0">Pas de choix entre les protections A3 et B5.</td>
 <td data-version="PIM Mesh RC6">Protection A3 par défaut, B5 ou désactivation au choix.</td>
-<td><span class="by mix">PIM + communauté</span></td></tr>
+<td data-label="Origine"><span class="by mix">PIM + communauté</span></td></tr>
 <tr class="story" id="vue-guard"><td colspan="4">
 <div class="spread">
 <figure><div class="photo aerial"><img loading="lazy" src="kit.png" alt="Repère 5, antenne LoRa du Solar Node."><i aria-hidden="true"></i></div><figcaption>Repère 5, antenne LoRa du Solar Node.</figcaption></figure>
@@ -128,7 +137,7 @@
 <th scope="row"><a href="#vue-bruit" id="ligne-bruit">Mesure du bruit</a></th>
 <td data-version="MeshCore 1.19.0">La mesure peut débuter dès la reprise de l’écoute.</td>
 <td data-version="PIM Mesh RC6">Le calcul du bruit de fond attend 30 ms.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-bruit"><td colspan="4">
 <div class="spread">
 <figure><div class="photo panel"><img loading="lazy" src="panel.png" alt="Panneau solaire et fixation du P1-Pro sur un mât."><i aria-hidden="true"></i></div><figcaption>Le P1-Pro fixé sur son support, panneau orienté vers le ciel.</figcaption></figure>
@@ -139,7 +148,7 @@
 <th scope="row"><a href="#vue-scan" id="ligne-scan">Balayage de fréquences</a></th>
 <td data-version="MeshCore 1.19.0">Pas de commande de balayage sur 12 points.</td>
 <td data-version="PIM Mesh RC6">Mesure du niveau habituel et du pic sur 12 fréquences.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-scan"><td colspan="4">
 <div class="spread">
 <figure><div class="photo aerial"><img loading="lazy" src="kit.png" alt="Repère 5, antenne LoRa du Solar Node."><i aria-hidden="true"></i></div><figcaption>Repère 5, antenne LoRa du Solar Node.</figcaption></figure>
@@ -150,7 +159,7 @@
 <th scope="row"><a href="#vue-gain" id="ligne-gain">Gain renforcé</a></th>
 <td data-version="MeshCore 1.19.0">Déjà activé sur le P1-Pro.</td>
 <td data-version="PIM Mesh RC6">Réglage conservé.</td>
-<td><span class="by base">Déjà inclus</span></td></tr>
+<td data-label="Origine"><span class="by base">Déjà inclus</span></td></tr>
 <tr class="story" id="vue-gain"><td colspan="4">
 <div class="spread">
 <figure><div class="photo aerial"><img loading="lazy" src="kit.png" alt="Repère 5, antenne LoRa du Solar Node."><i aria-hidden="true"></i></div><figcaption>Repère 5, antenne LoRa du Solar Node.</figcaption></figure>
@@ -161,7 +170,7 @@
 <th scope="row"><a href="#vue-trames" id="ligne-trames">Réception pendant un changement</a></th>
 <td data-version="MeshCore 1.19.0">Une trame peut être manquée pendant une transition.</td>
 <td data-version="PIM Mesh RC6">Correctifs de la boucle de réception et de la reprise après réglage.</td>
-<td><span class="by mc">MeshCore</span></td></tr>
+<td data-label="Origine"><span class="by mc">MeshCore</span></td></tr>
 <tr class="story" id="vue-trames"><td colspan="4">
 <div class="spread">
 <figure><div class="photo panel"><img loading="lazy" src="panel.png" alt="Panneau solaire et fixation du P1-Pro sur un mât."><i aria-hidden="true"></i></div><figcaption>Le P1-Pro fixé sur son support, panneau orienté vers le ciel.</figcaption></figure>
@@ -174,7 +183,7 @@
 <th scope="row"><a href="#vue-voyants" id="ligne-voyants">Voyants du boîtier</a></th>
 <td data-version="MeshCore 1.19.0">Pulsation blanche et voyant bleu à l’émission.</td>
 <td data-version="PIM Mesh RC6">Les deux voyants signalent aussi le démarrage et l’arrêt.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-voyants"><td colspan="4">
 <div class="spread">
 <figure><div class="photo led"><img loading="lazy" src="device.png" alt="Repères 13 et 14, voyants bleu et blanc."><i aria-hidden="true"></i></div><figcaption>Repères 13 et 14, voyants bleu et blanc.</figcaption></figure>
@@ -185,7 +194,7 @@
 <th scope="row"><a href="#vue-arret" id="ligne-arret">Arrêt protégé</a></th>
 <td data-version="MeshCore 1.19.0">Un appui long suffit. La commande radio peut éteindre la carte.</td>
 <td data-version="PIM Mesh RC6">Deux appuis courts puis un maintien de 5 s. Arrêt par commande réservé à l’USB.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-arret"><td colspan="4">
 <div class="spread">
 <figure><div class="photo power"><img loading="lazy" src="device.png" alt="Repère 7, bouton PWR à gauche de RST."><i aria-hidden="true"></i></div><figcaption>Repère 7, bouton PWR à gauche de RST.</figcaption></figure>
@@ -196,7 +205,7 @@
 <th scope="row"><a href="#vue-batterie" id="ligne-batterie">Batterie faible</a></th>
 <td data-version="MeshCore 1.19.0">Pas de pause du relais selon ces deux seuils.</td>
 <td data-version="PIM Mesh RC6">Option de pause sous 3,40 V et de reprise à partir de 3,60 V.</td>
-<td><span class="by dutch">Dutch-MeshCore + PIM</span></td></tr>
+<td data-label="Origine"><span class="by dutch">Dutch-MeshCore + PIM</span></td></tr>
 <tr class="story" id="vue-batterie"><td colspan="4">
 <div class="spread">
 <figure><div class="photo cells"><img loading="lazy" src="cells.png" alt="Les quatre cellules du P1-Pro alimentent le relais."><i aria-hidden="true"></i></div><figcaption>Les quatre cellules du P1-Pro alimentent le relais.</figcaption></figure>
@@ -207,7 +216,7 @@
 <th scope="row"><a href="#vue-heure" id="ligne-heure">Heure après coupure</a></th>
 <td data-version="MeshCore 1.19.0">Pas de sauvegarde quotidienne de l’heure par ce firmware.</td>
 <td data-version="PIM Mesh RC6">Heure enregistrée puis restaurée si elle est plus récente.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-heure"><td colspan="4">
 <div class="spread">
 <figure><div class="photo gps"><img loading="lazy" src="cells.png" alt="Le GPS peut remettre l’heure à jour. La RC6 sauvegarde son repère dans la mémoire de la carte."><i aria-hidden="true"></i></div><figcaption>Le GPS peut remettre l’heure à jour. La RC6 sauvegarde son repère dans la mémoire de la carte.</figcaption></figure>
@@ -218,7 +227,7 @@
 <th scope="row"><a href="#vue-ecritures" id="ligne-ecritures">Sauvegarde des réglages</a></th>
 <td data-version="MeshCore 1.19.0">Les anciens fichiers peuvent être supprimés avant l’écriture.</td>
 <td data-version="PIM Mesh RC6">Une copie temporaire est contrôlée avant remplacement, si la place suffit.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-ecritures"><td colspan="4">
 <div class="spread">
 <figure><div class="photo board"><img loading="lazy" src="cells.png" alt="Carte électronique du P1-Pro, sous les cellules."><i aria-hidden="true"></i></div><figcaption>La carte du répéteur, sous le compartiment batterie.</figcaption></figure>
@@ -229,7 +238,7 @@
 <th scope="row"><a href="#vue-blocage" id="ligne-blocage">Blocage du programme</a></th>
 <td data-version="MeshCore 1.19.0">Pas de surveillance matérielle activée pour cette cible.</td>
 <td data-version="PIM Mesh RC6">Redémarrage après 30 s sans réarmement du minuteur.</td>
-<td><span class="by mc">MeshCore</span></td></tr>
+<td data-label="Origine"><span class="by mc">MeshCore</span></td></tr>
 <tr class="story" id="vue-blocage"><td colspan="4">
 <div class="spread">
 <figure><div class="photo reset"><img loading="lazy" src="device.png" alt="Repère 8, bouton de redémarrage RST."><i aria-hidden="true"></i></div><figcaption>Repère 8, bouton de redémarrage RST.</figcaption></figure>
@@ -242,7 +251,7 @@
 <th scope="row"><a href="#vue-admin" id="ligne-admin">Premier accès administrateur</a></th>
 <td data-version="MeshCore 1.19.0">Mot de passe prédéfini sur une installation neuve.</td>
 <td data-version="PIM Mesh RC6">Premier mot de passe à définir par USB.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-admin"><td colspan="4">
 <div class="spread">
 <figure><div class="photo usb"><img loading="lazy" src="device.png" alt="Repère 15, connecteur USB-C sous le panneau."><i aria-hidden="true"></i></div><figcaption>Repère 15, connecteur USB-C sous le panneau.</figcaption></figure>
@@ -253,7 +262,7 @@
 <th scope="row"><a href="#vue-pays" id="ligne-pays">Profils par pays</a></th>
 <td data-version="MeshCore 1.19.0">Paramètres radio et régions à régler séparément.</td>
 <td data-version="PIM Mesh RC6">Quatre profils USB pour la Belgique, la France, le Luxembourg et les Pays-Bas.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-pays"><td colspan="4">
 <div class="spread">
 <figure><div class="photo usb"><img loading="lazy" src="device.png" alt="Repère 15, connecteur USB-C sous le panneau."><i aria-hidden="true"></i></div><figcaption>Repère 15, connecteur USB-C sous le panneau.</figcaption></figure>
@@ -264,7 +273,7 @@
 <th scope="row"><a href="#vue-decouverte" id="ligne-decouverte">Réponse à une découverte</a></th>
 <td data-version="MeshCore 1.19.0">Attente aléatoire liée au temps d’émission et au réglage du délai.</td>
 <td data-version="PIM Mesh RC6">Attente aléatoire limitée à 4 s.</td>
-<td><span class="by pim">PIM</span></td></tr>
+<td data-label="Origine"><span class="by pim">PIM</span></td></tr>
 <tr class="story" id="vue-decouverte"><td colspan="4">
 <div class="spread">
 <figure><div class="photo panel"><img loading="lazy" src="panel.png" alt="Panneau solaire et fixation du P1-Pro sur un mât."><i aria-hidden="true"></i></div><figcaption>Le P1-Pro fixé sur son support, panneau orienté vers le ciel.</figcaption></figure>
@@ -275,7 +284,7 @@
 <th scope="row"><a href="#vue-correctifs" id="ligne-correctifs">Paquets et autorisations</a></th>
 <td data-version="MeshCore 1.19.0">Version antérieure aux correctifs listés ici.</td>
 <td data-version="PIM Mesh RC6">Contrôles des paquets et des permissions renforcés.</td>
-<td><span class="by mc">MeshCore</span></td></tr>
+<td data-label="Origine"><span class="by mc">MeshCore</span></td></tr>
 <tr class="story" id="vue-correctifs"><td colspan="4">
 <div class="spread">
 <figure><div class="photo board"><img loading="lazy" src="cells.png" alt="Carte électronique du P1-Pro, sous les cellules."><i aria-hidden="true"></i></div><figcaption>La carte du répéteur, sous le compartiment batterie.</figcaption></figure>
@@ -301,7 +310,7 @@
 <div class="keys"><span>7 · PWR</span><span>8 · RST</span><span>13 · Bleu</span><span>14 · Blanc</span><span>15 · USB-C</span></div>
 </figure>
 <div>
-<div id="controls" hidden><div class="buttons"><button data-mode="boot" aria-pressed="true">Démarrage</button><button data-mode="live" aria-pressed="false">En marche</button><button data-mode="tx" aria-pressed="false">Émission</button><button data-mode="stop" aria-pressed="false">Arrêt</button></div>
+<div id="controls" hidden><div class="buttons"><button data-mode="boot" data-title="Blanc et bleu pendant une seconde" data-note="Les deux voyants s’allument ensemble au démarrage. Choisissez « En marche » pour voir la pulsation qui suit." aria-pressed="true">Démarrage</button><button data-mode="live" data-title="Un bref éclat blanc toutes les cinq secondes" data-note="Le voyant 14 émet une impulsion de 100 ms à intensité réduite. La démonstration montre deux impulsions." aria-pressed="false">En marche</button><button data-mode="tx" data-title="Bleu pendant l’émission" data-note="Le voyant 13 suit la transmission d’un paquet. La durée dépend du message. Cet exemple est simulé, sans émission radio." aria-pressed="false">Émission</button><button data-mode="stop" data-title="Maintien puis six éclats" data-note="Après les deux appuis courts sur PWR, le blanc reste fixe pendant les cinq secondes du troisième appui. Les deux voyants clignotent ensuite six fois." aria-pressed="false">Arrêt</button></div>
 <div class="demo" aria-live="polite"><h3 id="mode"></h3><p id="explain"></p></div>
 <button id="play">Jouer la séquence</button></div>
 <noscript>Au démarrage, les deux voyants s’allument une seconde. Le blanc pulse ensuite toutes les cinq secondes. Le bleu indique une émission. À l’arrêt, les deux clignotent six fois.</noscript>
@@ -341,8 +350,8 @@
 <p class="tag">04 &nbsp; / &nbsp; Installation sur table</p><h2 id="uf2">Préparer son P1-Pro</h2>
 <div>
 <p class="intro">Votre navigateur prépare le fichier USB-C du <strong>SenseCAP Solar Node P1-Pro 868 MHz</strong>. Un clic suffit, sans installer de logiciel ni compiler. Laissez le répéteur débranché pendant le téléchargement.</p>
-<div class="actions"><button type="button" class="btn" id="build-uf2" disabled>Télécharger la RC6 en UF2 <span aria-hidden="true">↓</span></button><a href="uf2/SHA256SUMS">SHA-256 de l’UF2</a></div>
-<p role="status" id="progress"></p>
+<div class="actions"><button type="button" class="btn" id="build-uf2" data-files="uf2/" disabled>Télécharger la RC6 en UF2 <span aria-hidden="true">↓</span></button><a href="uf2/SHA256SUMS">SHA-256 de l’UF2</a></div>
+<p role="status" id="progress" data-unsupported="Ce navigateur ne permet pas la vérification. Ouvrez cette page en HTTPS dans un navigateur récent ou utilisez le kit source." data-checking="Vérification des composants PIM et Adafruit…" data-building="Création et vérification de votre UF2…" data-ready="Fichier vérifié. Si le téléchargement ne démarre pas, utilisez le lien ci-dessous." data-invalid="Empreinte incorrecte. Le téléchargement est bloqué. Actualisez la page avant de réessayer." data-unavailable="Un composant est indisponible. Vérifiez la connexion à GitHub et réessayez, ou utilisez le kit source."></p>
 <a id="save-uf2" hidden>Enregistrer le fichier UF2 vérifié</a>
 <noscript>Activez JavaScript pour obtenir le fichier UF2 ou utilisez le kit source.</noscript>
 <p class="terms">Internet requis. Au clic, le navigateur récupère la <a href="https://github.com/adafruit/Adafruit_nRFCrypto/blob/2be11062ac56cf75a9a8b8ed087ad495421403f4/src/cortex-m4/license.txt">bibliothèque ARM</a> chez Adafruit via GitHub. Il effectue la liaison sur votre appareil et vérifie l’empreinte finale avant de lancer le téléchargement. Aucun accès au répéteur. La RC6 ne permet pas la mise à jour par radio LoRa.</p>

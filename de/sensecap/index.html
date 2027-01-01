@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repeater SenseCAP Solar Node P1-Pro | PIM Mesh RC6 Beta</title>
+<meta name="description" content="Vergleichen Sie MeshCore Repeater 1.19.0 und PIM Mesh RC6 auf dem SenseCAP Solar Node P1-Pro. Entdecken Sie die Beiträge von PIM, die Befehle und die Gehäusefotos.">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/sensecap/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/sensecap/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/sensecap/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/de/sensecap/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/sensecap/panel.png">
+<meta property="og:title" content="Repeater SenseCAP Solar Node P1-Pro | PIM Mesh RC6 Beta">
+<meta property="og:locale" content="de_DE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/de/sensecap/">
+<meta property="og:description" content="Bebilderte Anleitung für den MeshCore-Solar-Repeater mit 868 MHz. LEDs, Akku, Diagnose und Installation der UF2-Datei über USB-C.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "inLanguage": "de",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
+      "name": "PIM Mesh RC6",
+      "softwareVersion": "1.19.0-pim1rc6",
+      "operatingSystem": "MeshCore Repeater",
+      "availableOnDevice": "SenseCAP Solar Node P1-Pro 868 MHz",
+      "applicationCategory": "CommunicationApplication",
+      "url": "https://pimconsult.github.io/pim-mesh-community/de/sensecap/",
+      "downloadUrl": "https://pimconsult.github.io/pim-mesh-community/de/sensecap/#uf2",
+      "description": "Die RC6-Beta von PIM Mesh ist für den Solar-Repeater mit 868 MHz bestimmt. Prüfen Sie die LEDs und erstellen Sie die UF2-Datei für die Übertragung per USB-C. Die Datei ist mit dem T-Deck nicht kompatibel.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../sensecap/guide.css?v=rc6-i18n">
+<link rel="stylesheet" href="../../sensecap/comparatif.css?v=rc6-i18n">
+<script defer src="../../lang.js"></script>
+<script defer src="../../sensecap/comparatif.js?v=rc6-i18n"></script>
+<script defer src="../../sensecap/guide.js?v=rc6-i18n"></script>
+<script defer src="../../sensecap/linker.js"></script>
+<script defer src="../../sensecap/download.js?v=rc6-i18n"></script>
+</head>
+<body>
+<a class="skip" href="#guide">Zur Anleitung</a>
+<nav class="wrap langs" aria-label="Sprache"><a lang="fr" hreflang="fr" href="../../sensecap/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/sensecap/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/sensecap/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/sensecap/?lang=de" aria-current="page">Deutsch</a></nav>
+<header class="wrap"><a href="../" class="brand"><img src="../../pim.png" width="108" height="73" alt="PIM · Expert Drone Solutions"><span>PIM Mesh</span></a>
+<nav aria-label="Inhalt"><a href="#comparatif">Vergleich</a><a href="#boitier">LEDs</a><a href="#radio">Funk</a><a href="#energie">Akku</a><a href="#installer">Installation</a><a class="repo" href="https://github.com/pimconsult/pim-mesh-community">GitHub ↗</a></nav></header>
+<main id="guide">
+<div class="wrap">
+<section class="hero">
+<div class="cover"><img src="../../sensecap/panel.png" alt="SenseCAP Solar Node mit Solarmodul und senkrechter Antenne an einem Mast" fetchpriority="high"><span>Seeed Studio · P1-Pro</span></div>
+<div class="copy">
+<p class="tag"><b></b>PIM Mesh RC6 · Öffentliche Beta</p>
+<h1>Repeater SenseCAP Solar Node <em>P1-Pro</em></h1>
+<p>Erkennen Sie Empfangsausfälle am <strong>SenseCAP Solar Node P1-Pro</strong>, lesen Sie die LEDs ab und schonen Sie den Akku bei wenig Sonne.</p>
+<div class="actions"><a class="btn" href="#uf2">UF2 herunterladen <span>↓</span></a><a href="#comparatif">Versionen vergleichen</a></div>
+<small>MeshCore Repeater 1.19.0 · 868 MHz · Installation über USB-C</small>
+</div></section>
+<section class="chapter compare" id="comparatif" aria-labelledby="titre-comparatif">
+<p class="tag">SenseCAP Solar Node P1-Pro &nbsp; / &nbsp; Vergleich</p>
+<h2 id="titre-comparatif">Was bringt die RC6 für Ihren Repeater?</h2>
+<p class="intro">PIM hat Werkzeuge ergänzt, mit denen Sie Empfangsausfälle erkennen, Ihre Einstellungen schützen und den P1-Pro verwalten können. Die höhere Empfangsverstärkung war bereits verfügbar. Eine zusätzliche Reichweite ist bei diesem Modell nicht nachgewiesen.</p>
+<p class="ref">Als Vergleich dient <a href="https://github.com/meshcore-dev/MeshCore/releases/tag/repeater-v1.19.0">MeshCore Repeater 1.19.0</a> für dasselbe Gerät mit den Einstellungen einer Neuinstallation. Die RC6 enthält auch Korrekturen aus der Community.</p>
+<div class="filters" hidden role="group" aria-label="Vergleich nach Herkunft filtern">
+<button type="button" data-filter="all" aria-pressed="true">Alles vergleichen</button>
+<button type="button" data-filter="pim" aria-pressed="false">Von PIM entwickelt</button>
+<button type="button" data-filter="other" aria-pressed="false">Beiträge und Integrationen</button>
+<span role="status" id="count" data-pattern="{n} von {total} Funktionen"></span>
+</div>
+<p class="hint">Wählen Sie eine Funktion, um das Produktfoto, die Erklärung und die Quellen anzuzeigen.</p>
+<table class="matrix">
+<caption>Funktionsvergleich und Herkunft der Änderungen</caption>
+<thead><tr><th scope="col">Funktion</th><th scope="col">MeshCore 1.19.0</th><th scope="col">PIM Mesh RC6</th><th scope="col">Herkunft</th></tr></thead>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Empfang und Diagnose</th></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-veille" id="ligne-veille">Empfang überwachen</a></th>
+<td data-version="MeshCore 1.19.0">Keine regelmäßige Prüfung des tatsächlichen Chipzustands.</td>
+<td data-version="PIM Mesh RC6">Prüfung alle 10 s, sofern das Funkmodul verfügbar ist.</td>
+<td data-label="Herkunft"><span class="by mix">PIM + Community</span></td></tr>
+<tr class="story" id="vue-veille"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Solarmodul und Masthalterung des P1-Pro."><i aria-hidden="true"></i></div><figcaption>Der P1-Pro an seiner Halterung mit nach oben gerichtetem Solarmodul.</figcaption></figure>
+<div><h3>Die weiße LED kann auch bei ausgefallenem Empfang blinken.</h3><p>PIM hat eine in der MeshCore-Community diskutierte Idee aufgegriffen und prüft, ob der SX1262 den Empfangsmodus meldet. Ein einzelner Fehler bleibt ohne Folgen. Beim zweiten Fehler in Folge startet der Repeater den Empfang erneut. Beim dritten setzt er den Empfänger zurück, ohne die ganze Platine neu zu starten.</p><p>Lesen Sie den Wert <code>deaf</code> in der Ausgabe von <code>get radio.diag</code> ab. Der Zähler erfasst die Neustarts des Empfangs. Die Anzahl verlorener Nachrichten lässt sich daraus nicht ablesen.</p>
+<div class="refs"><a href="#diagnostic">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262Wrapper.h">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/2933">MeshCore #2933</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-reveil" id="ligne-reveil">Funkmodul aufwecken</a></th>
+<td data-version="MeshCore 1.19.0">Das regelmäßige Zurücksetzen ist einstellbar und bei einer Neuinstallation deaktiviert.</td>
+<td data-version="PIM Mesh RC6">Anfangsintervall von 4 s und Prüfung nach dem Aufwecken.</td>
+<td data-label="Herkunft"><span class="by mix">PIM + Community</span></td></tr>
+<tr class="story" id="vue-reveil"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Platine des P1-Pro unterhalb der Akkuzellen."><i aria-hidden="true"></i></div><figcaption>Platine des Repeaters unterhalb des Akkufachs.</figcaption></figure>
+<div><h3>Das Funkmodul muss vor der Kalibrierung bereit sein.</h3><p>PIM versetzt den Chip vor dem Schlafmodus in den Standby-Modus und prüft anschließend, ob er wieder aktiv ist. Bei Bedarf wiederholt der Repeater den Weckvorgang. Nach einer Idee von firnmesh stellt die RC6 vor der Kalibrierung den externen Takt wieder her. Sie setzt auch die Strom- und Sendegrenzen erneut.</p><p>Gespeicherte Einstellungen haben Vorrang. Vergleichen Sie die Felder <code>wake</code>, <code>resets</code> und <code>err</code> in der Ausgabe von <code>get radio.diag</code>.</p>
+<div class="refs"><a href="#calibration">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/SX126xReset.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-diag" id="ligne-diag">Detaillierte Diagnose</a></th>
+<td data-version="MeshCore 1.19.0">Die allgemeine Statistik zeigt nicht, wie lange das Zurücksetzen des Funkmoduls dauert.</td>
+<td data-version="PIM Mesh RC6">Ein Befehl zeigt Fehler, Dauer und weitere Weckversuche an.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-diag"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Position 15, USB-C-Anschluss unter dem Solarmodul."><i aria-hidden="true"></i></div><figcaption>Position 15, USB-C-Anschluss unter dem Solarmodul.</figcaption></figure>
+<div><h3>Erkennen, wenn der Empfang ungewöhnlich spät wieder einsetzt</h3><p>PIM fasst die Registerwerte des Empfängers, seine Fehler und die Zähler für die Wiederherstellung in einer Antwort zusammen. Die RC6 zeigt die letzte und die längste Dauer getrennt an.</p><p>Geben Sie <code>get radio.diag</code> in der USB-Konsole ein. Die erste Zahl bei <code>resets</code> gibt an, wie oft der Empfänger zurückgesetzt wurde. Die beiden folgenden Zahlen geben die Dauer in Mikrosekunden an.</p>
+<div class="refs"><a href="#diagnostic">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-guard" id="ligne-guard">Starkes Nachbarsignal</a></th>
+<td data-version="MeshCore 1.19.0">Keine Wahl zwischen den Schutzmodi A3 und B5.</td>
+<td data-version="PIM Mesh RC6">Standardmäßig A3. Alternativ können Sie B5 wählen oder den Schutz deaktivieren.</td>
+<td data-label="Herkunft"><span class="by mix">PIM + Community</span></td></tr>
+<tr class="story" id="vue-guard"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Position 5, LoRa-Antenne des Solar Node."><i aria-hidden="true"></i></div><figcaption>Position 5, LoRa-Antenne des Solar Node.</figcaption></figure>
+<div><h3>Zwei Einstellungen am selben Standort vergleichen</h3><p>Die Chipeinstellungen beruhen auf Arbeiten der Community zum SX1262. PIM ermöglicht die Auswahl und Speicherung des Schutzmodus im laufenden Betrieb. Die Wirkung hängt von den Störungen vor Ort ab.</p><p>Prüfen Sie die Einstellung mit <code>get radio.guard</code>. Nach einem Test mit derselben Antenne stellen Sie mit <code>set radio.guard a3</code> die Standardeinstellung wieder her.</p>
+<div class="refs"><a href="#protection">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262.h">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3824">MeshCore #3824</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4187">MeshCore #4187</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-bruit" id="ligne-bruit">Rauschmessung</a></th>
+<td data-version="MeshCore 1.19.0">Die Messung kann beginnen, sobald der Empfang wieder einsetzt.</td>
+<td data-version="PIM Mesh RC6">Die Messung des Grundrauschens beginnt nach 30 ms.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-bruit"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Solarmodul und Masthalterung des P1-Pro."><i aria-hidden="true"></i></div><figcaption>Der P1-Pro an seiner Halterung mit nach oben gerichtetem Solarmodul.</figcaption></figure>
+<div><h3>Stabile Messwerte abwarten</h3><p>PIM verzögert die erste Messung des Grundrauschens nach dem Start des Empfängers. Eine zu frühe Messung kann den Kanal ruhiger erscheinen lassen, als er ist.</p><p>Die Wartezeit gilt automatisch für die Rauschmessung. Der Empfang von Nachrichten wird dafür nicht eigens unterbrochen.</p>
+<div class="refs"><a href="#calibration">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/RadioLibWrappers.cpp">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-scan" id="ligne-scan">Frequenzscan</a></th>
+<td data-version="MeshCore 1.19.0">Kein Befehl für einen Scan mit 12 Messpunkten.</td>
+<td data-version="PIM Mesh RC6">Messung von typischem Pegel und Spitzenwert auf 12 Frequenzen.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-scan"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Position 5, LoRa-Antenne des Solar Node."><i aria-hidden="true"></i></div><figcaption>Position 5, LoRa-Antenne des Solar Node.</figcaption></figure>
+<div><h3>Frequenzen mit erhöhtem Rauschen finden</h3><p>PIM hat einen Scan ohne Aussendungen ergänzt. Sie wählen die Startfrequenz und die Schrittweite. Danach kehrt das Funkmodul zum ursprünglichen Kanal zurück.</p><p>Beim Test auf dem Tisch startet <code>radio.scan 863 600</code> bei 863 MHz mit einer Schrittweite von 600 kHz. Etwa eine Sekunde lang empfängt der Repeater nicht auf dem üblichen Kanal.</p>
+<div class="refs"><a href="#balayage">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262Wrapper.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="base">
+<th scope="row"><a href="#vue-gain" id="ligne-gain">Höhere Empfangsverstärkung</a></th>
+<td data-version="MeshCore 1.19.0">Beim P1-Pro bereits aktiviert.</td>
+<td data-version="PIM Mesh RC6">Einstellung beibehalten.</td>
+<td data-label="Herkunft"><span class="by base">Bereits enthalten</span></td></tr>
+<tr class="story" id="vue-gain"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Position 5, LoRa-Antenne des Solar Node."><i aria-hidden="true"></i></div><figcaption>Position 5, LoRa-Antenne des Solar Node.</figcaption></figure>
+<div><h3>Die höhere Empfangsverstärkung war bereits verfügbar.</h3><p>Beide Versionen aktivieren die höhere Empfangsverstärkung des SX1262. PIM hat die Wiederaufnahme des Empfangs und die Schutzeinstellungen angepasst. Funkhardware und Antenne bleiben gleich.</p><p>Für den P1-Pro ist kein zusätzlicher Gewinn in Dezibel oder Kilometern nachgewiesen.</p>
+<div class="refs"><a href="#protection">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/variants/sensecap_solar/platformio.ini">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/blob/repeater-v1.19.0/variants/sensecap_solar/platformio.ini">Originaleinstellung</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-trames" id="ligne-trames">Empfang beim Umschalten</a></th>
+<td data-version="MeshCore 1.19.0">Beim Umschalten kann ein Datenpaket verloren gehen.</td>
+<td data-version="PIM Mesh RC6">Korrekturen an der Empfangsschleife und beim erneuten Empfang nach einer Änderung.</td>
+<td data-label="Herkunft"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-trames"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Solarmodul und Masthalterung des P1-Pro."><i aria-hidden="true"></i></div><figcaption>Der P1-Pro an seiner Halterung mit nach oben gerichtetem Solarmodul.</figcaption></figure>
+<div><h3>Empfang nach einem Frequenzwechsel wieder aufnehmen</h3><p>PIM hat Korrekturen von MeshCore integriert. Sie berücksichtigen Pakete, die während des Auslesens eintreffen, und starten den Empfang nach einer Änderung der Funkeinstellungen erneut.</p><p>Diese Korrekturen greifen automatisch. Prüfen Sie nach einer Änderung den Austausch mit einem zweiten Gerät, das dasselbe Profil nutzt.</p>
+<div class="refs"><a href="#essai">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/RadioLibWrappers.cpp">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3999">MeshCore #3999</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4037">MeshCore #4037</a></div>
+</div></div></td></tr>
+</tbody>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Gehäuse, Stromversorgung und Neustart</th></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-voyants" id="ligne-voyants">LEDs am Gehäuse</a></th>
+<td data-version="MeshCore 1.19.0">Die weiße LED pulsiert, die blaue leuchtet beim Senden.</td>
+<td data-version="PIM Mesh RC6">Beide LEDs zeigen auch den Start und das Ausschalten an.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-voyants"><td colspan="4">
+<div class="spread">
+<figure><div class="photo led"><img loading="lazy" src="../../sensecap/device.png" alt="Positionen 13 und 14, blaue und weiße LED."><i aria-hidden="true"></i></div><figcaption>Positionen 13 und 14, blaue und weiße LED.</figcaption></figure>
+<div><h3>Start und Ende des Betriebs erkennen</h3><p>PIM lässt die weiße und die blaue LED beim Start eine Sekunde lang gemeinsam leuchten. Beim Ausschalten bestätigen sechs gemeinsame Blinksignale den Befehl. Die Hardware steuert weiterhin die Ladeanzeigen.</p><p>Wählen Sie in der Simulation „Start“ oder „Ausschalten“ und dann „Sequenz abspielen“.</p>
+<div class="refs"><a href="#boitier">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/variants/sensecap_solar/SenseCapSolarBoard.cpp">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-arret" id="ligne-arret">Schutz vor Ausschalten</a></th>
+<td data-version="MeshCore 1.19.0">Ein langer Tastendruck genügt. Die Platine lässt sich per Funk ausschalten.</td>
+<td data-version="PIM Mesh RC6">Zweimal kurz drücken, dann 5 s gedrückt halten. Ausschaltbefehl nur über USB.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-arret"><td colspan="4">
+<div class="spread">
+<figure><div class="photo power"><img loading="lazy" src="../../sensecap/device.png" alt="Position 7, PWR-Taste links neben RST."><i aria-hidden="true"></i></div><figcaption>Position 7, PWR-Taste links neben RST.</figcaption></figure>
+<div><h3>Unbeabsichtigtes Ausschalten und eine zusätzliche Fahrt zum Standort vermeiden</h3><p>PIM hat die Tastenfolge geändert und den Ausschaltbefehl per Funk gesperrt. Die weiße LED leuchtet, solange Sie die Taste gedrückt halten. Lassen Sie vorzeitig los, wird der Vorgang abgebrochen.</p><p>Halten Sie das Gerät in Reichweite. Über USB zeigt <code>poweroff</code> den Bestätigungsbefehl <code>poweroff confirm</code> an. Zum Einschalten benötigen Sie die Taste.</p>
+<div class="refs"><a href="#geste">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="dutch">
+<th scope="row"><a href="#vue-batterie" id="ligne-batterie">Niedriger Akkustand</a></th>
+<td data-version="MeshCore 1.19.0">Keine Pause der Weiterleitung anhand dieser beiden Schwellenwerte.</td>
+<td data-version="PIM Mesh RC6">Optionale Pause unter 3,40 V und Wiederaufnahme ab 3,60 V.</td>
+<td data-label="Herkunft"><span class="by dutch">Dutch-MeshCore + PIM</span></td></tr>
+<tr class="story" id="vue-batterie"><td colspan="4">
+<div class="spread">
+<figure><div class="photo cells"><img loading="lazy" src="../../sensecap/cells.png" alt="Die vier Akkuzellen des P1-Pro versorgen den Repeater mit Strom."><i aria-hidden="true"></i></div><figcaption>Die vier Akkuzellen des P1-Pro versorgen den Repeater mit Strom.</figcaption></figure>
+<div><h3>Lokale Funktionen bei sinkender Spannung aufrechterhalten</h3><p>Dutch-MeshCore hat die Logik der Schwellenwerte entwickelt. PIM hat sie in die Weiterleitung des P1-Pro integriert und Befehle, Statusanzeige sowie Speicherung der Option ergänzt. Während der Pause leitet das Gerät Nachrichten anderer Knoten nicht weiter.</p><p>Die Option ist standardmäßig deaktiviert. Geben Sie <code>set bat.gate on</code> und dann <code>get bat.gate</code> ein. Mehrere Messungen müssen das Über- oder Unterschreiten der Schwelle bestätigen.</p>
+<div class="refs"><a href="#pause">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-Quellcode</a><a href="https://github.com/Dutch-MeshCore/MeshCore/blob/8d203c0b76e9628c06a7bdfb578fc92d68321d13/examples/simple_repeater/BatteryGate.h">Modul von Dutch-MeshCore</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-heure" id="ligne-heure">Uhrzeit nach Stromausfall</a></th>
+<td data-version="MeshCore 1.19.0">Die Firmware speichert die Uhrzeit nicht täglich.</td>
+<td data-version="PIM Mesh RC6">Die gespeicherte Uhrzeit wird wiederhergestellt, wenn sie aktueller ist.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-heure"><td colspan="4">
+<div class="spread">
+<figure><div class="photo gps"><img loading="lazy" src="../../sensecap/cells.png" alt="GPS kann die Uhrzeit aktualisieren. Die RC6 speichert den Zeitstand auf der Platine."><i aria-hidden="true"></i></div><figcaption>GPS kann die Uhrzeit aktualisieren. Die RC6 speichert den Zeitstand auf der Platine.</figcaption></figure>
+<div><h3>Einen Neustart mit veraltetem Datum vermeiden</h3><p>PIM speichert alle 24 h eine plausible Uhrzeit, sofern die Spannung mindestens 3,50 V beträgt. Auch beim gezielten Ausschalten wird die Uhrzeit gespeichert. Im ausgeschalteten Zustand läuft die Uhr nicht weiter. Die separate Korrektur des Laufzeitzählers stammt von MeshCore.</p><p>Lesen Sie nach dem Neustart mit <code>clock</code> die Uhrzeit aus und synchronisieren Sie sie bei Bedarf. Der Befehl <code>clkreboot</code> löscht auch den gespeicherten Zeitstand.</p>
+<div class="refs"><a href="#horloge">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3595">MeshCore #3595</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-ecritures" id="ligne-ecritures">Einstellungen sichern</a></th>
+<td data-version="MeshCore 1.19.0">Alte Dateien können vor dem Schreiben gelöscht werden.</td>
+<td data-version="PIM Mesh RC6">Bei genügend Speicherplatz wird vor dem Ersetzen eine temporäre Kopie geprüft.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-ecritures"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Platine des P1-Pro unterhalb der Akkuzellen."><i aria-hidden="true"></i></div><figcaption>Platine des Repeaters unterhalb des Akkufachs.</figcaption></figure>
+<div><h3>Das Risiko eines Konfigurationsverlusts verringern</h3><p>PIM prüft die Größe der neuen Kopie der Einstellungen, Regionen und Zugriffsrechte, bevor die alte ersetzt wird. Die RC6 speichert beim gezielten Ausschalten auch die letzten Anmeldungen.</p><p>Bei Platzmangel kann die Firmware das Paketprotokoll löschen und anschließend versuchen, die Datei direkt zu schreiben. Bewahren Sie eine separate Sicherung auf.</p>
+<div class="refs"><a href="#securite">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimSafeSave.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-blocage" id="ligne-blocage">Programmstillstand</a></th>
+<td data-version="MeshCore 1.19.0">Für dieses Modell ist keine Hardwareüberwachung aktiviert.</td>
+<td data-version="PIM Mesh RC6">Neustart, wenn das Programm den Timer 30 s lang nicht zurücksetzt.</td>
+<td data-label="Herkunft"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-blocage"><td colspan="4">
+<div class="spread">
+<figure><div class="photo reset"><img loading="lazy" src="../../sensecap/device.png" alt="Position 8, RST-Taste für den Neustart."><i aria-hidden="true"></i></div><figcaption>Position 8, RST-Taste für den Neustart.</figcaption></figure>
+<div><h3>Die Platine neu starten, wenn das Programm nicht reagiert</h3><p>PIM hat die Überwachungsfunktion von MeshCore für den nRF52 integriert und aktiviert. Sie startet die gesamte Platine neu, wenn das Programm den Überwachungstimer nicht mehr zurücksetzt.</p><p>Vor Ort können Sie weiterhin die RST-Taste verwenden. Die automatische Empfangsüberwachung kann auch ohne Neustart der Platine eingreifen.</p>
+<div class="refs"><a href="#securite">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/NRF52Board.cpp">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4033">MeshCore #4033</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4049">MeshCore #4049</a></div>
+</div></div></td></tr>
+</tbody>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Einstellungen, Zugriff und Netzwerk</th></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-admin" id="ligne-admin">Erster Administratorzugriff</a></th>
+<td data-version="MeshCore 1.19.0">Bei einer Neuinstallation ist ein Passwort voreingestellt.</td>
+<td data-version="PIM Mesh RC6">Das erste Passwort wird über USB festgelegt.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-admin"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Position 15, USB-C-Anschluss unter dem Solarmodul."><i aria-hidden="true"></i></div><figcaption>Position 15, USB-C-Anschluss unter dem Solarmodul.</figcaption></figure>
+<div><h3>Vor dem ersten Fernzugriff ein eigenes Passwort festlegen</h3><p>PIM hat das gemeinsame Administratorpasswort entfernt und verhindert, dass eine leere Anmeldung Administratorrechte gewährt. Bei einem Update können zuvor gespeicherte Passwörter und Berechtigungen aktiv bleiben.</p><p>Verwenden Sie <code>password &lt;secret&gt;</code> über USB mit 8 bis 15 zufälligen ASCII-Zeichen. Die Konsole zeigt die Antwort im Klartext an. Prüfen Sie auch die bisherigen Zugänge.</p>
+<div class="refs"><a href="#acces">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-pays" id="ligne-pays">Länderprofile</a></th>
+<td data-version="MeshCore 1.19.0">Funkeinstellungen und Regionen sind separat einzurichten.</td>
+<td data-version="PIM Mesh RC6">Vier USB-Profile für Belgien, Frankreich, Luxemburg und die Niederlande.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-pays"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Position 15, USB-C-Anschluss unter dem Solarmodul."><i aria-hidden="true"></i></div><figcaption>Position 15, USB-C-Anschluss unter dem Solarmodul.</figcaption></figure>
+<div><h3>Ein Profil mit einem einzigen Befehl anwenden</h3><p>PIM kombiniert Modulation, Frequenz und Regionen. Das belgische Profil setzt außerdem die Grenzen für die Weiterverbreitung von Paketen. Ein Wechsel zu einem anderen Profil setzt diese Grenzen nicht zurück.</p><p>Mit <code>country be</code> wählen Sie zum Beispiel das belgische Profil. Prüfen Sie die Antwort und führen Sie zuerst <code>reboot</code> und dann <code>get radio</code> aus. Beachten Sie stets die örtlichen Funkvorschriften.</p>
+<div class="refs"><a href="#profils">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-decouverte" id="ligne-decouverte">Antwort auf Knotensuche</a></th>
+<td data-version="MeshCore 1.19.0">Zufällige Wartezeit abhängig von Sendedauer und eingestellter Verzögerung.</td>
+<td data-version="PIM Mesh RC6">Zufällige Wartezeit auf 4 s begrenzt.</td>
+<td data-label="Herkunft"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-decouverte"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Solarmodul und Masthalterung des P1-Pro."><i aria-hidden="true"></i></div><figcaption>Der P1-Pro an seiner Halterung mit nach oben gerichtetem Solarmodul.</figcaption></figure>
+<div><h3>Antworten, solange das andere Gerät noch empfängt</h3><p>PIM begrenzt den zufälligen Anteil der Antwortverzögerung bei der Knotensuche. Hinzu kommen die Kanalauslastung und die Übertragungsdauer. Die Grenze gilt weder für die gesamte Antwortzeit noch für die Weiterleitung gewöhnlicher Nachrichten.</p><p>Starten Sie die Knotensuche von einem zweiten autorisierten Gerät aus und prüfen Sie, ob der P1-Pro erscheint.</p>
+<div class="refs"><a href="#voisins">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-Quellcode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-correctifs" id="ligne-correctifs">Pakete und Berechtigungen</a></th>
+<td data-version="MeshCore 1.19.0">Version vor den hier aufgeführten Korrekturen.</td>
+<td data-version="PIM Mesh RC6">Zusätzliche Prüfungen von Paketen und Berechtigungen.</td>
+<td data-label="Herkunft"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-correctifs"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Platine des P1-Pro unterhalb der Akkuzellen."><i aria-hidden="true"></i></div><figcaption>Platine des Repeaters unterhalb des Akkufachs.</figcaption></figure>
+<div><h3>Pakete und Änderungen der Zugriffsrechte verarbeiten</h3><p>PIM übernimmt von MeshCore die Größenprüfungen und Korrekturen am Sprungzähler, an der Speicherfreigabe für Pakete und an der Berechnung der verfügbaren Sendezeit. Der Befehl zur Rechteverwaltung lehnt außerdem leere Schlüsselpräfixe ab.</p><p>Die Korrekturen sind in die Firmware integriert. Zusätzliche Einstellungen sind nicht erforderlich.</p>
+<div class="refs"><a href="#voisins">Zur Anleitung</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/Dispatcher.cpp">RC6-Quellcode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3960">MeshCore #3960</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3871">MeshCore #3871</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3839">MeshCore #3839</a><a href="https://github.com/meshcore-dev/MeshCore/issues/1654">MeshCore #1654</a><a href="https://github.com/meshcore-dev/MeshCore/issues/1664">MeshCore #1664</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3975">MeshCore #3975</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3990">MeshCore #3990</a></div>
+</div></div></td></tr>
+</tbody>
+</table>
+<p class="basis"><strong>Was bedeutet die Spalte „Herkunft“?</strong> PIM steht für eigene Entwicklungen des Projekts. Ein gemeinsamer Eintrag für PIM und die Community unterscheidet die Integration von der ursprünglichen Idee oder dem ursprünglichen Modul. MeshCore steht für eine Korrektur aus dem Hauptprojekt. „Bereits enthalten“ kennzeichnet eine beibehaltene Funktion.</p>
+<a class="next" href="#boitier">Zur Anleitung für das Gehäuse ↓</a>
+</section>
+<section class="chapter" id="boitier">
+<p class="tag">01 &nbsp; / &nbsp; Unter dem Solarmodul</p>
+<h2>Was zeigen die LEDs an?</h2>
+<p class="intro">Wählen Sie einen Zustand und starten Sie die Sequenz. Die Nummerierung stammt von Seeed Studio.</p>
+<div class="pair">
+<figure>
+<div class="device" id="face">
+<img src="../../sensecap/device.png" alt="Unterseite von links nach rechts, Tasten PWR 7, RST 8 und USR 9, LEDs 10 bis 14 und USB-C 15">
+<i class="lamp blue"></i><i class="lamp white"></i><i class="spot"></i>
+</div>
+<figcaption>RC6-Simulation auf einer Abbildung des Herstellers · Helligkeit nur zur Veranschaulichung</figcaption>
+<div class="keys"><span>7 · PWR</span><span>8 · RST</span><span>13 · Blau</span><span>14 · Weiß</span><span>15 · USB-C</span></div>
+</figure>
+<div>
+<div id="controls" hidden><div class="buttons"><button data-mode="boot" data-title="Eine Sekunde lang weiß und blau" data-note="Beim Start leuchten beide LEDs gleichzeitig auf. Wählen Sie „Betrieb“, um den anschließenden weißen Lichtimpuls zu sehen." aria-pressed="true">Start</button><button data-mode="live" data-title="Alle fünf Sekunden ein kurzer weißer Lichtimpuls" data-note="LED 14 leuchtet jeweils 100 ms lang mit reduzierter Helligkeit. Die Simulation zeigt zwei Impulse." aria-pressed="false">Betrieb</button><button data-mode="tx" data-title="Blau während des Sendens" data-note="LED 13 leuchtet, während der Repeater ein Paket sendet. Die Dauer hängt von der Nachricht ab. Die Simulation sendet kein Funksignal." aria-pressed="false">Senden</button><button data-mode="stop" data-title="Gedrückt halten, dann sechsmaliges Blinken" data-note="Drücken Sie PWR zweimal kurz. Halten Sie die Taste beim dritten Mal fünf Sekunden lang gedrückt. Die weiße LED leuchtet dabei durchgehend. Danach blinken beide LEDs sechsmal." aria-pressed="false">Ausschalten</button></div>
+<div class="demo" aria-live="polite"><h3 id="mode"></h3><p id="explain"></p></div>
+<button id="play">Sequenz abspielen</button></div>
+<noscript>Beim Start leuchten beide LEDs eine Sekunde lang. Danach blinkt die weiße LED alle fünf Sekunden kurz auf. Die blaue LED zeigt einen Sendevorgang an. Beim Ausschalten blinken beide sechsmal.</noscript>
+<details id="geste"><summary>Gerät gezielt ausschalten</summary><p>Ein einzelner langer Tastendruck genügt nicht mehr. Drücken Sie PWR zweimal kurz (jeweils höchstens 0,8 s, höchstens 1,5 s Abstand zwischen den Tastendrücken). Halten Sie die Taste beim dritten Mal 5 s lang gedrückt. Die weiße LED leuchtet dabei durchgehend. Lassen Sie zum Abbrechen vorzeitig los. Beide LEDs blinken zur Bestätigung sechsmal.</p><p>Geben Sie in der USB-Konsole <code>poweroff</code> und dann <code>poweroff confirm</code> ein. Zum Einschalten benötigen Sie die Taste. Testen Sie dies nur, wenn Sie das Gerät erreichen können.</p></details>
+<details id="activite"><summary>Ladezustand, Aktivität und Empfang unterscheiden</summary><p>Die LEDs 10 bis 12 zeigen den Ladevorgang, das Ladeende und den Lichteinfall auf das Solarmodul an. Das weiße Pulsieren zeigt an, dass das Programm läuft. Blau bedeutet, dass das Gerät sendet. Prüfen Sie den Empfang mit der Diagnose und einem zweiten Gerät.</p></details>
+</div></div></section></div>
+<div class="band"><section class="chapter wrap" id="radio">
+<p class="tag">02 &nbsp; / &nbsp; Antenne und SX1262-Empfänger</p>
+<h2>Empfang nach einer Unterbrechung wiederherstellen</h2>
+<p class="intro">Die RC6 prüft, ob der Chip den Empfangsmodus meldet. Die Zähler zeigen, wie oft der Empfang neu gestartet wurde. Testen Sie mit einem zweiten Gerät, ob der Repeater Nachrichten dekodiert.</p>
+<div class="pair reverse">
+<figure><div class="antenna"><img loading="lazy" src="../../sensecap/kit.png" alt="Montagesatz, USB-C-Kabel, schwarze Antenne und Solarmodul des Solar Node auf einem Tisch"><span>05 &nbsp; LoRa-Antenne</span></div>
+<figcaption>Die Antenne liegt zwischen Kabel und Solarmodul. Schließen Sie sie an, bevor Sie den Repeater mit Strom versorgen.</figcaption>
+<div class="flow"><span>Prüfung<br><b>10 s</b></span><span>2. Fehler<br><b>RX-Neustart</b></span><span>3. Fehler<br><b>Funk-Reset</b></span></div></figure>
+<div>
+<details id="diagnostic" open><summary>Funkdiagnose auslesen</summary><p>Führen Sie in der USB-Konsole <code>get radio.diag</code> zweimal im Abstand von einigen Minuten aus. <code>deaf</code> zählt die Neustarts nach einem Empfangsfehler. <code>resets</code> zeigt die Anzahl der Rücksetzungen sowie die letzte und die längste Dauer in Mikrosekunden an. <code>wake</code> zählt die zusätzlichen Weckversuche.</p><p>Die Prüfung erfolgt, wenn das Funkmodul verfügbar ist. Ein einzelner Fehler bleibt ohne Folgen. Aus dem Zähler lassen sich weder Paketverluste noch die Reichweite ablesen.</p></details>
+<details id="protection"><summary>Starke Signale in der Nähe berücksichtigen</summary><p><code>get radio.guard</code> zeigt den Schutzmodus an. <code>set radio.guard a3</code> stellt die Standardeinstellung wieder her. Testen Sie zum Vergleich am selben Standort mit derselben Antenne <code>set radio.guard b5</code> oder <code>set radio.guard off</code>. Lesen Sie die Einstellung nach dem Neustart erneut aus.</p><p>Die höhere Empfangsverstärkung des SX1262 ist bereits in der SenseCAP-Basisversion enthalten. Ein zusätzlicher Gewinn in Dezibel oder Kilometern ist nicht garantiert. Die Angaben für <code>gain</code>, <code>a3</code> und <code>b5</code> sind Registerwerte.</p></details>
+<details id="balayage"><summary>Rauschen auf 12 Frequenzen erkennen</summary><p>Beim Test auf dem Tisch scannt <code>radio.scan 863 600</code> ab 863 MHz in Schritten von 600 kHz. Der Repeater verlässt seinen üblichen Kanal für etwa eine Sekunde. Falls das Funkmodul belegt ist, versuchen Sie es später erneut.</p><p>Jedes Wertepaar zeigt den Median und den Spitzenwert in dBm ohne Minuszeichen. Ein fiktives Beispiel für einen Messpunkt ist <code>98/82</code>.</p>
+<div class="bar">Median −98 dBm<i></i>Spitzenwert −82 dBm<i></i><small>Beispielskala von −120 bis −60 dBm</small></div></details>
+<details id="calibration"><summary>Was korrigiert die RC6 beim Aufwecken?</summary><p>Beim Zurücksetzen der Verstärkungsregelung ändert die RC6 den Ablauf des Einschlafens und Aufweckens. Vor der Kalibrierung stellt sie den externen Takt (TCXO) wieder her. Sie setzt auch die Strom- und Sendegrenzen erneut. Bei einer Neuinstallation beträgt das Intervall 4 s. Eine frühere Einstellung kann erhalten bleiben.</p><p>Prüfen Sie <code>err</code> und die Zeitangaben von <code>resets</code> in der Ausgabe von <code>get radio.diag</code>. Die Rauschmessung beginnt erst, wenn sich der Empfänger stabilisiert hat. Die Empfangsschleife berücksichtigt auch Pakete, die beim Umschalten eintreffen.</p></details>
+<details id="voisins"><summary>Knotensuche und Paketverwaltung</summary><p>Die zufällige Verzögerung der Antwort auf eine Knotensuche ist auf 4 s begrenzt. Die Gesamtzeit hängt auch vom Funkverkehr ab. Starten Sie zur Prüfung eine Knotensuche von einem anderen autorisierten Knoten aus.</p><p>Die RC6 übernimmt Korrekturen von MeshCore bei der Speicherverwaltung für Pakete, beim Sprungzähler, bei der Größenprüfung und bei der Berechnung der verfügbaren Sendezeit. Sie greifen automatisch.</p></details>
+</div></div></section></div>
+<section class="chapter wrap" id="energie">
+<p class="tag">03 &nbsp; / &nbsp; Im Gehäuse</p>
+<h2>Den Akku an trüben Tagen schonen</h2>
+<p class="intro">Sinkt die Spannung, kann der P1-Pro die Weiterleitung von Nachrichten anderer Knoten unterbrechen und dabei erreichbar bleiben. Diese Option ist standardmäßig deaktiviert.</p>
+<div class="pair">
+<figure><img class="cells" loading="lazy" src="../../sensecap/cells.png" width="2440" height="1446" alt="Vier blaue Akkuzellen und das GPS-Modul oben im geöffneten Gehäuse">
+<figcaption>Innenansicht des Solar Node. Sie geben die Befehle über USB ein, ohne das Gehäuse zu öffnen.</figcaption>
+<div class="scale"><span>&lt; 3,40 V<b>Pause</b></span><span>Dazwischen<b>Unverändert</b></span><span>≥ 3,60 V<b>Weiterleitung</b></span></div></figure>
+<div>
+<details id="pause" open><summary>Automatische Pause aktivieren</summary><p>Geben Sie <code>get bat.gate</code> ein, um die Schwellenwerte und den Status abzulesen. Aktivieren Sie die Funktion mit <code>set bat.gate on</code> und prüfen Sie den Status erneut. Mit <code>set bat.gate off</code> stellen Sie den ursprünglichen Betrieb wieder her.</p><p>Sechs aufeinanderfolgende Messungen im Abstand von 10 s müssen auf derselben Seite des jeweiligen Schwellenwerts liegen. Zwischen den Schwellen bleibt der Zustand unverändert. Während einer Pause kann auch eine Reihe ungültiger Messwerte die Weiterleitung wieder aktivieren. Die Stromversorgung bleibt eingeschaltet.</p></details>
+<details id="horloge"><summary>Uhrzeit nach einem Stromausfall wiederherstellen</summary><p>Geben Sie nach dem Neustart <code>clock</code> ein. Die RC6 stellt eine plausible gespeicherte Uhrzeit wieder her, sofern diese aktueller ist als die angezeigte Zeit. Die tägliche Sicherung setzt mindestens 3,50 V voraus. Auch beim gezielten Ausschalten wird die gültige Uhrzeit gespeichert.</p><p>Die Zeit ohne Strom müssen Sie noch ausgleichen. Geht die gespeicherte Uhrzeit vor, löscht <code>clkreboot</code> den gespeicherten Wert und startet den Repeater neu. Stellen Sie anschließend die Uhr und prüfen Sie die Uhrzeit.</p></details>
+<details id="securite"><summary>Einstellungen sichern und den Betrieb nach einem Stillstand wieder aufnehmen</summary><p>Die RC6 versucht, eine temporäre Kopie der Einstellungen, Regionen und Zugriffsrechte zu schreiben und deren Größe zu prüfen. Bei Platzmangel kann sie das Paketprotokoll löschen und wieder direkt schreiben. Beim Ausschalten speichert sie auch die letzten Anmeldungen. Bewahren Sie eine eigene Sicherung auf.</p><p>Ein von MeshCore übernommener Hardwaretimer startet die Platine neu, wenn das Programm ihn 30 s lang nicht zurücksetzt. Diese Version enthält auch MeshCore-Korrekturen für Zeitsprünge beim Überlauf des Zeitzählers und für die Rechteverwaltung. Zusätzliche Einstellungen sind nicht erforderlich.</p></details>
+</div></div></section>
+<div class="night"><section id="installer" class="chapter wrap">
+<p class="tag">04 &nbsp; / &nbsp; Installation auf dem Tisch</p><h2 id="uf2">P1-Pro vorbereiten</h2>
+<div>
+<p class="intro">Ihr Browser erstellt die Datei für die USB-C-Übertragung auf den <strong>SenseCAP Solar Node P1-Pro 868 MHz</strong>. Ein Klick genügt. Sie müssen keine Software installieren und nichts kompilieren. Lassen Sie den Repeater während des Downloads vom Computer getrennt.</p>
+<div class="actions"><button type="button" class="btn" id="build-uf2" data-files="../../sensecap/uf2/" disabled>RC6 als UF2 herunterladen <span aria-hidden="true">↓</span></button><a href="../../sensecap/uf2/SHA256SUMS">SHA-256 der UF2-Datei</a></div>
+<p role="status" id="progress" data-unsupported="Dieser Browser kann die Datei nicht prüfen. Öffnen Sie diese Seite über HTTPS in einem aktuellen Browser oder verwenden Sie das Quellcodepaket." data-checking="Die Komponenten von PIM und Adafruit werden geprüft…" data-building="Die UF2-Datei wird erstellt und geprüft…" data-ready="Datei geprüft. Falls der Download nicht startet, verwenden Sie den folgenden Link." data-invalid="Die Prüfsumme stimmt nicht überein. Der Download wurde blockiert. Laden Sie die Seite neu und versuchen Sie es erneut." data-unavailable="Eine Komponente ist nicht verfügbar. Prüfen Sie Ihre Verbindung zu GitHub und versuchen Sie es erneut oder verwenden Sie das Quellcodepaket."></p>
+<a id="save-uf2" hidden>Geprüfte UF2-Datei speichern</a>
+<noscript>Aktivieren Sie JavaScript, um die UF2-Datei zu erhalten, oder verwenden Sie das Quellcodepaket.</noscript>
+<p class="terms">Eine Internetverbindung ist erforderlich. Beim Klick lädt der Browser die <a href="https://github.com/adafruit/Adafruit_nRFCrypto/blob/2be11062ac56cf75a9a8b8ed087ad495421403f4/src/cortex-m4/license.txt">ARM-Bibliothek</a> von Adafruit über GitHub. Er verknüpft die Komponenten lokal auf Ihrem Gerät und prüft vor dem Download die Prüfsumme der fertigen Datei. Dabei greift er nicht auf den Repeater zu. Die RC6 unterstützt keine Updates über LoRa-Funk.</p>
+<p class="terms">Diese Version verwendet Bibliotheken unter der LGPL, darunter den Arduino-Kern für nRF52, MicroNMEA und Arduino_LPS22HB. Beachten Sie die <a href="../../sensecap/uf2/NOTICES.txt">Lizenzen und Hinweise</a>, die <a href="../../sensecap/uf2/pim-rc6-deps.zip" download>zugehörigen Quelltexte</a> und die <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/uf2">Anleitung zum Ändern und Linken</a>.</p>
+</div>
+<div class="pair">
+<figure><div class="device ports"><img loading="lazy" src="../../sensecap/device.png" alt="Position 8 für die RST-Taste und 15 für den USB-C-Anschluss"><i></i><i></i></div><figcaption>8 · RST, zweite Taste von links &nbsp; / &nbsp; 15 · USB-C</figcaption>
+<p><strong>Nur für den SenseCAP Solar Node P1-Pro mit 868 MHz.</strong> Das T-Deck verwendet <a href="../">PIM Mesh Community</a>. Diese Beta wurde offline kompiliert und geprüft. Ein vollständiger Test auf Ihrer Hardware steht noch aus.</p></figure>
+<div><details id="sauvegarde" open><summary>1. Datei prüfen und Daten sichern</summary><p>Die erwartete Datei heißt <code>PIM-Mesh-SenseCAP-P1-Pro-v1.19.0-pim1rc6.uf2</code>. Vergleichen Sie im Zweifelsfall ihre Prüfsumme mit der oben angegebenen SHA-256-Prüfsumme. Kopieren Sie keine ZIP-Datei auf die Platine.</p><p>Bewahren Sie Ihre bisherige Firmware, Ihre Identität und Ihre Einstellungen auf. Prüfen Sie, ob Sie diese wiederherstellen können. Falls keine Rückkehr zur vorherigen Version möglich ist, brechen Sie vor dem Flashen ab.</p></details>
+<details id="acces"><summary>2. Über USB-C installieren und Zugänge prüfen</summary><p>Prüfen Sie vor dem Einschalten Antenne, Frequenz und Sendeleistung. Das Gerät kann bereits beim Start eine Ankündigung per Funk senden. Schließen Sie den P1-Pro an und drücken Sie zweimal kurz hintereinander auf RST. Kopieren Sie nur die UF2-Datei auf das Bootloader-Laufwerk. Falls das Laufwerk nicht erscheint, brechen Sie ab. Warten Sie, bis die Übertragung und der Neustart abgeschlossen sind.</p><p>Stellen Sie die USB-Konsole auf 115200 Baud ein. Geben Sie <code>ver</code> ein und prüfen Sie, ob <code>v1.19.0-pim1rc6</code> angezeigt wird. Bei einer Neuinstallation bleibt der Administratorzugriff gesperrt, bis Sie ein Passwort festlegen. Geben Sie <code>password &lt;secret&gt;</code> ein und ersetzen Sie den Platzhalter durch 8 bis 15 zufällige ASCII-Zeichen. Die lokale Konsole ermöglicht auch die Schlüsselverwaltung. Schützen Sie den Zugang. Wählen Sie ein anderes Passwort als das MeshCore-Standardpasswort und die Passwörter für Gast- und Lesezugriffe. Das Passwort erscheint im Klartext. Geben Sie die Konsole nicht frei. Prüfen Sie bei einem Update die bestehenden Zugänge.</p></details>
+<details id="profils"><summary>3. Netzwerkprofil wählen</summary><p>Verwenden Sie ausschließlich über USB den Befehl für das gewünschte Netzwerk. Warten Sie auf die Bestätigung, dass das Profil gespeichert wurde. Geben Sie dann <code>reboot</code> ein und prüfen Sie die Einstellungen mit <code>get radio</code>.</p>
+<table><caption>869,618 MHz · Bandbreite 62,5 kHz</caption><thead><tr><th>Land</th><th>Befehl</th><th>SF · CR</th></tr></thead><tbody><tr><td>Belgien</td><td><code>country be</code></td><td>8 · 4/8</td></tr><tr><td>Frankreich</td><td><code>country fr</code></td><td>8 · 4/8</td></tr><tr><td>Luxemburg</td><td><code>country lu</code></td><td>8 · 4/8</td></tr><tr><td>Niederlande</td><td><code>country nl</code></td><td>7 · 4/5</td></tr></tbody></table>
+<p>Die Profile fügen die europäische Region und die jeweilige Landesregion hinzu. Das belgische Profil setzt außerdem den Hash-Modus für den Pfad auf 1. Für die Weiterverbreitung gelten dann die Grenzwerte 10 allgemein, 4 außerhalb der Region und 6 für Ankündigungen. Ein Länderwechsel stellt die früheren Grenzwerte nicht automatisch wieder her. Geräte mit unterschiedlichen Modulationsprofilen können nicht direkt miteinander kommunizieren. Die Profile prüfen weder die zulässige Sendeleistung noch die örtlichen Vorschriften.</p></details>
+<details id="essai"><summary>4. Testen und zur vorherigen Version zurückkehren</summary><p>Prüfen Sie <code>clock</code>, <code>get radio.diag</code> und <code>get bat.gate</code>. Testen Sie die Kommunikation in beide Richtungen mit einem zweiten Gerät im selben Profil. Starten Sie den Repeater anschließend neu und lesen Sie die Einstellungen erneut aus.</p><p>Bei Problemen drücken Sie zweimal auf RST, kopieren Ihre bisherige kompatible UF2-Datei erneut auf das Laufwerk und stellen die gesicherten Daten wieder her. Falls das Laufwerk nicht erscheint, versuchen Sie nicht, es zu formatieren. Lesen Sie die <a href="https://wiki.seeedstudio.com/get_started_with_meshcore_solar_node/">Anleitung von Seeed Studio</a>.</p></details>
+</div></div></section></div>
+</main>
+<footer class="wrap">
+<h2>Quellen und Bildnachweise</h2>
+<p>Um die Firmware zu ändern oder selbst zu kompilieren, laden Sie das <a href="../../sensecap/pim-mesh-rc6.zip" download>RC6-Quellcodepaket</a> und die zugehörige <a href="../../sensecap/SHA256SUMS">SHA-256-Prüfsumme</a> herunter. Dafür benötigen Sie Python 3.9 oder neuer, Git und eine Internetverbindung. Lesen Sie die enthaltene Datei README.md.</p>
+<p>Eigenständige Entwicklung von PIM Consult auf Basis von <a href="https://github.com/meshcore-dev/MeshCore/tree/repeater-v1.19.0">MeshCore Repeater 1.19.0</a>. Die <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/kit">Quelltexte des Pakets</a> stehen unter der MIT-Lizenz. Für Komponenten von Drittanbietern gelten deren eigene Lizenzen. Die Verfügbarkeit der Datei für Ihren P1-Pro berechtigt Sie nicht automatisch zur Weiterverbreitung.</p>
+<p>Abbildungen des Solar Node von <a href="https://wiki.seeedstudio.com/meshtastic_solar_node/">Seeed Studio</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/solar-node.png">Solarmodul</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/interactive.png">Bedienelemente</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/part-list.png">Montagesatz</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/install-bat-gps.png">Akku</a>. Gemäß der <a href="https://wiki.seeedstudio.com/License/">Wiki-Lizenz</a> stehen die Abbildungen und ihre Bearbeitungen durch PIM (Bildausschnitte, Markierungen, Beschriftungen und LED-Simulation) unter <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Die LED-Anzeigen auf dieser Seite beziehen sich auf die RC6.</p>
+<nav aria-label="Nützliche Links"><a href="../">PIM Mesh Community</a><a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a><a href="https://pim-consult.be/#contact">PIM kontaktieren</a></nav></footer>
+</body></html>

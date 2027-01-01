@@ -78,3 +78,35 @@ footer{padding:3rem 0}footer h2{font-size:1.55rem}footer p{max-width:950px;color
 #build-uf2{font-size:1rem;border:none;line-height:1.55}#build-uf2:disabled{opacity:.68;cursor:progress}
 #progress:not(:empty){border-left:3px solid var(--mint);padding-left:12px;margin:12px 0}
 #save-uf2{font-weight:650}#installer a[hidden]{display:none}
+
+/* Use the same language controls as PIM Mesh Community. */
+.langs{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.24rem;padding:.3rem 0 0;font-size:.81rem}
+.langs a{padding:.32rem .62rem;text-decoration:none;border:1px solid transparent;border-radius:1rem}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+.langs a:hover{border-color:var(--sea)}
+.langs + header{padding-top:2px}
+.chapter,.hero,.keys,footer,header nav{overflow-wrap:anywhere;hyphens:auto}
+code,.tag,em{hyphens:none}
+.hero .copy{position:relative}
+.hero h1{font-size:clamp(39px,4.6vw,63px)}
+.hero .actions{gap:.9rem 1.2rem}
+.hero .actions a{max-width:100%}
+.hero .copy small{display:block;max-width:90%}
+.matrix .subject th button{overflow-wrap:anywhere;hyphens:auto}
+.night table{table-layout:fixed}
+.night table th:nth-child(2){width:39%}
+@media(min-width:861px) and (max-width:1090px){
+ header.wrap{gap:.6rem}header .brand img{width:85px;height:auto}header nav{font-size:.84rem}
+ .hero .copy{width:55%}.hero .actions{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:860px){
+ .langs{justify-content:center;gap:.08rem}
+ .langs a{min-height:44px;display:flex;align-items:center;padding:.3rem clamp(.25rem,1.3vw,.6rem)}
+ .hero h1{font-size:clamp(28px,7vw,44px)}
+ .hero .copy small{max-width:100%}.wrap .brand{gap:.8rem}
+}
+@media(max-width:380px){
+ .langs{font-size:.77rem}
+ .langs a{padding:.28rem .22rem}
+ .buttons button{padding:.5rem .3rem}
+}
