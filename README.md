@@ -8,8 +8,11 @@ PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio L
 
 **[Explorer les menus de la 9.0](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
-> **État de la publication**
-> La documentation et la galerie interactive sont publics. La 9.0 a démarré sur un T-Deck déjà configuré. Le firmware reste en validation. Il n’y a actuellement ni binaire installable ni sources du firmware dans ce dépôt. Les archives « Code » de GitHub contiennent uniquement le site et sa documentation. Les futures images seront annoncées dans [Releases](https://github.com/pimconsult/pim-mesh-community/releases).
+## [Télécharger Community 9.0 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.0)
+
+**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.0-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub contiennent le site et sa documentation.
+
+La distribution inclut les licences et le kit de réédition des liens pour Arduino-ESP32 et MicroNMEA sous GNU LGPL. Le code source complet de l’application PIM n’est pas publié.
 
 ## Ce que vous pouvez faire avec le T-Deck
 

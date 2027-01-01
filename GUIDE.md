@@ -2,7 +2,11 @@
 
 [Accueil](README.md) · [Menus de la 9.0](https://pimconsult.github.io/pim-mesh-community/#demo) · [État des essais](VALIDATION.md) · [PIM Consult](https://pim-consult.be/)
 
-Ce guide décrit le firmware en validation. Il ne contient pas de procédure de flashage. Pour voir le menu de mesure sans T-Deck, choisissez **Sortie GPS** dans la galerie interactive.
+Pour installer le firmware, commencez par [sauvegarder votre T-Deck](INSTALLATION.md). Pour voir le menu de mesure sans T-Deck, choisissez **Sortie GPS** dans la galerie interactive.
+
+## Quel nom donner au T-Deck ?
+
+Le nom est visible par les personnes qui reçoivent vos annonces ou vos messages sur les canaux. Choisissez un pseudo court et reconnaissable, comme **Lynx-27**. Évitez votre nom complet, votre adresse, votre numéro de téléphone et tout lieu précis. Vous pouvez aussi garder le nom proposé. Ce nom ne prouve pas l’identité de votre correspondant.
 
 ## Avant de partir
 

@@ -34,13 +34,14 @@
       "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
       "name": "PIM Mesh Community",
       "softwareVersion": "9.0",
+      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.0",
       "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
       "applicationCategory": "CommunicationApplication",
       "author": {
         "@id": "https://pim-consult.be/#pim"
       },
       "url": "https://pimconsult.github.io/pim-mesh-community/",
-      "description": "Firmware MeshCore en cours de validation sur T-Deck avec messagerie LoRa, cartes hors ligne et suivi GPS de la réception."
+      "description": "Firmware MeshCore pour T-Deck avec messagerie LoRa, cartes hors ligne et suivi GPS de la réception."
     },
     {
       "@type": "FAQPage",
@@ -59,7 +60,7 @@
           "name": "Où télécharger le firmware 9.0 ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aucun binaire n’est encore proposé. La version 9.0 a démarré sur un T-Deck déjà configuré. L’installation sur un appareil vierge et le contrôle des licences de distribution restent à terminer. Le dépôt public contient la démonstration et la documentation."
+            "text": "Dans la publication GitHub v9.0.0, choisissez le ZIP de PIM Mesh Community pour T-Deck 16 Mio et sa somme SHA-256. Sauvegardez votre appareil avant toute écriture. Les archives de code automatiques contiennent uniquement le site et ses guides."
           }
         },
         {
@@ -124,8 +125,8 @@
     <p class="lead">La radio MeshCore, la carte et le GPS sur votre LILYGO T-Deck.</p>
     <p>Envoyez un message hors réseau mobile. Pendant votre marche, vérifiez où votre radio entend le relais et où le relais vous entend.</p>
     <p class="by">Développé en Belgique par <a href="https://pim-consult.be/">PIM Consult</a>.</p>
-    <div class="actions"><a class="cta" href="#guide">Ouvrir le guide terrain</a><a href="#version">État de la 9.0</a></div>
-    <p class="notice">Firmware en validation · Téléchargement à venir</p>
+    <div class="actions"><a class="cta" href="#guide">Ouvrir le guide terrain</a><a href="#version">Télécharger la 9.0</a></div>
+    <p class="notice">Image d’usine · Sauvegarde complète indispensable</p>
   </div>
   <figure>
     <div class="device">
@@ -175,15 +176,16 @@
   <div><a href="home.png"><img src="home.png" width="320" height="240" alt="Accueil, état de la radio et raccourci Sortie GPS">Accueil</a><a href="quick.png"><img src="quick.png" width="320" height="240" alt="Luminosité, son, GPS et verrouillage">Accès rapide</a><a href="outils.png"><img src="outils.png" width="320" height="240" alt="Analyse radio, historique, zones SD, sortie GPS, batterie et carte SD">Outils</a><a href="trip.png"><img src="trip.png" width="320" height="240" alt="Exemple de sortie et réception à l’aller et au retour">Sortie GPS</a><a href="profiles.png"><img src="profiles.png" width="320" height="240" alt="Profils Maison, Extérieur, Nuit et Économie">Profils</a><a href="settings.png"><img src="settings.png" width="320" height="240" alt="Réglages et raccourcis clavier">Réglages</a></div>
 </div>
 <section id="version">
-  <div><h2>Où en est la 9.0 ?</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases">Versions publiées sur GitHub</a></p></div>
-  <div><h3>Community 9.0 sur matériel</h3><p>Sur un T-Deck déjà configuré, nous avons contrôlé le démarrage, la détection de la microSD, l’activité du récepteur et les annonces Bluetooth. Le partage de position est désactivé par défaut lors de la configuration initiale.</p>
-  <h3>Correctif 9.0.1 en développement</h3><p>Les essais logiciels couvrent la récupération après coupure Bluetooth et la reprise des notifications. Il reste à mesurer la stabilité avec un téléphone réel.</p>
-  <h3>Avant le téléchargement</h3><p>L’installation vierge, le retour arrière et les licences de distribution restent à vérifier. La portée et la précision de la jauge de batterie restent à mesurer sur le terrain.</p>
+  <div><h2>Télécharger la 9.0</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.0">Firmware et SHA-256 sur GitHub</a></p></div>
+  <div><h3>Sauvegardez votre T-Deck</h3><p>Cette image d’usine remplace les 16 Mio de mémoire interne, y compris votre identité radio, vos contacts et vos messages. Vérifiez le modèle et la sauvegarde avant de commencer.</p>
+  <p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/INSTALLATION.md">Guide d’installation et de restauration</a></p>
+  <h3>Ce que nous avons testé</h3><p>Deux installations vierges et deux restaurations sur le même T-Deck. Le stockage, la microSD, l’activité du récepteur et les annonces Bluetooth ont été contrôlés. La portée et la précision de la jauge restent à mesurer sur le terrain.</p>
+  <h3>Premier démarrage</h3><p>Choisissez un pseudo court comme Lynx-27. Ce nom peut être lu sur le réseau. Évitez les données personnelles. Le partage de position est désactivé par défaut.</p>
   <p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Lire le compte rendu des essais</a></p></div>
 </section>
 <section id="questions">
   <h2>Questions pratiques</h2><div>
-  <details id="disponibilite" open><summary>Où télécharger le firmware 9.0 ?</summary><p>Aucun binaire n’est encore proposé. La version 9.0 a démarré sur un T-Deck déjà configuré. L’installation sur un appareil vierge et le contrôle des licences de distribution restent à terminer. Le dépôt public contient la démonstration et la documentation.</p></details>
+  <details id="disponibilite" open><summary>Où télécharger le firmware 9.0 ?</summary><p>Dans la publication GitHub v9.0.0, choisissez le ZIP de PIM Mesh Community pour T-Deck 16 Mio et sa somme SHA-256. Sauvegardez votre appareil avant toute écriture. Les archives de code automatiques contiennent uniquement le site et ses guides.</p></details>
   <details><summary>Que faut-il pour envoyer un message sans Internet ?</summary><p>Un LILYGO T-Deck équipé d’une radio LoRa et un correspondant MeshCore utilisant un profil radio compatible. Le message peut passer directement ou par des relais. Un téléphone n’est pas nécessaire pour rédiger le message.</p></details>
   <details><summary>Faut-il un GPS pour lire une carte ?</summary><p>On peut parcourir les fonds de carte de la microSD sans GPS. Un récepteur GPS et une position valide sont nécessaires pour se recentrer sur sa position et localiser les mesures d’une sortie.</p></details>
   <details><summary>Pourquoi les barres de signal disparaissent-elles ?</summary><p>Les barres décrivent une réception récente. Lorsque la mesure vieillit, elles s’effacent. Une barre absente ne prouve pas qu’il n’y a aucun relais à portée. Le nom apparaît quand le relais peut être identifié.</p></details>
