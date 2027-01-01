@@ -1,5 +1,7 @@
 # PIM Mesh Community 9.0 pour LILYGO T-Deck
 
+Vous utilisez un **SenseCAP Solar Node P1-Pro** ? Consultez le [guide illustré du répéteur PIM Mesh RC6 et son kit bêta](https://pimconsult.github.io/pim-mesh-community/sensecap/). Les fichiers du T-Deck et du répéteur sont incompatibles.
+
 **[PIM Consult](https://pim-consult.be/) · Belgique** &nbsp; / &nbsp; [Nos logiciels](https://pim-consult.be/#plateforme) &nbsp; / &nbsp; [L’équipe](https://pim-consult.be/#equipe) &nbsp; / &nbsp; [Contacter PIM](https://pim-consult.be/#contact)
 
 PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio LoRa**. Il associe la messagerie [MeshCore](https://github.com/meshcore-dev/MeshCore), des cartes hors ligne sur microSD et un test de réception GPS dans les deux sens. La messagerie fonctionne sans téléphone et sans réseau mobile lorsqu’un correspondant est joignable.

@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Répéteur RC6 · Bêta publique pour SenseCAP Solar Node P1-Pro
+
+Le site présentait uniquement Community pour T-Deck. Le [guide du P1-Pro](sensecap/) ajoute des vues du produit, une simulation des voyants, les commandes, les limites et la procédure de retour arrière. Le ZIP contient les modifications de MeshCore Repeater 1.19.0 et un générateur local d’UF2. La version T-Deck conserve son téléchargement et sa procédure.
+
 ## Community 9.0 · Image d’usine
 
 La première publication proposait uniquement le site et ses guides. La [version 9.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.0) ajoute l’image d’usine, les sommes de contrôle, le kit de réédition des liens et les licences. Les guides expliquent la sauvegarde, le retour arrière et le choix d’un pseudonyme. Le compte rendu distingue les essais sur l’appareil des parcours simulés.

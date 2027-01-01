@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PIM Mesh RC6 • Le répéteur SenseCAP Solar Node P1-Pro</title>
+<meta name="description" content="Découvrez les voyants et commandes de la bêta RC6 du répéteur PIM Mesh. Diagnostic radio, protection batterie, profils pays et création du fichier USB pour P1-Pro.">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/sensecap/panel.png">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="guide.css">
+<script defer src="guide.js"></script>
+</head>
+<body>
+<a class="skip" href="#guide">Aller au guide</a>
+<header class="wrap"><a href="../" class="brand"><img src="../pim.png" width="108" height="73" alt="PIM · Expert Drone Solutions"><span>PIM Mesh</span></a>
+<nav aria-label="Sommaire"><a href="#boitier">Voyants</a><a href="#radio">Radio</a><a href="#energie">Batterie</a><a href="#installer">Installation</a><a class="repo" href="https://github.com/pimconsult/pim-mesh-community">GitHub ↗</a></nav></header>
+<main id="guide">
+<div class="wrap">
+<section class="hero">
+<div class="cover"><img src="panel.png" alt="SenseCAP Solar Node avec panneau solaire et antenne verticale sur un mât" fetchpriority="high"><span>Seeed Studio · P1-Pro</span></div>
+<div class="copy">
+<p class="tag"><b></b>Bêta publique &nbsp; / &nbsp; RC6</p>
+<h1>Le répéteur<br>solaire <em>PIM Mesh</em></h1>
+<p>Sur le <strong>SenseCAP Solar Node P1-Pro</strong>, repérez une perte de réception, lisez les voyants et préservez la batterie quand le soleil manque.</p>
+<div class="actions"><a class="btn" href="#installer">Préparer la RC6 <span>↓</span></a><a href="#boitier">Explorer le boîtier</a></div>
+<small>MeshCore Repeater 1.19.0 · 868 MHz · Installation USB-C</small>
+</div></section>
+<section class="chapter" id="boitier">
+<p class="tag">01 &nbsp; / &nbsp; Sous le panneau</p>
+<h2>Que disent les voyants ?</h2>
+<p class="intro">Choisissez un état, puis lancez la séquence. Les numéros sont ceux de Seeed Studio.</p>
+<div class="pair">
+<figure>
+<div class="device" id="face">
+<img src="device.png" alt="Face inférieure, de gauche à droite, boutons PWR 7, RST 8, USR 9, voyants 10 à 14 et USB-C 15">
+<i class="lamp blue"></i><i class="lamp white"></i><i class="spot"></i>
+</div>
+<figcaption>Simulation RC6 sur une vue constructeur · Luminosité indicative</figcaption>
+<div class="keys"><span>7 · PWR</span><span>8 · RST</span><span>13 · Bleu</span><span>14 · Blanc</span><span>15 · USB-C</span></div>
+</figure>
+<div>
+<div id="controls" hidden><div class="buttons"><button data-mode="boot" aria-pressed="true">Démarrage</button><button data-mode="live" aria-pressed="false">En marche</button><button data-mode="tx" aria-pressed="false">Émission</button><button data-mode="stop" aria-pressed="false">Arrêt</button></div>
+<div class="demo" aria-live="polite"><h3 id="mode"></h3><p id="explain"></p></div>
+<button id="play">Jouer la séquence</button></div>
+<noscript>Au démarrage, les deux voyants s’allument une seconde. Le blanc pulse ensuite toutes les cinq secondes. Le bleu indique une émission. À l’arrêt, les deux clignotent six fois.</noscript>
+<details><summary>Éteindre sans fausse manœuvre</summary><p>Un appui long isolé ne suffit plus. Faites deux appuis courts sur PWR (0,8 s maximum chacun, 1,5 s maximum entre appuis), puis maintenez 5 s au troisième. Le blanc reste allumé pendant le maintien. Relâchez plus tôt pour annuler. Six éclats des deux voyants confirment l’arrêt.</p><p>En console USB, tapez <code>poweroff</code> puis <code>poweroff confirm</code>. Le bouton est nécessaire pour rallumer. Ne faites cet essai qu’à portée de main.</p></details>
+<details><summary>Distinguer charge, activité et réception</summary><p>Les voyants matériels 10 à 12 indiquent charge, fin de charge et exposition du panneau à la lumière. La pulsation blanche indique que le programme tourne. Le bleu correspond à l’émission. Pour vérifier la réception, consultez les diagnostics et faites un essai avec un second appareil.</p></details>
+</div></div></section></div>
+<div class="band"><section class="chapter wrap" id="radio">
+<p class="tag">02 &nbsp; / &nbsp; Antenne et récepteur SX1262</p>
+<h2>Retrouver l’écoute après une interruption</h2>
+<p class="intro">La RC6 vérifie que la puce écoute réellement. Elle ajoute des compteurs pour distinguer un redémarrage du récepteur d’un canal simplement silencieux.</p>
+<div class="pair reverse">
+<figure><div class="antenna"><img loading="lazy" src="kit.png" alt="Kit de fixation, câble USB-C, antenne noire et panneau du Solar Node sur une table"><span>05 &nbsp; Antenne LoRa</span></div>
+<figcaption>L’antenne se trouve entre le câble et le panneau. Branchez-la avant d’alimenter le répéteur.</figcaption>
+<div class="flow"><span>Contrôle<br><b>10 s</b></span><span>2ᵉ défaut<br><b>Relance RX</b></span><span>3ᵉ défaut<br><b>Reset radio</b></span></div></figure>
+<div>
+<details open><summary>Lire le diagnostic radio</summary><p>Dans la console USB, lancez <code>get radio.diag</code> deux fois à quelques minutes d’intervalle. <code>deaf</code> compte les relances après défaut d’écoute. <code>resets</code> donne le nombre de réinitialisations, la dernière durée et la plus longue en microsecondes. <code>wake</code> compte les réveils supplémentaires.</p><p>Le contrôle se fait quand la radio est disponible. Un premier défaut isolé est toléré. Le compteur ne mesure ni les paquets perdus ni la portée.</p></details>
+<details><summary>Gérer un signal puissant à proximité</summary><p><code>get radio.guard</code> indique le réglage de protection. <code>set radio.guard a3</code> rétablit le choix par défaut. Pour comparer à emplacement et antenne identiques, essayez <code>set radio.guard b5</code> ou <code>set radio.guard off</code>, puis relisez le réglage après redémarrage.</p><p>Le gain renforcé du SX1262 existe déjà sur la base SenseCAP. Rien ici ne garantit des décibels ou des kilomètres supplémentaires. Les valeurs de <code>gain</code>, <code>a3</code> et <code>b5</code> sont des registres.</p></details>
+<details><summary>Repérer du bruit sur 12 fréquences</summary><p>Sur table, <code>radio.scan 863 600</code> écoute à partir de 863 MHz par pas de 600 kHz. Pendant environ une seconde, le répéteur quitte son canal habituel. Si la radio est occupée, réessayez plus tard.</p><p>Chaque paire donne la médiane et le pic en dBm, sans le signe moins. Exemple fictif pour un point du balayage, <code>98/82</code>.</p>
+<div class="bar">Médiane −98 dBm<i></i>Pic −82 dBm<i></i><small>Échelle illustrative de −120 à −60 dBm</small></div></details>
+<details><summary>Comprendre la correction propre à la RC6</summary><p>Lors de la remise à zéro du contrôle de gain, la RC6 change la séquence de veille et de réveil et rétablit l’horloge externe (TCXO) avant la calibration. Elle réapplique aussi les limites de courant et de transmission. Sur une installation neuve, l’intervalle est de 4 s. Un ancien réglage peut être conservé.</p><p>Consultez <code>err</code> et les durées de <code>resets</code> dans <code>get radio.diag</code>. L’échantillonnage du bruit attend la stabilisation du récepteur. La boucle d’écoute traite aussi le cas où une trame arrive pendant une transition.</p></details>
+<details><summary>Découverte et gestion des paquets</summary><p>Le délai aléatoire ajouté à une réponse de découverte est plafonné à 4 s. Le temps total dépend aussi du trafic. Pour le vérifier, lancez une découverte depuis un autre nœud autorisé.</p><p>La RC6 reprend des corrections de MeshCore sur la mémoire des paquets, le compteur de sauts, les contrôles de taille et le calcul du temps d’émission disponible. Elles fonctionnent automatiquement.</p></details>
+</div></div></section></div>
+<section class="chapter wrap" id="energie">
+<p class="tag">03 &nbsp; / &nbsp; Sous le capot</p>
+<h2>Préserver la batterie les jours gris</h2>
+<p class="intro">Quand la tension baisse, le P1-Pro peut suspendre le relais des messages d’autres nœuds tout en restant joignable. Cette option est désactivée par défaut.</p>
+<div class="pair">
+<figure><img class="cells" loading="lazy" src="cells.png" width="2440" height="1446" alt="Quatre cellules bleues et module GPS en haut du boîtier ouvert">
+<figcaption>Vue intérieure du Solar Node. Les commandes se passent par USB, sans ouvrir l’appareil.</figcaption>
+<div class="scale"><span>&lt; 3,40 V<b>Pause</b></span><span>Entre les deux<b>État conservé</b></span><span>≥ 3,60 V<b>Reprise</b></span></div></figure>
+<div>
+<details open><summary>Activer la pause automatique</summary><p>Tapez <code>get bat.gate</code> pour lire les seuils et l’état. Utilisez <code>set bat.gate on</code> pour activer la fonction, puis contrôlez à nouveau. Pour revenir au fonctionnement initial, utilisez <code>set bat.gate off</code>.</p><p>Il faut six mesures consécutives du même côté du seuil, espacées de 10 s. Entre les seuils, l’état reste inchangé. Ce réglage ne coupe pas l’alimentation.</p></details>
+<details><summary>Récupérer l’heure après une coupure</summary><p>Tapez <code>clock</code> après le redémarrage. La RC6 restaure une heure plausible mémorisée si elle est plus récente que l’heure courante. La sauvegarde quotidienne attend au moins 3,50 V. L’arrêt volontaire enregistre aussi l’heure valide.</p><p>Le temps passé hors tension reste à rattraper. Si l’heure mémorisée est trop avancée, <code>clkreboot</code> efface le repère et redémarre le répéteur. Remettez ensuite l’horloge à l’heure et contrôlez-la.</p></details>
+<details><summary>Conserver les réglages et reprendre après un blocage</summary><p>Avant de remplacer les préférences, les régions ou les accès, la RC6 écrit et contrôle la nouvelle copie. Elle sauvegarde aussi les connexions récentes à l’arrêt. Conservez votre propre sauvegarde.</p><p>Un minuteur matériel redémarre la carte si le programme cesse de le réarmer pendant 30 s. La version intègre aussi les corrections MeshCore de dérive au débordement du compteur de temps et de gestion des permissions. Aucun réglage supplémentaire.</p></details>
+</div></div></section>
+<div class="night"><section id="installer" class="chapter wrap">
+<p class="tag">04 &nbsp; / &nbsp; Installation sur table</p><h2>Préparer son P1-Pro</h2>
+<p class="intro">Ce ZIP contient les sources modifiées et le programme qui crée votre fichier UF2 sur ordinateur. Prévoyez Python 3.9 ou plus récent, Git, Internet et un câble USB-C de données. Aucune mise à jour par radio LoRa avec la RC6.</p>
+<div class="actions"><a class="btn" href="pim-mesh-rc6.zip" download>Télécharger le kit RC6 <span>↓</span></a><a href="SHA256SUMS">Somme SHA-256</a></div>
+<div class="pair">
+<figure><div class="device ports"><img loading="lazy" src="device.png" alt="Repère 8 pour le bouton RST et 15 pour le connecteur USB-C"><i></i><i></i></div><figcaption>8 · RST, deuxième bouton en partant de la gauche &nbsp; / &nbsp; 15 · USB-C</figcaption>
+<p><strong>Uniquement pour le SenseCAP Solar Node P1-Pro 868 MHz.</strong> Le T-Deck utilise <a href="../">PIM Mesh Community</a>. Cette bêta a été compilée et contrôlée hors ligne. La procédure complète sur votre matériel reste à valider.</p></figure>
+<div><details open><summary>1. Sauvegarder et créer l’UF2</summary><p>Gardez votre ancien firmware, l’identité et les réglages en lieu sûr. Vérifiez que vous savez les restaurer. Sans retour arrière possible, restez à l’étape de compilation.</p><p>Comparez le SHA-256 du ZIP au fichier fourni. Extrayez dans un chemin court sans espace. Lisez README.md et NOTICES.md. Sous Windows, lancez <code>Construire.cmd</code>. Sinon, lancez <code>python3 -B construire.py</code>. Attendez le fichier <code>PIM-Mesh-RC6-*.uf2</code>. Le programme n’écrit rien sur la carte.</p></details>
+<details><summary>2. Installer par USB-C et vérifier les accès</summary><p>Vérifiez antenne, fréquence et puissance avant mise sous tension. Une annonce radio peut partir dès le démarrage. Connectez le P1-Pro, appuyez rapidement deux fois sur RST, puis copiez uniquement l’UF2 sur le volume du chargeur. Si le volume n’apparaît pas, arrêtez-vous. Attendez la fin du transfert et le redémarrage.</p><p>Console USB à 115200 bauds, tapez <code>ver</code> et vérifiez <code>v1.19.0-pim1rc6</code>. Sur une installation neuve, l’accès administrateur reste fermé jusqu’à la définition du mot de passe. Tapez <code>password &lt;secret&gt;</code> en remplaçant le paramètre par 8 à 15 caractères ASCII aléatoires. La console locale permet également la gestion des clés. Protégez son accès. Le secret s’affiche en clair. Ne partagez pas la console. Vérifiez les accès existants lors d’une mise à jour.</p></details>
+<details><summary>3. Choisir le profil du réseau</summary><p>En USB uniquement, utilisez la commande correspondant au réseau visé. Vérifiez que la réponse confirme l’enregistrement puis tapez <code>reboot</code> et contrôlez avec <code>get radio</code>.</p>
+<table><caption>869,618 MHz · largeur 62,5 kHz</caption><thead><tr><th>Pays</th><th>Commande</th><th>SF / CR</th></tr></thead><tbody><tr><td>Belgique</td><td><code>country be</code></td><td>8 / 8</td></tr><tr><td>France</td><td><code>country fr</code></td><td>8 / 8</td></tr><tr><td>Luxembourg</td><td><code>country lu</code></td><td>8 / 8</td></tr><tr><td>Pays-Bas</td><td><code>country nl</code></td><td>7 / 5</td></tr></tbody></table>
+<p>Les profils ajoutent la région européenne et celle du pays. Le profil belge règle aussi le mode de hachage du chemin à 1 et les limites de diffusion à 10, 4 hors région et 6 pour les annonces. Les profils de modulation différents ne communiquent pas directement. Ces préréglages ne vérifient ni la puissance autorisée ni les règles locales.</p></details>
+<details><summary>4. Tester et revenir à la version précédente</summary><p>Vérifiez <code>clock</code>, <code>get radio.diag</code> et <code>get bat.gate</code>. Contrôlez les échanges dans les deux sens avec un autre appareil sur le même profil, puis redémarrez et relisez les réglages.</p><p>En cas de problème, double appui sur RST puis recopiez votre ancien UF2 compatible et restaurez les données sauvegardées. Si le volume manque, ne le formatez pas. Consultez le <a href="https://wiki.seeedstudio.com/get_started_with_meshcore_solar_node/">guide Seeed Studio</a>.</p></details>
+</div></div></section></div>
+</main>
+<footer class="wrap">
+<h2>Sources et crédits</h2>
+<p>Développement indépendant de PIM Consult basé sur <a href="https://github.com/meshcore-dev/MeshCore/tree/repeater-v1.19.0">MeshCore Repeater 1.19.0</a>. Les <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/kit">sources du kit</a> sont sous licence MIT. Les bibliothèques nécessaires à la compilation ont leurs propres conditions, détaillées dans NOTICES.md.</p>
+<p>Vues du Solar Node par <a href="https://wiki.seeedstudio.com/meshtastic_solar_node/">Seeed Studio</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/solar-node.png">Panneau</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/interactive.png">Commandes</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/part-list.png">Kit</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/install-bat-gps.png">Batterie</a>. Conformément à la <a href="https://wiki.seeedstudio.com/License/">licence du wiki</a>, les vues et leurs adaptations par PIM (cadrage, repères, légendes et simulation lumineuse) sont diffusées sous <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Les indications lumineuses de cette page concernent la RC6.</p>
+<nav aria-label="Liens utiles"><a href="../">PIM Mesh Community</a><a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a><a href="https://pim-consult.be/#contact">Contacter PIM</a></nav></footer>
+</body></html>
