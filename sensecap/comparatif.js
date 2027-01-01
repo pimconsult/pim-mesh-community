@@ -31,7 +31,8 @@
     }
     for (const body of section.querySelectorAll('tbody')) body.hidden = !body.querySelector('.subject:not([hidden])');
     for (const button of filters) button.setAttribute('aria-pressed', String(button.dataset.filter === key));
-    section.querySelector('#count').textContent = count + ' sur ' + rows.length + ' fonctions';
+    const counter = section.querySelector('#count');
+    counter.textContent = counter.dataset.pattern.replace('{n}', count).replace('{total}', rows.length);
   }
   for (const button of filters) button.addEventListener('click', () => filter(button.dataset.filter));
   section.querySelector('.filters').hidden = false;

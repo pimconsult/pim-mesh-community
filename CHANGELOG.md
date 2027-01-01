@@ -4,6 +4,10 @@
 
 Avant, six menus et la mesure GPS restaient en français dans les autres langues. Les huit vues de chaque langue viennent désormais de deux rendus identiques du banc LVGL de Community 9.1. La galerie, les guides HTML et PDF téléchargeables et les aperçus de partage suivent la langue choisie. Les libellés reprennent les menus de l’app. L’accueil rapproche les réseaux locaux et les retours GitHub. Les prérequis et la sauvegarde précèdent le téléchargement. Les références du matériel sont regroupées séparément. Aucun changement de firmware.
 
+## Répéteur RC6 · Guide en quatre langues
+
+Le guide du SenseCAP Solar Node P1-Pro était disponible uniquement en français. Comme pour le T-Deck, le sélecteur conserve la langue et la rubrique à l’écran. Le comparatif, les fiches illustrées, les séquences lumineuses, le mode d’emploi et les messages du téléchargement UF2 existent désormais en [français](sensecap/), [néerlandais](nl/sensecap/), [anglais](en/sensecap/) et [allemand](de/sensecap/). Les quatre pages utilisent les mêmes composants de la RC6.
+
 ## Cartes de rues jusqu’au zoom 15
 
 Le catalogue ne proposait que des fonds régionaux aux zooms 4 à 10. Les quatre pages et guides permettent désormais de préparer sur ordinateur un ZIP local pour microSD aux zooms 11 à 15, ou de télécharger des archives nationales OSM Bright via Oxed. Le firmware et les cartes Wi-Fi restent inchangés.

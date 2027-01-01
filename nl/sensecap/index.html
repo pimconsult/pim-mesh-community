@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repeater SenseCAP Solar Node P1-Pro | PIM Mesh RC6-bèta</title>
+<meta name="description" content="Vergelijk MeshCore Repeater 1.19.0 en PIM Mesh RC6 op de SenseCAP Solar Node P1-Pro. Ontdek wat PIM heeft toegevoegd en bekijk de commando’s en de foto’s van de behuizing.">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/sensecap/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/sensecap/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/sensecap/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/sensecap/">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/nl/sensecap/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/sensecap/panel.png">
+<meta property="og:title" content="Repeater SenseCAP Solar Node P1-Pro | PIM Mesh RC6-bèta">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/nl/sensecap/">
+<meta property="og:description" content="Geïllustreerde gids voor de MeshCore-repeater op zonne-energie voor 868 MHz. Leds, batterij, diagnose en installatie van het UF2-bestand via USB-C.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "inLanguage": "nl",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
+      "name": "PIM Mesh RC6",
+      "softwareVersion": "1.19.0-pim1rc6",
+      "operatingSystem": "MeshCore Repeater",
+      "availableOnDevice": "SenseCAP Solar Node P1-Pro 868 MHz",
+      "applicationCategory": "CommunicationApplication",
+      "url": "https://pimconsult.github.io/pim-mesh-community/nl/sensecap/",
+      "downloadUrl": "https://pimconsult.github.io/pim-mesh-community/nl/sensecap/#uf2",
+      "description": "De RC6-bèta van PIM Mesh is voor de zonnerepeater op 868 MHz. Leer de leds aflezen en maak het UF2-bestand klaar om via USB-C te kopiëren. Dit bestand is niet geschikt voor de T-Deck.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../sensecap/guide.css?v=rc6-i18n">
+<link rel="stylesheet" href="../../sensecap/comparatif.css?v=rc6-i18n">
+<script defer src="../../lang.js"></script>
+<script defer src="../../sensecap/comparatif.js?v=rc6-i18n"></script>
+<script defer src="../../sensecap/guide.js?v=rc6-i18n"></script>
+<script defer src="../../sensecap/linker.js"></script>
+<script defer src="../../sensecap/download.js?v=rc6-i18n"></script>
+</head>
+<body>
+<a class="skip" href="#guide">Ga naar de gids</a>
+<nav class="wrap langs" aria-label="Taal"><a lang="fr" hreflang="fr" href="../../sensecap/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/sensecap/?lang=nl" aria-current="page">Nederlands</a><a lang="en" hreflang="en" href="../../en/sensecap/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/sensecap/?lang=de">Deutsch</a></nav>
+<header class="wrap"><a href="../" class="brand"><img src="../../pim.png" width="108" height="73" alt="PIM · Expert Drone Solutions"><span>PIM Mesh</span></a>
+<nav aria-label="Inhoud"><a href="#comparatif">Vergelijking</a><a href="#boitier">Leds</a><a href="#radio">Radio</a><a href="#energie">Batterij</a><a href="#installer">Installatie</a><a class="repo" href="https://github.com/pimconsult/pim-mesh-community">GitHub ↗</a></nav></header>
+<main id="guide">
+<div class="wrap">
+<section class="hero">
+<div class="cover"><img src="../../sensecap/panel.png" alt="SenseCAP Solar Node met zonnepaneel en verticale antenne op een mast" fetchpriority="high"><span>Seeed Studio · P1-Pro</span></div>
+<div class="copy">
+<p class="tag"><b></b>PIM Mesh RC6 · Publieke bèta</p>
+<h1>Repeater SenseCAP Solar Node <em>P1-Pro</em></h1>
+<p>Leer op de <strong>SenseCAP Solar Node P1-Pro</strong> een onderbreking in de ontvangst herkennen, de leds aflezen en de batterij sparen bij weinig zon.</p>
+<div class="actions"><a class="btn" href="#uf2">UF2 downloaden <span>↓</span></a><a href="#comparatif">Versies vergelijken</a></div>
+<small>MeshCore Repeater 1.19.0 · 868 MHz · Installatie via USB-C</small>
+</div></section>
+<section class="chapter compare" id="comparatif" aria-labelledby="titre-comparatif">
+<p class="tag">SenseCAP Solar Node P1-Pro &nbsp; / &nbsp; Vergelijking</p>
+<h2 id="titre-comparatif">Wat voegt RC6 toe aan je repeater?</h2>
+<p class="intro">PIM heeft functies toegevoegd om onderbrekingen in de ontvangst op te sporen, instellingen te beschermen en de P1-Pro te beheren. De verhoogde ontvangstversterking bestond al. Voor dit model is geen extra bereik aangetoond.</p>
+<p class="ref">We vergelijken RC6 met <a href="https://github.com/meshcore-dev/MeshCore/releases/tag/repeater-v1.19.0">MeshCore Repeater 1.19.0</a> op hetzelfde toestel, met de instellingen van een nieuwe installatie. De bèta bevat ook verbeteringen van de community.</p>
+<div class="filters" hidden role="group" aria-label="Vergelijking filteren op herkomst">
+<button type="button" data-filter="all" aria-pressed="true">Alles vergelijken</button>
+<button type="button" data-filter="pim" aria-pressed="false">Ontwikkeld door PIM</button>
+<button type="button" data-filter="other" aria-pressed="false">Bijdragen en integraties</button>
+<span role="status" id="count" data-pattern="{n} van {total} functies"></span>
+</div>
+<p class="hint">Kies een functie om de productfoto, de uitleg en de bronnen te bekijken.</p>
+<table class="matrix">
+<caption>Vergelijking van de functies en herkomst van de wijzigingen</caption>
+<thead><tr><th scope="col">Functie</th><th scope="col">MeshCore 1.19.0</th><th scope="col">PIM Mesh RC6</th><th scope="col">Herkomst</th></tr></thead>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Ontvangst en diagnose</th></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-veille" id="ligne-veille">Bewaking van de ontvangst</a></th>
+<td data-version="MeshCore 1.19.0">Geen periodieke controle van de werkelijke toestand van de chip.</td>
+<td data-version="PIM Mesh RC6">Controle om de 10 s als de radio beschikbaar is.</td>
+<td data-label="Herkomst"><span class="by mix">PIM + community</span></td></tr>
+<tr class="story" id="vue-veille"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Zonnepaneel en bevestiging van de P1-Pro aan een mast."><i aria-hidden="true"></i></div><figcaption>De P1-Pro op zijn steun, met het paneel naar de hemel gericht.</figcaption></figure>
+<div><h3>De witte led kan nog knipperen als de radio niet meer luistert.</h3><p>PIM heeft een idee uit een MeshCore-discussie uitgewerkt om te controleren of de SX1262-chip in ontvangstmodus staat. Bij één fout gebeurt er nog niets. Bij de tweede fout op rij start de repeater de ontvangst opnieuw. Bij de derde reset hij de ontvanger zonder de hele printplaat opnieuw op te starten.</p><p>Bekijk <code>deaf</code> in de uitvoer van <code>get radio.diag</code>. Deze teller geeft aan hoe vaak de ontvangst opnieuw is gestart. Hij telt geen verloren berichten.</p>
+<div class="refs"><a href="#diagnostic">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262Wrapper.h">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/2933">MeshCore #2933</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-reveil" id="ligne-reveil">Radio uit slaapstand halen</a></th>
+<td data-version="MeshCore 1.19.0">Je kunt de periodieke reset instellen. Bij een nieuwe installatie staat die uit.</td>
+<td data-version="PIM Mesh RC6">Standaardinterval van 4 s en controle bij het ontwaken.</td>
+<td data-label="Herkomst"><span class="by mix">PIM + community</span></td></tr>
+<tr class="story" id="vue-reveil"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Printplaat van de P1-Pro onder de batterijcellen."><i aria-hidden="true"></i></div><figcaption>De printplaat van de repeater onder het batterijvak.</figcaption></figure>
+<div><h3>De radio moet klaar zijn voor de kalibratie.</h3><p>PIM zet de chip eerst in stand-by en daarna in slaapstand. De software controleert of de chip ontwaakt en probeert het zo nodig opnieuw. Geïnspireerd door firnmesh stelt RC6 de externe klok vóór de kalibratie opnieuw in. Ook de stroom- en zendlimieten worden opnieuw toegepast.</p><p>Opgeslagen instellingen hebben voorrang. Vergelijk de velden <code>wake</code>, <code>resets</code> en <code>err</code> in de uitvoer van <code>get radio.diag</code>.</p>
+<div class="refs"><a href="#calibration">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/SX126xReset.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-diag" id="ligne-diag">Uitgebreide diagnose</a></th>
+<td data-version="MeshCore 1.19.0">De algemene statistieken tonen niet hoelang de radioresets duren.</td>
+<td data-version="PIM Mesh RC6">Eén commando toont fouten, de duur van resets en pogingen om de radio te wekken.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-diag"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 15, USB-C-aansluiting onder het paneel."><i aria-hidden="true"></i></div><figcaption>Nummer 15, USB-C-aansluiting onder het paneel.</figcaption></figure>
+<div><h3>Herkennen wanneer het herstel van de ontvangst ongewoon lang duurt</h3><p>PIM brengt de registers van de ontvanger, de foutmeldingen en de hersteltellers samen in één antwoord. RC6 toont de duur van de laatste en van de langste reset afzonderlijk.</p><p>Typ <code>get radio.diag</code> in de USB-console. Het eerste getal bij <code>resets</code> geeft het aantal resets aan. De twee volgende getallen geven de duur in microseconden.</p>
+<div class="refs"><a href="#diagnostic">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mix">
+<th scope="row"><a href="#vue-guard" id="ligne-guard">Sterk signaal op een naburige frequentie</a></th>
+<td data-version="MeshCore 1.19.0">Geen keuze tussen de beveiligingsmodi A3 en B5.</td>
+<td data-version="PIM Mesh RC6">A3 is standaard actief. Je kunt ook B5 kiezen of de beveiliging uitschakelen.</td>
+<td data-label="Herkomst"><span class="by mix">PIM + community</span></td></tr>
+<tr class="story" id="vue-guard"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Nummer 5, LoRa-antenne van de Solar Node."><i aria-hidden="true"></i></div><figcaption>Nummer 5, LoRa-antenne van de Solar Node.</figcaption></figure>
+<div><h3>Twee instellingen op dezelfde plaats vergelijken</h3><p>De instellingen van de chip komen voort uit onderzoek van de community naar de SX1262. Dankzij PIM kun je de beveiliging tijdens de werking kiezen en je keuze opslaan. Het effect hangt af van de plaatselijke storing.</p><p>Controleer de instelling met <code>get radio.guard</code>. Na een test met dezelfde antenne herstel je de standaardinstelling met <code>set radio.guard a3</code>.</p>
+<div class="refs"><a href="#protection">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262.h">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3824">MeshCore #3824</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4187">MeshCore #4187</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-bruit" id="ligne-bruit">Ruismeting</a></th>
+<td data-version="MeshCore 1.19.0">De meting kan beginnen zodra de ontvangst hervat.</td>
+<td data-version="PIM Mesh RC6">De berekening van de achtergrondruis begint na 30 ms.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-bruit"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Zonnepaneel en bevestiging van de P1-Pro aan een mast."><i aria-hidden="true"></i></div><figcaption>De P1-Pro op zijn steun, met het paneel naar de hemel gericht.</figcaption></figure>
+<div><h3>De meting laten stabiliseren</h3><p>PIM laat de eerste meting van de achtergrondruis iets later beginnen nadat de ontvanger is gestart. Een te vroege meting kan het kanaal stiller doen lijken dan het is.</p><p>De wachttijd geldt automatisch voor de ruismeting. De ontvangst van berichten wordt daarvoor niet bewust onderbroken.</p>
+<div class="refs"><a href="#calibration">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/RadioLibWrappers.cpp">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-scan" id="ligne-scan">Frequentiescan</a></th>
+<td data-version="MeshCore 1.19.0">Geen commando om 12 frequenties te scannen.</td>
+<td data-version="PIM Mesh RC6">Meting van het gebruikelijke niveau en het piekniveau op 12 frequenties.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-scan"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Nummer 5, LoRa-antenne van de Solar Node."><i aria-hidden="true"></i></div><figcaption>Nummer 5, LoRa-antenne van de Solar Node.</figcaption></figure>
+<div><h3>Nagaan op welke frequenties de ruis toeneemt</h3><p>PIM heeft een scan toegevoegd waarbij de radio alleen ontvangt. Je kiest de startfrequentie en de stapgrootte. Daarna keert de radio terug naar het oorspronkelijke kanaal.</p><p>Bij een test op de werkbank begint <code>radio.scan 863 600</code> op 863 MHz met stappen van 600 kHz. De repeater luistert ongeveer één seconde niet naar zijn gebruikelijke kanaal.</p>
+<div class="refs"><a href="#balayage">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/CustomSX1262Wrapper.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="base">
+<th scope="row"><a href="#vue-gain" id="ligne-gain">Verhoogde ontvangstversterking</a></th>
+<td data-version="MeshCore 1.19.0">Al actief op de P1-Pro.</td>
+<td data-version="PIM Mesh RC6">Instelling behouden.</td>
+<td data-label="Herkomst"><span class="by base">Al aanwezig</span></td></tr>
+<tr class="story" id="vue-gain"><td colspan="4">
+<div class="spread">
+<figure><div class="photo aerial"><img loading="lazy" src="../../sensecap/kit.png" alt="Nummer 5, LoRa-antenne van de Solar Node."><i aria-hidden="true"></i></div><figcaption>Nummer 5, LoRa-antenne van de Solar Node.</figcaption></figure>
+<div><h3>De verhoogde ontvangstversterking bestond al.</h3><p>Beide versies activeren de verhoogde ontvangstversterking van de SX1262. PIM heeft het herstel van de ontvangst en de beveiligingsinstellingen aangepast. De radiohardware en de antenne blijven dezelfde.</p><p>Voor de P1-Pro is geen extra winst in decibels of kilometers aangetoond.</p>
+<div class="refs"><a href="#protection">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/variants/sensecap_solar/platformio.ini">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/blob/repeater-v1.19.0/variants/sensecap_solar/platformio.ini">Oorspronkelijke instelling</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-trames" id="ligne-trames">Ontvangst tijdens een wijziging</a></th>
+<td data-version="MeshCore 1.19.0">Tijdens een overgang kan de radio een frame missen.</td>
+<td data-version="PIM Mesh RC6">Correcties in de ontvangstlus en bij het hervatten van de ontvangst na een wijziging.</td>
+<td data-label="Herkomst"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-trames"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Zonnepaneel en bevestiging van de P1-Pro aan een mast."><i aria-hidden="true"></i></div><figcaption>De P1-Pro op zijn steun, met het paneel naar de hemel gericht.</figcaption></figure>
+<div><h3>De ontvangst hervatten na een frequentiewijziging</h3><p>PIM heeft correcties van MeshCore overgenomen om een pakket dat tijdens het uitlezen binnenkomt te verwerken en de ontvangst te hervatten na een wijziging van de radio-instellingen.</p><p>Deze correcties werken automatisch. Test na een wijziging de communicatie met een ander toestel dat hetzelfde profiel gebruikt.</p>
+<div class="refs"><a href="#essai">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/radiolib/RadioLibWrappers.cpp">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3999">MeshCore #3999</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4037">MeshCore #4037</a></div>
+</div></div></td></tr>
+</tbody>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Behuizing, voeding en herstart</th></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-voyants" id="ligne-voyants">Leds op de behuizing</a></th>
+<td data-version="MeshCore 1.19.0">De witte led pulseert en de blauwe brandt tijdens het zenden.</td>
+<td data-version="PIM Mesh RC6">Beide leds geven ook aan wanneer het toestel opstart of uitschakelt.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-voyants"><td colspan="4">
+<div class="spread">
+<figure><div class="photo led"><img loading="lazy" src="../../sensecap/device.png" alt="Nummers 13 en 14, de blauwe en de witte led."><i aria-hidden="true"></i></div><figcaption>Nummers 13 en 14, de blauwe en de witte led.</figcaption></figure>
+<div><h3>Herkennen wanneer het toestel opstart of uitschakelt</h3><p>PIM laat de witte en de blauwe led bij het opstarten één seconde samen branden. Bij het uitschakelen knipperen ze zes keer samen ter bevestiging. De hardware blijft de laadleds aansturen.</p><p>Kies in de simulatie ‘Opstarten’ of ‘Uitschakelen’ en daarna ‘Reeks afspelen’.</p>
+<div class="refs"><a href="#boitier">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/variants/sensecap_solar/SenseCapSolarBoard.cpp">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-arret" id="ligne-arret">Beveiligd uitschakelen</a></th>
+<td data-version="MeshCore 1.19.0">Lang indrukken volstaat. Een radiocommando kan het toestel uitschakelen.</td>
+<td data-version="PIM Mesh RC6">Druk twee keer kort en hou de knop daarna 5 s ingedrukt. Uitschakelen via een commando kan alleen via USB.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-arret"><td colspan="4">
+<div class="spread">
+<figure><div class="photo power"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 7, de PWR-knop links van RST."><i aria-hidden="true"></i></div><figcaption>Nummer 7, de PWR-knop links van RST.</figcaption></figure>
+<div><h3>Voorkomen dat je ter plaatse moet gaan om het toestel weer aan te zetten</h3><p>PIM heeft de bediening van de knop aangepast en het uitschakelcommando op afstand geblokkeerd. De witte led blijft branden zolang je de knop ingedrukt houdt. Laat je te vroeg los, dan annuleer je de aanvraag.</p><p>Hou het toestel binnen handbereik. Via USB toont <code>poweroff</code> het commando <code>poweroff confirm</code>. Om het toestel weer aan te zetten, heb je de knop nodig.</p>
+<div class="refs"><a href="#geste">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="dutch">
+<th scope="row"><a href="#vue-batterie" id="ligne-batterie">Lage batterijspanning</a></th>
+<td data-version="MeshCore 1.19.0">Geen onderbreking van het doorsturen op basis van deze twee drempels.</td>
+<td data-version="PIM Mesh RC6">Optionele pauze onder 3,40 V en hervatting vanaf 3,60 V.</td>
+<td data-label="Herkomst"><span class="by dutch">Dutch-MeshCore + PIM</span></td></tr>
+<tr class="story" id="vue-batterie"><td colspan="4">
+<div class="spread">
+<figure><div class="photo cells"><img loading="lazy" src="../../sensecap/cells.png" alt="De vier batterijcellen van de P1-Pro voeden de repeater."><i aria-hidden="true"></i></div><figcaption>De vier batterijcellen van de P1-Pro voeden de repeater.</figcaption></figure>
+<div><h3>Lokale functies behouden als de spanning daalt</h3><p>Dutch-MeshCore heeft de logica voor de drempelwaarden ontwikkeld. PIM heeft ze gekoppeld aan de doorstuurfunctie van de P1-Pro en de commando’s, de statusweergave en het opslaan van de instelling toegevoegd. Tijdens de pauze stuurt de repeater geen berichten van andere knooppunten door.</p><p>De optie staat standaard uit. Typ <code>set bat.gate on</code> en daarna <code>get bat.gate</code>. Meerdere metingen moeten bevestigen dat de drempelwaarde is bereikt.</p>
+<div class="refs"><a href="#pause">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-broncode</a><a href="https://github.com/Dutch-MeshCore/MeshCore/blob/8d203c0b76e9628c06a7bdfb578fc92d68321d13/examples/simple_repeater/BatteryGate.h">Module van Dutch-MeshCore</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-heure" id="ligne-heure">Tijd na een stroomonderbreking</a></th>
+<td data-version="MeshCore 1.19.0">Deze firmware slaat de tijd niet dagelijks op.</td>
+<td data-version="PIM Mesh RC6">De tijd wordt opgeslagen en bij het opstarten hersteld als die recenter is.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-heure"><td colspan="4">
+<div class="spread">
+<figure><div class="photo gps"><img loading="lazy" src="../../sensecap/cells.png" alt="De gps kan de klok gelijkzetten. RC6 slaat het tijdstip op in het geheugen van de printplaat."><i aria-hidden="true"></i></div><figcaption>De gps kan de klok gelijkzetten. RC6 slaat het tijdstip op in het geheugen van de printplaat.</figcaption></figure>
+<div><h3>Vermijden dat de klok terugspringt naar een oude datum</h3><p>PIM slaat om de 24 h een aannemelijk tijdstip op als de spanning minstens 3,50 V bedraagt. Dat gebeurt ook wanneer je het toestel zelf uitschakelt. De klok loopt niet door als het toestel uitstaat. De correctie voor de tijdteller tijdens de werking staat los van de opslag en komt van MeshCore.</p><p>Lees na de herstart de tijd uit met <code>clock</code> en synchroniseer zo nodig opnieuw. Het commando <code>clkreboot</code> wist ook het opgeslagen tijdstip.</p>
+<div class="refs"><a href="#horloge">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3595">MeshCore #3595</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-ecritures" id="ligne-ecritures">Instellingen opslaan</a></th>
+<td data-version="MeshCore 1.19.0">Oude bestanden kunnen al vóór het schrijven worden verwijderd.</td>
+<td data-version="PIM Mesh RC6">Als er genoeg ruimte is, wordt een tijdelijke kopie gecontroleerd vóór de vervanging.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-ecritures"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Printplaat van de P1-Pro onder de batterijcellen."><i aria-hidden="true"></i></div><figcaption>De printplaat van de repeater onder het batterijvak.</figcaption></figure>
+<div><h3>Het risico op verlies van je instellingen beperken</h3><p>PIM controleert de grootte van de nieuwe kopie van de voorkeuren, regio’s en toegangsrechten voordat die de oude vervangt. RC6 slaat ook recente aanmeldingen op wanneer je het toestel zelf uitschakelt.</p><p>Bij ruimtegebrek kan de software het pakketlogboek verwijderen en daarna proberen rechtstreeks te schrijven. Bewaar zelf een aparte back-up.</p>
+<div class="refs"><a href="#securite">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimSafeSave.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-blocage" id="ligne-blocage">Vastgelopen programma</a></th>
+<td data-version="MeshCore 1.19.0">Geen actieve hardwarebewaking voor dit model.</td>
+<td data-version="PIM Mesh RC6">Automatische herstart als het programma de timer 30 s lang niet reset.</td>
+<td data-label="Herkomst"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-blocage"><td colspan="4">
+<div class="spread">
+<figure><div class="photo reset"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 8, de RST-knop om opnieuw op te starten."><i aria-hidden="true"></i></div><figcaption>Nummer 8, de RST-knop om opnieuw op te starten.</figcaption></figure>
+<div><h3>De printplaat herstarten als het programma niet meer reageert</h3><p>PIM heeft de bewakingsfunctie van MeshCore voor de nRF52 geïntegreerd en geactiveerd. Die start de volledige printplaat opnieuw op als het programma de timer niet meer reset.</p><p>Ter plaatse kun je nog altijd de RST-knop gebruiken. De automatische bewaking van de ontvanger kan ingrijpen zonder de printplaat opnieuw op te starten.</p>
+<div class="refs"><a href="#securite">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/NRF52Board.cpp">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4033">MeshCore #4033</a><a href="https://github.com/meshcore-dev/MeshCore/issues/4049">MeshCore #4049</a></div>
+</div></div></td></tr>
+</tbody>
+<tbody><tr class="category"><th scope="rowgroup" colspan="4">Configuratie, toegang en netwerk</th></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-admin" id="ligne-admin">Eerste beheerderstoegang</a></th>
+<td data-version="MeshCore 1.19.0">Vooraf ingesteld wachtwoord bij een nieuwe installatie.</td>
+<td data-version="PIM Mesh RC6">Stel het eerste wachtwoord in via USB.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-admin"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 15, USB-C-aansluiting onder het paneel."><i aria-hidden="true"></i></div><figcaption>Nummer 15, USB-C-aansluiting onder het paneel.</figcaption></figure>
+<div><h3>Je eigen wachtwoord kiezen vóór de eerste toegang op afstand</h3><p>PIM heeft het gemeenschappelijke beheerderswachtwoord verwijderd en voorkomt dat een leeg wachtwoord beheerderstoegang geeft. Bij een update kunnen bestaande wachtwoorden en toegangsrechten actief blijven.</p><p>Gebruik <code>password &lt;secret&gt;</code> via USB met 8 tot 15 willekeurige ASCII-tekens. De console toont het antwoord in leesbare tekst. Controleer ook je bestaande toegangsrechten.</p>
+<div class="refs"><a href="#acces">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/examples/simple_repeater/MyMesh.cpp">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-pays" id="ligne-pays">Landprofielen</a></th>
+<td data-version="MeshCore 1.19.0">Je moet de radio-instellingen en regio’s apart instellen.</td>
+<td data-version="PIM Mesh RC6">Vier profielen via USB voor België, Frankrijk, Luxemburg en Nederland.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-pays"><td colspan="4">
+<div class="spread">
+<figure><div class="photo usb"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 15, USB-C-aansluiting onder het paneel."><i aria-hidden="true"></i></div><figcaption>Nummer 15, USB-C-aansluiting onder het paneel.</figcaption></figure>
+<div><h3>Een profiel toepassen met één commando</h3><p>PIM combineert modulatie, frequentie en regio’s. Het Belgische profiel stelt ook de limieten voor het doorsturen in. Als je een ander profiel kiest, blijven die limieten behouden.</p><p>Met <code>country be</code> stel je bijvoorbeeld het Belgische profiel in. Controleer het antwoord, voer <code>reboot</code> uit en controleer daarna met <code>get radio</code>. Ga altijd na welke radioregels ter plaatse gelden.</p>
+<div class="refs"><a href="#profils">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="pim">
+<th scope="row"><a href="#vue-decouverte" id="ligne-decouverte">Antwoord op een zoekverzoek</a></th>
+<td data-version="MeshCore 1.19.0">Willekeurige wachttijd die afhangt van de zendtijd en de ingestelde vertraging.</td>
+<td data-version="PIM Mesh RC6">Willekeurige wachttijd van maximaal 4 s.</td>
+<td data-label="Herkomst"><span class="by pim">PIM</span></td></tr>
+<tr class="story" id="vue-decouverte"><td colspan="4">
+<div class="spread">
+<figure><div class="photo panel"><img loading="lazy" src="../../sensecap/panel.png" alt="Zonnepaneel en bevestiging van de P1-Pro aan een mast."><i aria-hidden="true"></i></div><figcaption>De P1-Pro op zijn steun, met het paneel naar de hemel gericht.</figcaption></figure>
+<div><h3>Antwoorden terwijl het andere toestel nog luistert</h3><p>PIM begrenst de willekeurige wachttijd vóór een antwoord op een zoekverzoek. Daar komen de drukte op het kanaal en de zendtijd nog bij. De limiet geldt niet voor de totale vertraging of voor het doorsturen van gewone berichten.</p><p>Laat een tweede toestel dat je mag gebruiken naar knooppunten zoeken en kijk of de P1-Pro verschijnt.</p>
+<div class="refs"><a href="#voisins">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/helpers/PimRepeater.h">RC6-broncode</a></div>
+</div></div></td></tr>
+<tr class="subject" data-origin="mc">
+<th scope="row"><a href="#vue-correctifs" id="ligne-correctifs">Pakketten en toegangsrechten</a></th>
+<td data-version="MeshCore 1.19.0">Versie van vóór de hier vermelde correcties.</td>
+<td data-version="PIM Mesh RC6">Uitgebreidere controle van pakketten en toegangsrechten.</td>
+<td data-label="Herkomst"><span class="by mc">MeshCore</span></td></tr>
+<tr class="story" id="vue-correctifs"><td colspan="4">
+<div class="spread">
+<figure><div class="photo board"><img loading="lazy" src="../../sensecap/cells.png" alt="Printplaat van de P1-Pro onder de batterijcellen."><i aria-hidden="true"></i></div><figcaption>De printplaat van de repeater onder het batterijvak.</figcaption></figure>
+<div><h3>Pakketten en wijzigingen in toegangsrechten verwerken</h3><p>PIM neemt van MeshCore de controles op pakketgrootte over, samen met correcties voor de hopteller, het vrijgeven van pakketgeheugen en de berekening van de beschikbare zendtijd. Het commando voor toegangsbeheer weigert ook een leeg sleutelvoorvoegsel.</p><p>De correcties zijn ingebouwd. Je hoeft niets extra in te stellen.</p>
+<div class="refs"><a href="#voisins">Bekijk de handleiding</a><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/sensecap/kit/sources/src/Dispatcher.cpp">RC6-broncode</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3960">MeshCore #3960</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3871">MeshCore #3871</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3839">MeshCore #3839</a><a href="https://github.com/meshcore-dev/MeshCore/issues/1654">MeshCore #1654</a><a href="https://github.com/meshcore-dev/MeshCore/issues/1664">MeshCore #1664</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3975">MeshCore #3975</a><a href="https://github.com/meshcore-dev/MeshCore/issues/3990">MeshCore #3990</a></div>
+</div></div></td></tr>
+</tbody>
+</table>
+<p class="basis"><strong>Hoe lees je de kolom ‘Herkomst’?</strong> PIM staat voor eigen ontwikkeling binnen het project. Waar PIM en de community samen vermeld staan, licht de fiche toe wie het oorspronkelijke idee of de module leverde en wie de integratie verzorgde. MeshCore duidt op een overgenomen correctie uit het oorspronkelijke project. ‘Al aanwezig’ betekent dat de functie behouden is.</p>
+<a class="next" href="#boitier">Ga naar de gids voor de behuizing ↓</a>
+</section>
+<section class="chapter" id="boitier">
+<p class="tag">01 &nbsp; / &nbsp; Onder het paneel</p>
+<h2>Wat betekenen de leds?</h2>
+<p class="intro">Kies een toestand en speel de reeks af. De nummering komt van Seeed Studio.</p>
+<div class="pair">
+<figure>
+<div class="device" id="face">
+<img src="../../sensecap/device.png" alt="Onderkant, van links naar rechts de knoppen PWR 7, RST 8 en USR 9, de leds 10 tot 14 en de USB-C-aansluiting 15">
+<i class="lamp blue"></i><i class="lamp white"></i><i class="spot"></i>
+</div>
+<figcaption>Simulatie van RC6 op een afbeelding van de fabrikant · Helderheid ter illustratie</figcaption>
+<div class="keys"><span>7 · PWR</span><span>8 · RST</span><span>13 · Blauw</span><span>14 · Wit</span><span>15 · USB-C</span></div>
+</figure>
+<div>
+<div id="controls" hidden><div class="buttons"><button data-mode="boot" data-title="Wit en blauw gedurende één seconde" data-note="Bij het opstarten gaan beide leds tegelijk branden. Kies ‘In werking’ om te zien hoe de witte led daarna knippert." aria-pressed="true">Opstarten</button><button data-mode="live" data-title="Om de vijf seconden een korte witte flits" data-note="Led 14 licht telkens 100 ms op met verminderde helderheid. De simulatie toont twee flitsen." aria-pressed="false">In werking</button><button data-mode="tx" data-title="Blauw tijdens het zenden" data-note="Led 13 brandt terwijl de repeater een pakket verzendt. Hoe lang dat duurt, hangt af van het bericht. De simulatie zendt geen radiosignaal uit." aria-pressed="false">Zenden</button><button data-mode="stop" data-title="Ingedrukt houden, daarna zes flitsen" data-note="Druk tweemaal kort op PWR en houd de knop de derde keer vijf seconden ingedrukt. De witte led blijft dan branden. Daarna knipperen beide leds zes keer." aria-pressed="false">Uitschakelen</button></div>
+<div class="demo" aria-live="polite"><h3 id="mode"></h3><p id="explain"></p></div>
+<button id="play">Reeks afspelen</button></div>
+<noscript>Bij het opstarten branden beide leds één seconde. Daarna licht de witte led om de vijf seconden even op. De blauwe led geeft aan dat de radio zendt. Bij het uitschakelen knipperen beide leds zes keer.</noscript>
+<details id="geste"><summary>Onbedoeld uitschakelen voorkomen</summary><p>Eén keer lang indrukken volstaat niet meer. Druk twee keer kort op PWR (telkens maximaal 0,8 s, met maximaal 1,5 s tussen twee keer drukken). Hou de knop de derde keer 5 s ingedrukt. De witte led blijft branden zolang je de knop ingedrukt houdt. Laat eerder los om te annuleren. Beide leds knipperen zes keer om het uitschakelen te bevestigen.</p><p>Typ in de USB-console <code>poweroff</code> en daarna <code>poweroff confirm</code>. Je hebt de knop nodig om het toestel weer aan te zetten. Doe deze test alleen als je bij de knop kunt.</p></details>
+<details id="activite"><summary>Laden, activiteit en ontvangst uit elkaar houden</summary><p>De leds 10 tot 12 geven aan of de batterij oplaadt, volledig opgeladen is en of er licht op het paneel valt. De witte puls geeft aan dat het programma draait. De blauwe led geeft aan dat de radio zendt. Raadpleeg de diagnose en test met een tweede toestel om de ontvangst te controleren.</p></details>
+</div></div></section></div>
+<div class="band"><section class="chapter wrap" id="radio">
+<p class="tag">02 &nbsp; / &nbsp; Antenne en SX1262-ontvanger</p>
+<h2>De ontvangst hervatten na een onderbreking</h2>
+<p class="intro">RC6 controleert of de chip aangeeft dat hij in ontvangstmodus staat. De tellers tonen hoe vaak de ontvanger opnieuw is gestart. Test met een tweede toestel om na te gaan of berichten correct worden gedecodeerd.</p>
+<div class="pair reverse">
+<figure><div class="antenna"><img loading="lazy" src="../../sensecap/kit.png" alt="Montageset, USB-C-kabel, zwarte antenne en paneel van de Solar Node op een tafel"><span>05 &nbsp; LoRa-antenne</span></div>
+<figcaption>De antenne ligt tussen de kabel en het paneel. Sluit ze aan voordat je de repeater van stroom voorziet.</figcaption>
+<div class="flow"><span>Controle<br><b>10 s</b></span><span>2e fout<br><b>RX herstarten</b></span><span>3e fout<br><b>Radio resetten</b></span></div></figure>
+<div>
+<details id="diagnostic" open><summary>De radiodiagnose aflezen</summary><p>Voer <code>get radio.diag</code> twee keer uit in de USB-console, met enkele minuten ertussen. <code>deaf</code> telt hoe vaak de ontvangst na een storing opnieuw is gestart. <code>resets</code> toont het aantal resets, de duur van de laatste reset en die van de langste reset in microseconden. <code>wake</code> telt de extra pogingen om de radio te wekken.</p><p>De controle gebeurt wanneer de radio beschikbaar is. Eén afzonderlijke fout wordt getolereerd. De teller meet geen pakketverlies of bereik.</p></details>
+<details id="protection"><summary>Omgaan met een sterk signaal in de buurt</summary><p>Met <code>get radio.guard</code> bekijk je de beveiligingsinstelling. Met <code>set radio.guard a3</code> herstel je de standaardinstelling. Probeer op dezelfde plaats en met dezelfde antenne <code>set radio.guard b5</code> of <code>set radio.guard off</code> om te vergelijken. Lees de instelling na de herstart opnieuw uit.</p><p>De standaardversie voor de SenseCAP gebruikt al de verhoogde ontvangstversterking van de SX1262. Extra decibels of kilometers zijn niet gegarandeerd. De waarden bij <code>gain</code>, <code>a3</code> en <code>b5</code> zijn registerwaarden.</p></details>
+<details id="balayage"><summary>Ruis opsporen op 12 frequenties</summary><p>Gebruik op de werkbank <code>radio.scan 863 600</code> om te luisteren vanaf 863 MHz in stappen van 600 kHz. De repeater verlaat zijn gebruikelijke kanaal ongeveer één seconde. Probeer het later opnieuw als de radio bezet is.</p><p>Elk waardenpaar geeft de mediaan en de piek in dBm weer, zonder minteken. Voor één meetpunt zou je bijvoorbeeld <code>98/82</code> kunnen zien. Dit is een fictief voorbeeld.</p>
+<div class="bar">Mediaan −98 dBm<i></i>Piek −82 dBm<i></i><small>Voorbeeldschaal van −120 tot −60 dBm</small></div></details>
+<details id="calibration"><summary>Wat RC6 verandert bij een reset van de radio</summary><p>Bij een reset van de versterkingsregeling wijzigt RC6 de volgorde waarin de radio in slaapstand gaat en weer ontwaakt. De software stelt de externe klok (TCXO) vóór de kalibratie opnieuw in en past ook de stroom- en zendlimieten opnieuw toe. Bij een nieuwe installatie is het interval 4 s. Een eerdere instelling kan behouden blijven.</p><p>Bekijk <code>err</code> en de tijden bij <code>resets</code> in de uitvoer van <code>get radio.diag</code>. De ruismeting begint zodra de ontvanger stabiel is. De ontvangstlus verwerkt ook een frame dat tijdens een overgang binnenkomt.</p></details>
+<details id="voisins"><summary>Knooppunten zoeken en pakketten beheren</summary><p>De extra willekeurige wachttijd voor een antwoord op een zoekverzoek bedraagt maximaal 4 s. De totale tijd hangt ook af van de drukte op het kanaal. Test dit door vanaf een ander toegestaan knooppunt naar toestellen te zoeken.</p><p>RC6 neemt verbeteringen van MeshCore over voor het pakketgeheugen, de hopteller, de groottecontroles en de berekening van de beschikbare zendtijd. Die werken automatisch.</p></details>
+</div></div></section></div>
+<section class="chapter wrap" id="energie">
+<p class="tag">03 &nbsp; / &nbsp; In de behuizing</p>
+<h2>De batterij sparen op bewolkte dagen</h2>
+<p class="intro">Als de spanning daalt, kan de P1-Pro het doorsturen van berichten van andere knooppunten onderbreken. De repeater zelf blijft bereikbaar. Deze optie staat standaard uit.</p>
+<div class="pair">
+<figure><img class="cells" loading="lazy" src="../../sensecap/cells.png" width="2440" height="1446" alt="Vier blauwe batterijcellen met de gps-module bovenaan in de geopende behuizing">
+<figcaption>Binnenkant van de Solar Node. Je voert de commando’s via USB uit zonder het toestel te openen.</figcaption>
+<div class="scale"><span>&lt; 3,40 V<b>Pauze</b></span><span>Daartussen<b>Status behouden</b></span><span>≥ 3,60 V<b>Hervatten</b></span></div></figure>
+<div>
+<details id="pause" open><summary>Automatische pauze inschakelen</summary><p>Typ <code>get bat.gate</code> om de drempelwaarden en de status te bekijken. Schakel de functie in met <code>set bat.gate on</code> en controleer opnieuw. Met <code>set bat.gate off</code> keer je terug naar de oorspronkelijke werking.</p><p>Er zijn zes opeenvolgende metingen aan dezelfde kant van de drempel nodig, telkens met 10 s ertussen. Tussen de drempels blijft de status ongewijzigd. Tijdens een pauze kan ook een reeks ongeldige metingen het doorsturen weer activeren. Deze instelling schakelt de voeding niet uit.</p></details>
+<details id="horloge"><summary>De tijd herstellen na een stroomonderbreking</summary><p>Typ <code>clock</code> na de herstart. RC6 herstelt het opgeslagen tijdstip als dat aannemelijk en recenter is dan de tijd op de klok. De dagelijkse opslag gebeurt pas vanaf 3,50 V. Ook als je het toestel zelf uitschakelt, slaat de repeater de geldige tijd op.</p><p>Je moet nog corrigeren voor de tijd dat het toestel uit stond. Loopt de opgeslagen tijd te ver voor, dan wist <code>clkreboot</code> het opgeslagen tijdstip en start de repeater opnieuw op. Zet de klok daarna gelijk en controleer de tijd.</p></details>
+<details id="securite"><summary>Instellingen behouden en herstellen na een blokkering</summary><p>RC6 probeert een tijdelijke kopie van de voorkeuren, regio’s en toegangsrechten te maken en controleert de grootte ervan. Bij ruimtegebrek kan de software het pakketlogboek verwijderen en de gegevens rechtstreeks wegschrijven. Bij het uitschakelen bewaart het toestel ook recente aanmeldingen. Bewaar zelf een back-up.</p><p>Een hardwaretimer uit MeshCore start de printplaat opnieuw op als het programma de timer 30 s lang niet reset. Deze versie bevat ook de MeshCore-correcties voor de tijdafwijking wanneer de teller overloopt en voor het beheer van toegangsrechten. Je hoeft niets extra in te stellen.</p></details>
+</div></div></section>
+<div class="night"><section id="installer" class="chapter wrap">
+<p class="tag">04 &nbsp; / &nbsp; Installatie op de werkbank</p><h2 id="uf2">Je P1-Pro voorbereiden</h2>
+<div>
+<p class="intro">Je browser maakt het bestand klaar dat je via USB-C naar de <strong>SenseCAP Solar Node P1-Pro 868 MHz</strong> kopieert. Eén klik volstaat. Je hoeft geen software te installeren of te compileren. Laat de repeater tijdens het downloaden losgekoppeld.</p>
+<div class="actions"><button type="button" class="btn" id="build-uf2" data-files="../../sensecap/uf2/" disabled>RC6 downloaden als UF2 <span aria-hidden="true">↓</span></button><a href="../../sensecap/uf2/SHA256SUMS">SHA-256 van het UF2-bestand</a></div>
+<p role="status" id="progress" data-unsupported="Deze browser kan het bestand niet controleren. Open deze pagina via HTTPS in een recente browser of gebruik de broncodekit." data-checking="De onderdelen van PIM en Adafruit worden gecontroleerd…" data-building="Het UF2-bestand wordt aangemaakt en gecontroleerd…" data-ready="Bestand gecontroleerd. Start de download niet vanzelf? Gebruik dan de link hieronder." data-invalid="De controlesom klopt niet. De download is geblokkeerd. Vernieuw de pagina en probeer het opnieuw." data-unavailable="Een onderdeel is niet beschikbaar. Controleer je verbinding met GitHub en probeer het opnieuw, of gebruik de broncodekit."></p>
+<a id="save-uf2" hidden>Het gecontroleerde UF2-bestand opslaan</a>
+<noscript>Schakel JavaScript in om het UF2-bestand te verkrijgen of gebruik het broncodepakket.</noscript>
+<p class="terms">Je hebt internet nodig. Zodra je klikt, haalt je browser de <a href="https://github.com/adafruit/Adafruit_nRFCrypto/blob/2be11062ac56cf75a9a8b8ed087ad495421403f4/src/cortex-m4/license.txt">ARM-bibliotheek</a> van Adafruit op via GitHub. De browser koppelt de onderdelen lokaal op je toestel en controleert de uiteindelijke controlesom vóór het downloaden. De browser maakt geen verbinding met de repeater. Met RC6 kun je niet via LoRa updaten.</p>
+<p class="terms">Deze versie gebruikt bibliotheken onder de LGPL, waaronder de Arduino-kern voor nRF52, MicroNMEA en Arduino_LPS22HB. Bekijk de <a href="../../sensecap/uf2/NOTICES.txt">licenties en vermeldingen</a>, de <a href="../../sensecap/uf2/pim-rc6-deps.zip" download>bijbehorende broncode</a> en de <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/uf2">instructies voor wijzigingen en het opnieuw koppelen</a>.</p>
+</div>
+<div class="pair">
+<figure><div class="device ports"><img loading="lazy" src="../../sensecap/device.png" alt="Nummer 8 voor de RST-knop en 15 voor de USB-C-aansluiting"><i></i><i></i></div><figcaption>8 · RST, tweede knop van links &nbsp; / &nbsp; 15 · USB-C</figcaption>
+<p><strong>Alleen voor de SenseCAP Solar Node P1-Pro 868 MHz.</strong> De T-Deck gebruikt <a href="../">PIM Mesh Community</a>. Deze bèta is offline gecompileerd en gecontroleerd. De volledige procedure moet nog op je eigen toestel worden getest.</p></figure>
+<div><details id="sauvegarde" open><summary>1. Het bestand controleren en een back-up maken</summary><p>Het verwachte bestand heet <code>PIM-Mesh-SenseCAP-P1-Pro-v1.19.0-pim1rc6.uf2</code>. Vergelijk bij twijfel de controlesom met de SHA-256 hierboven. Kopieer geen ZIP-bestand naar het toestel.</p><p>Bewaar je vorige firmware, je identiteit en je instellingen. Ga na of je ze kunt herstellen. Kun je niet terug naar de vorige versie, stop dan voordat je de firmware flasht.</p></details>
+<details id="acces"><summary>2. Installeren via USB-C en de toegang controleren</summary><p>Controleer de antenne, de frequentie en het zendvermogen voordat je het toestel aanzet. De radio kan al bij het opstarten een aankondiging uitzenden. Sluit de P1-Pro aan, druk twee keer snel op RST en kopieer alleen het UF2-bestand naar het station van de bootloader. Stop als het station niet verschijnt. Wacht tot de overdracht klaar is en het toestel opnieuw is opgestart.</p><p>Stel de USB-console in op 115200 baud. Typ <code>ver</code> en controleer of je <code>v1.19.0-pim1rc6</code> ziet. Bij een nieuwe installatie blijft de beheerderstoegang geblokkeerd totdat je een wachtwoord instelt. Typ <code>password &lt;secret&gt;</code> en vervang de parameter door 8 tot 15 willekeurige ASCII-tekens. Via de lokale console kun je ook sleutels beheren. Beveilig de toegang. Kies een wachtwoord dat verschilt van het standaardwachtwoord van MeshCore en van de wachtwoorden voor gasten en gebruikers met alleen leesrechten. Je wachtwoord verschijnt in leesbare tekst. Deel de console niet. Controleer bij een update de bestaande toegangsrechten.</p></details>
+<details id="profils"><summary>3. Het netwerkprofiel kiezen</summary><p>Gebruik het commando voor het gewenste netwerk. Dat kan alleen via USB. Controleer of het antwoord bevestigt dat de instellingen zijn opgeslagen. Typ daarna <code>reboot</code> en controleer met <code>get radio</code>.</p>
+<table><caption>869,618 MHz · bandbreedte 62,5 kHz</caption><thead><tr><th>Land</th><th>Commando</th><th>SF · CR</th></tr></thead><tbody><tr><td>België</td><td><code>country be</code></td><td>8 · 4/8</td></tr><tr><td>Frankrijk</td><td><code>country fr</code></td><td>8 · 4/8</td></tr><tr><td>Luxemburg</td><td><code>country lu</code></td><td>8 · 4/8</td></tr><tr><td>Nederland</td><td><code>country nl</code></td><td>7 · 4/5</td></tr></tbody></table>
+<p>De profielen voegen de Europese regio en de regio van het land toe. Het Belgische profiel stelt ook de hashmodus voor het pad in op 1 en de doorstuurlimieten op 10, 4 buiten de regio en 6 voor aankondigingen. Als je van land verandert, worden de vorige limieten niet automatisch hersteld. Toestellen met verschillende modulatieprofielen kunnen niet rechtstreeks met elkaar communiceren. Deze voorinstellingen controleren het toegestane zendvermogen en de lokale regels niet.</p></details>
+<details id="essai"><summary>4. Testen en terugkeren naar de vorige versie</summary><p>Controleer <code>clock</code>, <code>get radio.diag</code> en <code>get bat.gate</code>. Test de communicatie in beide richtingen met een ander toestel dat hetzelfde profiel gebruikt. Start de repeater daarna opnieuw op en lees de instellingen nogmaals uit.</p><p>Druk bij problemen twee keer op RST, kopieer het vorige compatibele UF2-bestand opnieuw naar het toestel en zet je back-up terug. Als het station niet verschijnt, probeer het dan niet te formatteren. Raadpleeg de <a href="https://wiki.seeedstudio.com/get_started_with_meshcore_solar_node/">gids van Seeed Studio</a>.</p></details>
+</div></div></section></div>
+</main>
+<footer class="wrap">
+<h2>Bronnen en credits</h2>
+<p>Wil je de firmware aanpassen of zelf compileren, download dan het <a href="../../sensecap/pim-mesh-rc6.zip" download>RC6-broncodepakket</a> en de <a href="../../sensecap/SHA256SUMS">SHA-256-controlesom</a>. Hiervoor heb je Python 3.9 of hoger, Git en internet nodig. Lees het meegeleverde bestand README.md.</p>
+<p>Onafhankelijk ontwikkeld door PIM Consult op basis van <a href="https://github.com/meshcore-dev/MeshCore/tree/repeater-v1.19.0">MeshCore Repeater 1.19.0</a>. De <a href="https://github.com/pimconsult/pim-mesh-community/tree/main/sensecap/kit">broncode van het pakket</a> valt onder de MIT-licentie. Voor onderdelen van derden gelden hun eigen licenties. Dat je het bestand voor je P1-Pro kunt downloaden, geeft je niet het recht om het verder te verspreiden.</p>
+<p>Afbeeldingen van de Solar Node door <a href="https://wiki.seeedstudio.com/meshtastic_solar_node/">Seeed Studio</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/solar-node.png">Paneel</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/interactive.png">Bediening</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/part-list.png">Set</a> · <a href="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/install-bat-gps.png">Batterij</a>. Volgens de <a href="https://wiki.seeedstudio.com/License/">licentie van de wiki</a> vallen de afbeeldingen en de aanpassingen van PIM (uitsneden, markeringen, bijschriften en simulatie van de leds) onder <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. De uitleg over de leds op deze pagina geldt voor RC6.</p>
+<nav aria-label="Nuttige links"><a href="../">PIM Mesh Community</a><a href="https://github.com/pimconsult/pim-mesh-community">GitHub</a><a href="https://pim-consult.be/#contact">Contact met PIM</a></nav></footer>
+</body></html>
