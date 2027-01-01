@@ -4,6 +4,14 @@
 
 Avant, la démo du T-Deck et le firmware du répéteur se suivaient sans expliquer le rôle de chaque appareil. Les quatre accueils présentent désormais un échange radio sur le terrain, la liaison directe et le relais facultatif. Le visiteur peut trouver un réseau local, envoyer un premier message ou préparer son T-Deck. Le SenseCAP Solar Node P1-Pro et ses liens matériel ont leur propre rubrique. Les liens partagés vers les écrans ouvrent directement la démo. Les aperçus de partage de l’accueil reprennent la scène de terrain. Les guides, fichiers radio et firmwares restent inchangés.
 
+## Community 9.2 · Cartes de rues en Wi-Fi
+
+La 9.1 permettait de télécharger les cartes de pays aux zooms 4 à 10 sur le T-Deck. Pour obtenir les rues, il fallait préparer un ZIP sur ordinateur ou utiliser son propre serveur.
+
+La [9.2](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) ajoute Rues Z15 pour une zone de 2, 4 ou 6 km autour du centre de la carte. Après confirmation, le T-Deck télécharge chez Oxed les tuiles manquantes aux zooms 11 à 15, sans remplacer les fichiers existants. La commande Internet conserve la priorité du serveur personnalisé pour un seul zoom. Les guides en ligne sont à jour dans les quatre langues. Les captures et les PDF archivés correspondent à la 9.1.
+
+Les guides web et PDF de la 9.2 montrent le choix du téléchargement Wi-Fi à partir du rendu LVGL. Les fichiers PDF de la 9.1 restent accessibles aux anciennes adresses.
+
 ## Community 9.1 · Captures et parcours multilingues
 
 Avant, six menus et la mesure GPS restaient en français dans les autres langues. Les huit vues de chaque langue viennent désormais de deux rendus identiques du banc LVGL de Community 9.1. La galerie, les guides HTML et PDF téléchargeables et les aperçus de partage suivent la langue choisie. Les libellés reprennent les menus de l’app. L’accueil rapproche les réseaux locaux et les retours GitHub. Les prérequis et la sauvegarde précèdent le téléchargement. Les références du matériel sont regroupées séparément. Aucun changement de firmware.

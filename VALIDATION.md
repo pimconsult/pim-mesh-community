@@ -2,6 +2,16 @@
 
 [Présentation](README.md) · [Guide terrain](GUIDE.md) · [Site de PIM](https://pim-consult.be/)
 
+## Community 9.2
+
+| Vérification | Résultat et limites |
+| --- | --- |
+| Construction | Deux compilations ESP32-S3 du build 90200. Les applications ne diffèrent que par l’heure de compilation et les contrôles associés. Deux contrôles du format et des exclusions de la version publique. |
+| Cartes réelles | Sur ordinateur, les URL produites par le firmware pour un carré de 2 km à Gembloux ont permis de récupérer 34 PNG chez Oxed en HTTPS avec les autorités de confiance du firmware. Neuf dépassaient l’ancienne limite de 48 Kio. |
+| Parcours sur banc | Deux passages dans les quatre langues, sélection de 2, 4 et 6 km, arrêt, refus des réponses incomplètes, redirection et erreur de débit. Le banc LVGL a rejoué les fichiers réels et vérifié la reprise sans recharger les tuiles présentes. Le transport et la carte SD sont simulés sur ce banc. |
+| T-Deck Plus | Après sauvegarde et vérification, installation dans le premier emplacement, 9.1 conservée dans le second. Deux démarrages, radio en écoute, microSD reconnue, annonces Bluetooth observées. Identité radio et fichiers contrôlés. |
+| À confirmer en utilisation réelle | Le transfert Wi-Fi jusqu’à l’écriture sur microSD avec le T-Deck lui-même, le fonctionnement sous différents points d’accès et l’installation après effacement complet. Le test USB de démarrage ne déclenche aucun téléchargement. |
+
 ## Community 9.1
 
 | Vérification | Résultat et limites |
@@ -45,6 +55,6 @@
 
 ## Distribution
 
-[Télécharger la version 9.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [Sauvegarder et installer](INSTALLATION.md)
+[Télécharger la version 9.2](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [Sauvegarder et installer](INSTALLATION.md)
 
 Le paquet contient l’image d’usine, les licences, les mentions d’attribution et un kit de réédition des liens. Deux reconstructions avec ce kit ont produit des applications ESP32-S3 valides au contrôle de format. Les fichiers de reconstruction sont décrits dans le guide inclus dans l’archive. Les applications reconstruites avec le kit n’ont pas été installées sur le T-Deck.

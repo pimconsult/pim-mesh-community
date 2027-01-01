@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.1 · Field guide
+# PIM Mesh Community 9.2 · Field guide
 
 **[Open the field guide](https://pimconsult.github.io/pim-mesh-community/en/guide/?lang=en)**
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
 
 [Installation and recovery](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Swipe down from the top for shortcuts. Display profiles adjust the screen and al
 
 ## Offline maps by country
 
-[Street maps · Zoom 15](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#streets) · For streets, prepare a local ZIP at zoom 11 to 15 or get an entire country as a ZIP. A standalone PMTiles file will not work.
+[Street maps · Zoom 15](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#streets) · On a computer, prepare a local ZIP for zoom levels 11 to 15 or download an entire country as a ZIP. A standalone PMTiles file will not work. Files in /pimmap take priority over /tiles.
 
-Files under /pimmap take priority. Wi-Fi on the T-Deck running 9.1 provides overview maps at zoom 4 to 10. Prepare street maps here on a computer.
+With version 9.2, your T-Deck can download a 2, 4 or 6 km area around the map centre over Wi-Fi. Select Streets Z15 for street detail. Country maps still cover zoom levels 4 to 10.
+
+![Streets Z15 · Check the centre and width before tapping OK HTTPS. (LVGL 9.2)](streets92.png)
 
 ### Lightweight regional maps · Zoom 4 to 10
 
@@ -80,11 +82,13 @@ Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder
 
 For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.
 
-Use a microSD card, password-protected Wi-Fi and the correct time. Open Tools → SD areas → Countries, select a country and confirm the HTTPS download. For 7 × 5 tiles at the current zoom, choose Regions and favorites → Internet → OK HTTPS. Restart to fill missing tiles. Existing tiles are kept.
+Use a microSD card, password-protected Wi-Fi and the correct time. For your current position, open Tools → SD areas. For a different location, centre the map there and tap SD areas directly on the map. Open Maps / streets → Streets Z15. Check the displayed coordinates, choose a width of 2, 4 or 6 km and tap OK HTTPS. If Wi-Fi is starting, wait for the connection and tap OK HTTPS again.
 
-If Wi-Fi is starting, wait for the connection and tap OK HTTPS or Internet again, depending on the mode. Keep the screen awake during transfer. The catalogue covers zoom levels 4 to 10. Higher levels require your own maps.
+The T-Deck requests missing tiles at zoom levels 11 to 15 from Oxed, up to 180 tiles. If the area exceeds the limit, select a smaller one. Existing files are kept. If you have set a PIN, keep the screen awake. Tap Stop to interrupt the download. Select the same area again to resume.
 
-The map server receives your IP address and the requested tile IDs, which may reveal the area you are viewing.
+For a whole country, select it in Maps / streets and confirm with OK HTTPS. Country maps cover zoom levels 4 to 10. For a 7 × 5 tile area at the current zoom only, open Regions and favorites → Internet → OK HTTPS. If Wi-Fi is starting, wait for the connection and tap Internet again before confirming. At zoom levels 11 to 15, this option uses Oxed by default. Only the Internet option gives priority to a custom server.
+
+For street maps, the Oxed server (tiles.coalition.space) receives your IP address and the requested tile IDs. The T-Deck does not send your precise GPS position for this download. The tile IDs can reveal the area you are viewing.
 
 For custom maps use 256 × 256 PNG tiles licensed for offline storage.
 

@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.1 · Guide terrain
+# PIM Mesh Community 9.2 · Guide terrain
 
 **[Ouvrir le guide terrain](https://pimconsult.github.io/pim-mesh-community/guide/?lang=fr)**
 
 [Français](GUIDE.md) · [Nederlands](nl/GUIDE.md) · [English](en/GUIDE.md) · [Deutsch](de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)
 
 [Installation et restauration](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Glissez depuis le haut pour accéder aux raccourcis. Les profils d’affichage r
 
 ## Cartes hors ligne par pays
 
-[Cartes de rues · Zoom 15](https://pimconsult.github.io/pim-mesh-community/?lang=fr#streets) · Pour les rues, préparez un ZIP local aux zooms 11 à 15 ou téléchargez un pays complet au format ZIP. Le fichier PMTiles seul ne convient pas.
+[Cartes de rues · Zoom 15](https://pimconsult.github.io/pim-mesh-community/?lang=fr#streets) · Sur ordinateur, préparez un ZIP local aux zooms 11 à 15 ou téléchargez un pays complet au format ZIP. Le fichier PMTiles seul ne convient pas. Le dossier /pimmap est prioritaire sur /tiles.
 
-Le dossier /pimmap est prioritaire. Sur le T-Deck, le téléchargement Wi-Fi de la 9.1 fournit les cartes légères aux zooms 4 à 10. Les détails se préparent ici sur ordinateur.
+En Wi-Fi sur le T-Deck, la 9.2 permet de préparer une zone de 2, 4 ou 6 km autour du centre de la carte. Pour les rues, choisissez Rues Z15. Les cartes de pays restent disponibles aux zooms 4 à 10.
+
+![Rues Z15 · Contrôlez le centre et la largeur avant de toucher OK HTTPS. (LVGL 9.2)](streets92.png)
 
 ### Cartes régionales légères · Zooms 4 à 10
 
@@ -80,11 +82,13 @@ Sauvegardez la carte, vérifiez le SHA-256 puis extrayez le ZIP. Copiez le dossi
 
 Pour une même tuile, /pimmap a priorité sur /tiles. Si vous avez déjà téléchargé la zone par Wi-Fi, sauvegardez /pimmap puis actualisez aussi les fichiers correspondants de ce dossier. Ne supprimez pas les autres cartes.
 
-Prévoyez une microSD, un Wi-Fi protégé et une heure correcte. Ouvrez Outils → Zones SD → Pays, choisissez un pays et confirmez le téléchargement HTTPS. Pour une zone de 7 × 5 tuiles au zoom courant, ouvrez Régions et favoris → Internet → OK HTTPS. Relancez pour compléter les tuiles manquantes. Les tuiles existantes sont conservées.
+Prévoyez une microSD, un Wi-Fi protégé et une heure correcte. Pour votre position, ouvrez Outils → Zones SD. Pour un autre lieu, centrez la carte sur ce lieu et touchez Zones SD directement sur la carte. Ouvrez Pays / rues → Rues Z15. Vérifiez les coordonnées affichées, choisissez une largeur de 2, 4 ou 6 km puis touchez OK HTTPS. Si le Wi-Fi démarre, attendez la connexion puis touchez de nouveau OK HTTPS.
 
-Si le Wi-Fi démarre, attendez la connexion puis touchez à nouveau OK HTTPS ou Internet selon le mode choisi. Laissez l’écran actif pendant le transfert. Le catalogue couvre les niveaux 4 à 10. Les niveaux supérieurs nécessitent vos propres cartes.
+Le T-Deck demande à Oxed les tuiles manquantes aux zooms 11 à 15, dans la limite de 180 tuiles. Si la limite est dépassée, réduisez la zone. Les fichiers existants sont conservés. Si un code PIN est défini, gardez l’écran actif. Pour interrompre le transfert, touchez Arrêter. Pour le reprendre, sélectionnez de nouveau la même zone.
 
-Le serveur de cartes reçoit votre adresse IP et les références des tuiles demandées. Celles-ci peuvent révéler la zone consultée.
+Pour un pays entier, choisissez le pays dans Pays / rues et confirmez avec OK HTTPS. Les cartes de pays couvrent les zooms 4 à 10. Pour télécharger uniquement le zoom courant sur 7 × 5 tuiles, ouvrez Régions et favoris → Internet → OK HTTPS. Si le Wi-Fi démarre, attendez la connexion puis touchez Internet avant de confirmer. Aux zooms 11 à 15, cette commande utilise Oxed par défaut. Seule la commande Internet donne priorité à un serveur personnalisé.
+
+Pour les rues, le serveur d’Oxed (tiles.coalition.space) reçoit votre adresse IP et les références des tuiles demandées. Le T-Deck ne transmet pas votre position GPS précise pour ce téléchargement. Les tuiles peuvent révéler la zone consultée.
 
 Pour vos propres cartes, utilisez des PNG de 256 × 256 pixels autorisés pour un usage hors ligne.
 
