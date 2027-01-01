@@ -1,10 +1,10 @@
-# PIM Mesh Community 9.1 · Praxisleitfaden
+# PIM Mesh Community 9.2 · Praxisleitfaden
 
 **[Praxisleitfaden öffnen](https://pimconsult.github.io/pim-mesh-community/de/guide/?lang=de)**
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests und Grenzen (FR)](../VALIDATION.md)
 
 [Installation und Wiederherstellung](INSTALLATION.md)
 
@@ -62,9 +62,11 @@ Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile r
 
 ## Offlinekarten nach Land
 
-[Straßenkarten · Zoom 15](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#streets) · Für Straßen erstellen Sie eine lokale ZIP-Datei mit Zoom 11 bis 15 oder laden ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht.
+[Straßenkarten · Zoom 15](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#streets) · Erstellen Sie am Computer eine lokale ZIP-Datei für Zoomstufen 11 bis 15 oder laden Sie ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht. Dateien unter /pimmap haben Vorrang vor /tiles.
 
-Dateien unter /pimmap haben Vorrang. Über WLAN lädt das T-Deck mit Version 9.1 Übersichtskarten der Zoomstufen 4 bis 10. Erstellen Sie die Detailkarten hier am Computer.
+Mit Version 9.2 lädt das T-Deck über WLAN einen Ausschnitt von 2, 4 oder 6 km um die Kartenmitte. Wählen Sie Straßen Z15 für Straßendetails. Länderkarten decken weiterhin die Zoomstufen 4 bis 10 ab.
+
+![Straßen Z15 · Prüfen Sie Mittelpunkt und Breite vor dem Tippen auf OK HTTPS. (LVGL 9.2)](streets92.png)
 
 ### Kleine Regionalkarten · Zoom 4 bis 10
 
@@ -80,11 +82,13 @@ Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv
 
 Bei gleicher Kachel hat /pimmap Vorrang vor /tiles. Falls Sie das Gebiet bereits per WLAN geladen haben, sichern Sie /pimmap und aktualisieren Sie auch dort die betreffenden Dateien. Behalten Sie andere Karten bei.
 
-Sie benötigen eine microSD, passwortgeschütztes WLAN und die richtige Uhrzeit. Öffnen Sie Werkzeuge → SD-Gebiete → Länder, wählen Sie ein Land und bestätigen Sie den HTTPS-Download. Für 7 × 5 Kacheln in der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Erneut starten, um fehlende Kacheln zu ergänzen. Vorhandene Kacheln bleiben erhalten.
+Verwenden Sie eine microSD, passwortgeschütztes WLAN und die richtige Uhrzeit. Öffnen Sie für Ihren Standort Werkzeuge → SD-Gebiete. Für einen anderen Ort zentrieren Sie die Karte dort und tippen direkt auf der Karte auf SD-Gebiete. Öffnen Sie Land / Wege → Straßen Z15. Prüfen Sie die angezeigten Koordinaten, wählen Sie eine Breite von 2, 4 oder 6 km und tippen Sie auf OK HTTPS. Wenn das WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf OK HTTPS.
 
-Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie je nach Modus erneut auf OK HTTPS oder Internet. Halten Sie das Display während der Übertragung aktiv. Der Katalog deckt Zoomstufen 4 bis 10 ab. Für höhere Stufen benötigen Sie eigene Karten.
+Das T-Deck fordert bei Oxed die fehlenden Kacheln der Zoomstufen 11 bis 15 an, höchstens 180 Kacheln. Wählen Sie bei Überschreitung einen kleineren Ausschnitt. Vorhandene Dateien bleiben erhalten. Wenn Sie eine PIN eingerichtet haben, halten Sie das Display aktiv. Tippen Sie zum Unterbrechen auf Stopp. Wählen Sie zum Fortsetzen denselben Ausschnitt erneut aus.
 
-Der Kartenserver erhält Ihre IP-Adresse und die angeforderten Kachelnummern. Diese können das betrachtete Gebiet erkennen lassen.
+Wählen Sie für ein ganzes Land unter Land / Wege das Land aus und bestätigen Sie mit OK HTTPS. Länderkarten decken die Zoomstufen 4 bis 10 ab. Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.
+
+Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.
 
 Für eigene Karten verwenden Sie PNG-Kacheln mit 256 × 256 Pixeln, die Sie offline speichern dürfen.
 

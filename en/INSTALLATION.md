@@ -1,8 +1,8 @@
-# PIM Mesh Community 9.1 · Installation and recovery
+# PIM Mesh Community 9.2 · Installation and recovery
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
 
 **For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.**
 
@@ -10,9 +10,9 @@
 
 ## Prepare your device
 
-On the GitHub v9.1.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing.
+On the GitHub v9.2.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing.
 
-[PIM-Mesh-Community-9.1-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · `PIM-Mesh-Community-9.1-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.2-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · `PIM-Mesh-Community-9.2-T-Deck-16MB.zip.sha256`
 
 Back up the microSD separately. Keep the flash backup on an encrypted, unshared volume. It contains secrets. Never share it or restore it to another device.
 
@@ -21,13 +21,13 @@ Attach the correct antenna and use a USB data cable with stable power. Close oth
 Compare the ZIP SHA-256 to the release .zip.sha256 file. Unzip and verify the raw image with PowerShell or sha256sum on Linux.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
+Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
 ```
 
 SHA-256 · 16 777 216 B
 
 ```text
-d4fbd906b1417630b93273cbda9db4df090656e562cad6c82e523bf955866f9e
+3d31b2beb5ffbb8e92e36eac5ad8d4320ca881c34e3772ed5872569ab3e4ce54
 ```
 
 ## Back up your T-Deck
@@ -53,8 +53,8 @@ esptool --chip esp32s3 --port PORT verify-flash 0x0 my-tdeck-backup.bin
 Only continue after successful backup verification. Stop on any error. From the extracted directory write only the .factory.bin file at 0x0. Never write a ZIP, object or standalone application at this address.
 
 ```text
-esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
-esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
 ```
 
 Verify all 16 MiB before the first normal boot. Initialisation then modifies storage. Let it finish.
@@ -74,7 +74,7 @@ GPS identifies a geographic area. Several networks may share that area. Before t
 USB check at 115200 baud, command PIM6 followed by a newline
 
 ```text
-PIMPROD 90100
+PIMPROD 90200
 PIMCOMMUNITY T-Deck
 ```
 

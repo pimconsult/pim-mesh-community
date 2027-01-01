@@ -1,8 +1,8 @@
-# PIM Mesh Community 9.1 · Installatie en herstel
+# PIM Mesh Community 9.2 · Installatie en herstel
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests en beperkingen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.2.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · [PIM Consult](https://pim-consult.be/) · [Tests en beperkingen (FR)](../VALIDATION.md)
 
 **Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.**
 
@@ -10,9 +10,9 @@
 
 ## Het toestel voorbereiden
 
-Kies in GitHub-release v9.1.0 het ZIP-bestand van PIM Mesh Community voor T-Deck 16 MiB en de bijbehorende SHA-256. De automatische broncodearchieven bevatten geen firmware. Maak eerst een back-up.
+Kies in GitHub-release v9.2.0 het ZIP-bestand van PIM Mesh Community voor T-Deck 16 MiB en de bijbehorende SHA-256. De automatische broncodearchieven bevatten geen firmware. Maak eerst een back-up.
 
-[PIM-Mesh-Community-9.1-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · `PIM-Mesh-Community-9.1-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.2-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.2.0) · `PIM-Mesh-Community-9.2-T-Deck-16MB.zip.sha256`
 
 Maak apart een back-up van de microSD. Bewaar de flashback-up op een versleuteld, niet gedeeld volume. Die bevat geheimen. Deel hem nooit en gebruik hem alleen op het originele apparaat.
 
@@ -21,13 +21,13 @@ Sluit de juiste antenne aan, gebruik een USB-datakabel en een stabiele voeding. 
 Vergelijk de SHA-256 van het ZIP-bestand met het .zip.sha256-bestand van de release. Pak het ZIP-bestand uit en controleer de image met PowerShell of sha256sum onder Linux.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
+Get-FileHash -Algorithm SHA256 .\PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
 ```
 
 SHA-256 · 16 777 216 B
 
 ```text
-d4fbd906b1417630b93273cbda9db4df090656e562cad6c82e523bf955866f9e
+3d31b2beb5ffbb8e92e36eac5ad8d4320ca881c34e3772ed5872569ab3e4ce54
 ```
 
 ## Maak een back-up van uw T-Deck
@@ -53,8 +53,8 @@ esptool --chip esp32s3 --port PORT verify-flash 0x0 my-tdeck-backup.bin
 Ga alleen verder als de back-upcontrole slaagt. Stop bij fouten. Schrijf vanuit de uitgepakte map alleen het bestand .factory.bin op 0x0. Schrijf daar nooit een ZIP, objectbestand of losse toepassing.
 
 ```text
-esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
-esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.1-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT --after no-reset write-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
+esptool --chip esp32s3 --port PORT verify-flash 0x0 PIM-Mesh-Community-9.2-T-Deck-16MB.factory.bin
 ```
 
 Vergelijk de 16 MiB voor de eerste normale start. De initialisatie wijzigt daarna de opslag. Laat deze voltooien.
@@ -74,7 +74,7 @@ Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn.
 USB-controle op 115200 baud, opdracht PIM6 gevolgd door een nieuwe regel
 
 ```text
-PIMPROD 90100
+PIMPROD 90200
 PIMCOMMUNITY T-Deck
 ```
 
