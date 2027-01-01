@@ -1,0 +1,107 @@
+# PIM Mesh Community 9.1 · Veldgids
+
+[Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
+
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests en beperkingen (FR)](../VALIDATION.md)
+
+[Installatie en herstel](INSTALLATION.md)
+
+## Eerste start
+
+De naam is zichtbaar in aankondigingen en kanaalberichten. Behoud de voorgestelde naam of kies een korte bijnaam zoals Lynx-27. Vermijd volledige namen, adressen en telefoonnummers. De naam bewijst de identiteit van een contact niet.
+
+![Bijnaam kiezen, LVGL-test 9.1](start91.png)
+
+Gps en het delen van uw positie zijn afzonderlijke instellingen. Delen is bij de eerste start standaard uitgeschakeld.
+
+Kies bij de eerste configuratie Land / netwerk. Open later Instellingen → Radioprofiel. Blader door de pagina’s, kies het netwerk van uw contactpersonen en bevestig. De taal of kaart bepaalt het radioprofiel niet.
+
+Kies bij de laatste stap verplicht een land of netwerk. Schakel gps in voor Auto GPS.
+
+## Landen en MeshCore-netwerken
+
+![Landen en MeshCore-netwerken](radio91.png)
+
+Auto GPS omvat België, Frankrijk, Luxemburg en Nederland. Controleer in Frankrijk ook de profielen Hauts-de-France, Côte d’Opale en Bretagne. Controleer aan de grens, bij een waarschuwing of buiten dit gebied het netwerk handmatig. Kies Duitsland, Zwitserland of Groot-Brittannië handmatig.
+
+Buiten het gebied behoudt Auto GPS het laatste profiel. Na drie positiebepalingen buiten het gebied verschijnt een waarschuwing. Zonder positiebepaling krijg je geen waarschuwing. De waarschuwing blokkeert het zenden niet.
+
+Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.
+
+- [België · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
+- [Nederland · Mesh-Up](https://www.mesh-up.nl/sf7/)
+- [Luxemburg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
+- [Europees Frankrijk · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
+- [Duitsland · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
+- [Zwitserland · MeshCore Switzerland](https://www.meshcore.ch/regions/)
+- [Groot-Brittannië · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+
+## Profielen op microSD bijwerken
+
+Download een voorbeeld, plaats profiles.txt in de hoofdmap van de microSD en open Instellingen → Radioprofiel → SD. Controleer het voorgestelde netwerk en bevestig uw keuze. Het bestand voegt toegestane opties toe zonder de firmware te wijzigen.
+
+[Zwitserland](../profiles/CH/profiles.txt) · [Groot-Brittannië](../profiles/GB/profiles.txt)
+
+SD vervangt de opgeslagen extra lijst. Het actieve netwerk verandert pas als u een profiel kiest en bevestigt.
+
+Bewaar het oude bestand voor u het vervangt. Gebruik UTF-8 zonder BOM. Zet na de eerste regel één tot vier verschillende codes uit de lijst, één per regel. Voeg geen sleutel of frequentie toe.
+
+`PIM91,1`
+
+`ch-fr` · `ch-de` · `ch-it` · `gb-est` · `gb-sco` · `gb-eng`
+
+## De route voorbereiden
+
+Controleer de antenne en het radioprofiel. Plaats de microSD, open SD-kaart en daarna SD-zones. Schakel gps in en wacht op een geldige positie om metingen te lokaliseren.
+
+Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.
+
+Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de weergave en meldingen. Het Bluetooth-logboek helpt bij de koppeling. Bekijk ook de radioanalyse en de batterij.
+
+## Offlinekaarten per land
+
+Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.
+
+[België](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Nederland](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxemburg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Europees Frankrijk](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Duitsland](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Zwitserland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Verenigd Koninkrijk](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
+
+[Regio’s](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#atlas) · [Grootte, zoom en SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+
+[Made with Natural Earth](https://www.naturalearthdata.com/) · Plaatsnamen bewerkt op basis van [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+
+Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.
+
+Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.
+
+Gebruik een microSD, beveiligde wifi en de juiste tijd. Open Tools → SD-zones → Landen, kies een land en bevestig de HTTPS-download. Kies voor 7 × 5 tegels op het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Start opnieuw om ontbrekende tegels aan te vullen. Bestaande tegels blijven behouden.
+
+Als wifi opstart, wacht dan op de verbinding en tik opnieuw op OK HTTPS of Internet, afhankelijk van de modus. Houd het scherm actief tijdens de overdracht. De catalogus omvat zoomniveaus 4 tot 10. Voor hogere niveaus hebt u eigen kaarten nodig.
+
+De kaartserver ontvangt uw IP-adres en de nummers van de opgevraagde tegels. Die kunnen het bekeken gebied onthullen.
+
+Gebruik voor eigen kaarten PNG-bestanden van 256 × 256 pixels die u offline mag opslaan.
+
+`/tiles/{z}/{x}/{y}.png` → `/tiles/12/2010/1420.png`
+
+De mappen tonen zoomniveaus, zonder dekking van elke plek te garanderen. Controleer vertrek en aankomst op meerdere niveaus. Versleep de kaart en centreer opnieuw voor het hoogste beschikbare detail bij uw positie. Zonder tegels toont de radar bekende repeaters.
+
+## Eén route, twee richtingen
+
+Hoort de repeater u even goed als u hem hoort? De twee metingen kunnen sterk verschillen.
+
+Start de vrije rit via Tools → GPS-rit. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.
+
+Heen meet de ontvangst bij de repeater en Terug die bij de T-Deck. Beide waarden geven de signaal-ruisverhouding in dB. Zonder antwoord blijft onduidelijk in welke richting de verbinding uitviel.
+
+Voorbeeld op dezelfde verbinding, −5 dB heen en −9 dB terug. De signaal-ruisverhouding is lager op de terugweg. Deze waarden geven geen afstand of afleverpercentage aan.
+
+Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.
+
+## Problemen oplossen
+
+De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.
+
+Test eerst een uitwisseling dichtbij. Zonder gps-positie ontbreken de coördinaten. Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.
+
+Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.
+
+[Contact met PIM](https://pim-consult.be/#contact)

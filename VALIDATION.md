@@ -2,6 +2,17 @@
 
 [Présentation](README.md) · [Guide terrain](GUIDE.md) · [Site de PIM](https://pim-consult.be/)
 
+## Community 9.1
+
+| Vérification | Résultat et limites |
+| --- | --- |
+| Construction | Deux compilations ESP32-S3 du build 90100. Hors heure de compilation, empreintes et contrôles associés, les applications concordent. Les deux séries ont rejeté les images volontairement altérées. |
+| Mise à niveau sur T-Deck Plus | Sauvegarde chiffrée relue deux fois. Application 9.1 installée dans le second emplacement, 9.0.1 conservée dans le premier. Identité, réglages et stockage de fichiers vérifiés après redémarrage. Cette procédure interne ne correspond pas à l’installation d’usine proposée au public. |
+| Deux démarrages | Version, validation de l’emplacement, microSD, activité de la radio en réception et annonces Bluetooth contrôlées à chaque démarrage. Ces observations ne mesurent ni la portée ni la stabilité d’une conversation. |
+| Assistant et profils | Parcours simulés dans les quatre langues. Contrôles logiciels du choix manuel et des profils. Ni les réseaux réels dans chaque pays ni le comportement à toutes les frontières n’ont été vérifiés. |
+| Cartes | Deux contrôles du catalogue de sept pays et de 74 régions. Les 3 351 tuiles uniques ont été décodées et comparées aux archives. Les index ont été contrôlés avec des cas invalides. Le transfert Wi-Fi complet sur T-Deck reste à essayer. |
+| Distribution | L’image d’usine a été reconstruite et vérifiée hors appareil. L’application qu’elle contient est celle testée sur le T-Deck Plus. Le premier démarrage après effacement complet n’a pas été essayé sur le matériel en 9.1. |
+
 ## Community 9.0.1
 
 | Vérification | Résultat et limites |
@@ -28,12 +39,12 @@
 
 ## Limites des essais
 
-- L’image d’usine remplace toute la flash. La mise à niveau conservant les données n’est pas couverte.
+- L’image d’usine remplace toute la flash. Sauvegardez vos données avant d’utiliser le paquet public.
 - L’utilisation tactile du premier démarrage et les conversations Bluetooth prolongées restent à évaluer en situation réelle.
 - La portée sur le terrain et l’étalonnage de la jauge avec une référence indépendante ne sont pas certifiés.
 
 ## Distribution
 
-[Télécharger la version 9.0.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.1) · [Sauvegarder et installer](INSTALLATION.md)
+[Télécharger la version 9.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [Sauvegarder et installer](INSTALLATION.md)
 
-Le paquet contient l’image d’usine testée, les licences, les mentions d’attribution et un kit de réédition des liens. Deux reconstructions avec ce kit ont produit des applications ESP32-S3 valides au contrôle de format. Les fichiers de reconstruction sont décrits dans le guide inclus dans l’archive. Seule l’image d’usine fournie a été testée sur le T-Deck.
+Le paquet contient l’image d’usine, les licences, les mentions d’attribution et un kit de réédition des liens. Deux reconstructions avec ce kit ont produit des applications ESP32-S3 valides au contrôle de format. Les fichiers de reconstruction sont décrits dans le guide inclus dans l’archive. Les applications reconstruites avec le kit n’ont pas été installées sur le T-Deck.

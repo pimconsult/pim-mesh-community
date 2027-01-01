@@ -1,52 +1,107 @@
-# Guide terrain de PIM Mesh Community 9.0.1
+# PIM Mesh Community 9.1 · Guide terrain
 
-[Accueil](README.md) · [Galerie des menus](https://pimconsult.github.io/pim-mesh-community/#demo) · [État des essais](VALIDATION.md) · [PIM Consult](https://pim-consult.be/)
+[Français](GUIDE.md) · [Nederlands](nl/GUIDE.md) · [English](en/GUIDE.md) · [Deutsch](de/GUIDE.md)
 
-Pour installer le firmware, commencez par [sauvegarder votre T-Deck](INSTALLATION.md). Pour voir le menu de mesure sans T-Deck, choisissez **Sortie GPS** dans la galerie interactive.
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)
 
-## Quel nom donner au T-Deck ?
+[Installation et restauration](INSTALLATION.md)
 
-Le nom est visible par les personnes qui reçoivent vos annonces ou vos messages sur les canaux. Choisissez un pseudo court et reconnaissable, comme **Lynx-27**. Évitez votre nom complet, votre adresse, votre numéro de téléphone et tout lieu précis. Vous pouvez aussi garder le nom proposé. Ce nom ne prouve pas l’identité de votre correspondant.
+## Premier démarrage
 
-![Écran de choix du pseudo de la 9.0.1, export LVGL avec nom d’exemple](premier-demarrage.png)
+Le nom est visible dans les annonces et les messages de canal. Gardez le nom proposé ou choisissez un pseudo court comme Lynx-27. Évitez les noms complets, adresses ou numéros de téléphone. Ce nom ne prouve pas l’identité de votre correspondant.
 
-## Avant de partir
+![Choix du pseudo, banc LVGL 9.1](start91.png)
 
-1. Vérifiez le modèle de T-Deck, la présence de l’antenne et la compatibilité du profil radio avec les correspondants et les relais que vous souhaitez joindre.
-2. Insérez une microSD lisible et vérifiez sa détection dans **Outils → Carte SD**. La sortie libre écrit son journal sur cette carte.
-3. En haut de l’écran, glissez vers le bas pour ouvrir les raccourcis. Activez le GPS si vous souhaitez localiser les mesures. Attendez une position valide. L’utilisation du GPS et le partage de votre position sont deux réglages distincts.
-4. Si vous préparez un essai à deux, envoyez un court message à proximité puis demandez une réponse. Une réception dans un seul sens ne suffit pas à valider l’échange.
+Le GPS et le partage de position se règlent séparément. Le partage est désactivé par défaut au premier démarrage.
 
-## Préparer la carte
+À la première configuration, choisissez Pays / réseau. Plus tard, ouvrez Réglages → Profil radio. Parcourez les pages, sélectionnez le réseau de vos correspondants, puis validez. Le choix de la langue ou d’une carte ne règle pas la radio.
 
-Utilisez des tuiles PNG de 256 × 256 pixels que vous avez le droit de conserver hors ligne. Respectez le chemin `/tiles/{z}/{x}/{y}.png`. Le dossier `z` représente le niveau de zoom, `x` la colonne et `y` la ligne.
+Le choix du pays ou du réseau est obligatoire à la dernière étape. Activez le GPS si vous souhaitez utiliser Auto GPS.
 
-Par exemple, pour une tuile de niveau 12, colonne 2010 et ligne 1420, le chemin est `/tiles/12/2010/1420.png`. Ces nombres illustrent l’organisation des fichiers.
+## Pays et réseaux MeshCore
 
-- **Carte SD** liste les dossiers de zoom. Si elle affiche `10-12, 14`, le dossier 13 manque.
-- **Zones SD** permet d’examiner la couverture. Vérifiez le départ et l’arrivée à plusieurs niveaux avant de quitter le réseau.
-- Faites glisser la carte avec le doigt, puis touchez **Recentrer**. Avec une position valide, le logiciel recherche le zoom le plus détaillé disponible à cet endroit. Une zone vide peut indiquer qu’une tuile manque même si le dossier existe.
+![Pays et réseaux MeshCore](radio91.png)
 
-## Mesurer un parcours
+Auto GPS couvre la Belgique, la France, le Luxembourg et les Pays-Bas. En France, vérifiez aussi les profils Hauts-de-France, Côte d’Opale et Bretagne. Près d’une frontière, en cas d’avertissement ou hors zone, vérifiez le réseau manuellement. Choisissez manuellement l’Allemagne, la Suisse ou la Grande-Bretagne.
 
-Ouvrez **Outils → Sortie GPS → Démarrer la sortie libre**. Le bouton **Aide** rappelle le principe. Les appels directs aux relais sont programmés à intervalles de 31 à 35 secondes pendant trois heures au maximum. Une radio occupée peut retarder le prochain appel. Vous pouvez verrouiller l’écran.
+Hors zone, Auto GPS conserve le dernier profil et avertit après trois positions hors zone. Sans position, il ne peut pas avertir. Cette alerte ne bloque pas les émissions.
 
-| Indication | Lecture |
-| --- | --- |
-| Aller | Rapport signal sur bruit de l’appel reçu par le relais. |
-| Retour | Rapport signal sur bruit de la réponse reçue par le T-Deck. |
-| Sans réponse | L’échange n’a pas abouti. Impossible de désigner le sens de la perte avec ce seul relevé. |
-| Sans position GPS | Les mesures radio peuvent continuer mais leur emplacement précis manque. |
+Le GPS repère une zone géographique. Plusieurs réseaux peuvent y coexister. Avant d’émettre, comparez les paramètres avec ceux du groupe local et vérifiez les règles en vigueur et la bande de votre matériel. Nos essais ne couvrent pas les liaisons dans chaque pays.
 
-Les valeurs en dB se comparent pour une même liaison. Par exemple, avec −5 dB à l’aller et −9 dB au retour, le retour présente le rapport signal sur bruit le plus faible. Ce n’est ni une distance ni un pourcentage de livraison.
+- [Belgique · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
+- [Pays-Bas · Mesh-Up](https://www.mesh-up.nl/sf7/)
+- [Luxembourg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
+- [France métropolitaine · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
+- [Allemagne · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
+- [Suisse · MeshCore Switzerland](https://www.meshcore.ch/regions/)
+- [Grande-Bretagne · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
 
-Choisissez **Terminer**, confirmez et laissez l’enregistrement se finir. Si le logiciel signale une erreur d’écriture, ne supposez pas que toutes les mesures ont été sauvegardées. Une trace GPS peut révéler votre domicile ou un site sensible. Retirez les coordonnées avant de la partager.
+## Mettre les profils à jour sur microSD
 
-## Comprendre un problème
+Téléchargez un exemple, placez profiles.txt à la racine de la microSD puis ouvrez Réglages → Profil radio → SD. Vérifiez le réseau proposé et validez votre choix. Le fichier ajoute des choix autorisés, sans modifier le firmware.
 
-- **Pas de barres radio** — Vérifiez l’ancienneté de la dernière réception. MeshCore ne maintient pas une connexion permanente à une antenne comme un téléphone mobile.
-- **Relais sans nom** — Une trame peut être reçue sans permettre d’identifier le relais. Consultez l’analyse radio et les contacts.
-- **Bluetooth interrompu** — Notez le modèle du téléphone, son système, l’état de verrouillage et les compteurs du journal avant de redémarrer.
-- **Batterie** — Une mesure pendant l’alimentation USB ne permet pas à elle seule d’étalonner la cellule. Évitez les corrections sans mesure de référence.
+[Suisse](profiles/CH/profiles.txt) · [Grande-Bretagne](profiles/GB/profiles.txt)
 
-[Transmettre un retour à PIM](https://pim-consult.be/#contact) en précisant la version, les étapes et le comportement observé. Ne transmettez ni clé, ni code d’appairage, ni conversation privée.
+SD remplace la liste supplémentaire enregistrée. Le réseau actif ne change que lorsque vous choisissez un profil et validez.
+
+Sauvegardez l’ancien fichier avant de le remplacer. Utilisez du texte UTF-8 sans BOM. Après la première ligne, indiquez un à quatre codes distincts de la liste, un par ligne. N’ajoutez ni clé ni fréquence.
+
+`PIM91,1`
+
+`ch-fr` · `ch-de` · `ch-it` · `gb-est` · `gb-sco` · `gb-eng`
+
+## Préparer le trajet
+
+Vérifiez l’antenne et le profil radio. Insérez votre microSD, ouvrez Carte SD puis Zones SD. Activez le GPS et attendez une position valide pour localiser les mesures.
+
+Citez un message dans votre réponse. Combinez favoris, activité récente, distance GPS et réceptions directes pour retrouver un contact. L’archivage sur microSD est facultatif.
+
+Glissez depuis le haut pour accéder aux raccourcis. Les profils d’affichage règlent l’écran et les alertes. Le journal Bluetooth aide à suivre le jumelage. Consultez aussi l’analyse radio et la batterie.
+
+## Cartes hors ligne par pays
+
+Téléchargez un ZIP pour préparer la microSD sur ordinateur. Ces cartes servent à l’orientation régionale. Elles ne calculent pas d’itinéraires et ne détaillent pas les rues.
+
+[Belgique](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Pays-Bas](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxembourg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [France métropolitaine](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Allemagne](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Suisse](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [Royaume-Uni](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
+
+[Régions](https://pimconsult.github.io/pim-mesh-community/?lang=fr#atlas) · [Tailles, zooms et SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+
+[Made with Natural Earth](https://www.naturalearthdata.com/) · Villes adaptées de [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+
+Sauvegardez la carte, vérifiez le SHA-256 puis extrayez le ZIP. Copiez le dossier tiles à la racine de la microSD. Conservez les fichiers existants sauf si vous souhaitez les remplacer. Pour actualiser un atlas, répétez cette opération avec le nouveau ZIP.
+
+Pour une même tuile, /pimmap a priorité sur /tiles. Si vous avez déjà téléchargé la zone par Wi-Fi, sauvegardez /pimmap puis actualisez aussi les fichiers correspondants de ce dossier. Ne supprimez pas les autres cartes.
+
+Prévoyez une microSD, un Wi-Fi protégé et une heure correcte. Ouvrez Outils → Zones SD → Pays, choisissez un pays et confirmez le téléchargement HTTPS. Pour une zone de 7 × 5 tuiles au zoom courant, ouvrez Régions et favoris → Internet → OK HTTPS. Relancez pour compléter les tuiles manquantes. Les tuiles existantes sont conservées.
+
+Si le Wi-Fi démarre, attendez la connexion puis touchez à nouveau OK HTTPS ou Internet selon le mode choisi. Laissez l’écran actif pendant le transfert. Le catalogue couvre les niveaux 4 à 10. Les niveaux supérieurs nécessitent vos propres cartes.
+
+Le serveur de cartes reçoit votre adresse IP et les références des tuiles demandées. Celles-ci peuvent révéler la zone consultée.
+
+Pour vos propres cartes, utilisez des PNG de 256 × 256 pixels autorisés pour un usage hors ligne.
+
+`/tiles/{z}/{x}/{y}.png` → `/tiles/12/2010/1420.png`
+
+Les dossiers indiquent les zooms présents, sans garantir la couverture de chaque lieu. Contrôlez le départ et l’arrivée à plusieurs niveaux. Déplacez la carte puis touchez Recentrer pour retrouver le meilleur détail disponible à votre position. Sans tuile, le radar situe les relais connus.
+
+## Une sortie, deux sens de réception
+
+Le relais vous entend-il aussi bien que vous l’entendez ? Les deux mesures peuvent être très différentes.
+
+Dans Outils → Sortie GPS, démarrez la sortie libre. Un appel direct aux relais est prévu toutes les 31 à 35 secondes pendant trois heures maximum. Une radio occupée peut retarder un appel. Vous pouvez verrouiller l’écran.
+
+Aller mesure la réception par le relais et Retour celle du T-Deck. Les valeurs sont des rapports signal sur bruit en dB. Sans réponse, on ignore lequel des deux trajets a échoué.
+
+Exemple pour la même liaison, −5 dB à l’aller et −9 dB au retour. Le rapport signal sur bruit est plus faible au retour. Ces valeurs ne mesurent ni distance ni taux de livraison.
+
+Terminez la sortie, confirmez et attendez la fin de l’écriture sur microSD. En cas d’erreur, le journal peut être incomplet. Retirez les coordonnées sensibles avant de le partager.
+
+## Dépannage
+
+Les barres s’effacent quand la mesure vieillit. Leur absence ne signifie pas que tous les relais sont hors de portée. Le nom apparaît si le relais est identifiable.
+
+Testez d’abord un échange à proximité. Sans position GPS, les mesures manquent de coordonnées. Pour une coupure Bluetooth, notez le téléphone, son système, son verrouillage et le journal. Ne corrigez pas la batterie à partir de la seule mesure USB.
+
+Précisez la version, les étapes et le résultat. Ne partagez ni clé, ni code de jumelage, ni conversation privée.
+
+[Contacter PIM](https://pim-consult.be/#contact)

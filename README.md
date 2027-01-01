@@ -1,4 +1,6 @@
-# PIM Mesh Community 9.0.1 pour LILYGO T-Deck
+# PIM Mesh Community 9.1 pour LILYGO T-Deck
+
+[Français](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [Nederlands](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [English](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [Deutsch](https://pimconsult.github.io/pim-mesh-community/de/?lang=de)
 
 Vous utilisez un **SenseCAP Solar Node P1-Pro** ? [Téléchargez la RC6 en UF2 sans compiler](https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2) et consultez le [guide illustré du répéteur](https://pimconsult.github.io/pim-mesh-community/sensecap/). Les fichiers du T-Deck et du répéteur sont incompatibles.
 
@@ -10,19 +12,31 @@ PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio L
 
 **[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
-## [Télécharger Community 9.0.1 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.0.1)
+## [Télécharger Community 9.1 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0)
 
-**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.0.1-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub ne contiennent pas le firmware du T-Deck.
+**L’image d’usine efface les données internes.** Lisez [la procédure de sauvegarde et d’installation](INSTALLATION.md) avant toute écriture. Vérifiez le modèle ESP32-S3, la radio SX1262 et la capacité de 16 Mio. Téléchargez le fichier **PIM-Mesh-Community-9.1-T-Deck-16MB.zip** de la publication et sa somme SHA-256. Les archives de code créées automatiquement par GitHub ne contiennent pas le firmware du T-Deck.
 
 La distribution inclut les licences et le kit de réédition des liens pour Arduino-ESP32 et MicroNMEA sous GNU LGPL. Le code source complet de l’application PIM n’est pas publié.
 
-## Ce qui change en 9.0.1
+## Cartes et réseaux en 9.1
 
-Le premier écran explique comment choisir un nom visible sur le réseau. Après authentification, le T-Deck demande plus tôt au téléphone de tolérer les interruptions radio. Les réponses en attente sont conservées pendant une coupure temporaire des notifications, dans la limite des tentatives prévues.
+Au premier démarrage, sélectionnez le pays et le réseau de vos correspondants. En dehors des zones reconnues par Auto GPS, vérifiez le profil manuellement. Téléchargez les cartes indépendamment du firmware et complétez les tuiles manquantes en Wi-Fi avec le T-Deck.
 
-![Écran de choix du pseudo de la 9.0.1, export LVGL avec nom d’exemple](premier-demarrage.png)
+- [Cartes hors ligne par pays et par région](https://pimconsult.github.io/pim-mesh-community/?lang=fr#atlas)
+- [Communautés, profils radio et exemples de listes sur microSD](https://pimconsult.github.io/pim-mesh-community/?lang=fr#radio)
 
-Les six menus de la galerie proviennent de la version 9.0. Le premier écran ci-dessus est exporté du moteur graphique de la 9.0.1.
+| Langue | Guide terrain | Installation |
+| --- | --- | --- |
+| Français | [Guide](GUIDE.md) | [Installation](INSTALLATION.md) |
+| Nederlands | [Veldgids](nl/GUIDE.md) | [Installatie](nl/INSTALLATION.md) |
+| English | [Field guide](en/GUIDE.md) | [Installation](en/INSTALLATION.md) |
+| Deutsch | [Praxisleitfaden](de/GUIDE.md) | [Installation](de/INSTALLATION.md) |
+
+| Premier démarrage | Profil radio |
+| --- | --- |
+| ![Premier démarrage](start91.png) | ![Choix du profil](radio91.png) |
+
+Ces deux écrans proviennent du banc LVGL de la 9.1. Les données affichées sont des exemples.
 
 ## Ce que vous pouvez faire avec le T-Deck
 
@@ -54,7 +68,7 @@ Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à p
 
 ## Périmètre et matériel
 
-- Le projet vise le **LILYGO T-Deck** avec un profil radio compatible avec vos correspondants. Les autres variantes ne sont pas qualifiées ici.
+- Le projet vise les **LILYGO T-Deck et T-Deck Plus** équipés d’un ESP32-S3, d’une radio SX1262 et de 16 Mio de flash. Seul le T-Deck Plus a été essayé physiquement pour cette version.
 - Le GPS est nécessaire pour géolocaliser les mesures. Le partage de position est désactivé par défaut au premier paramétrage.
 - Prévoyez une **microSD** pour les fonds de carte et la conservation des sorties.
 - Community utilise **MeshCore**. Le pont Duo vers Meshtastic, les photos, la météo de station et les outils de mise à jour internes de PIM sont exclus de cette édition.

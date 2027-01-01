@@ -1,0 +1,1661 @@
+{
+  "countries": [
+    {
+      "bytes": 1760051,
+      "country": "BE",
+      "file": "BE.zip",
+      "id": "BE",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 6,
+        "8": 10,
+        "9": 26,
+        "10": 74
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Belgique",
+      "sha256": "a991283221f555dbee134f60bd41fe42ec22fe512b837db0fe63e45d369fbe54",
+      "tiles": 120
+    },
+    {
+      "bytes": 1348312,
+      "country": "CH",
+      "file": "CH.zip",
+      "id": "CH",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 4,
+        "8": 10,
+        "9": 27,
+        "10": 84
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Suisse",
+      "sha256": "937f51b39f1a4a23af956dfa4b2c10558c53b86e667618536930048c8e80a621",
+      "tiles": 128
+    },
+    {
+      "bytes": 9153346,
+      "country": "DE",
+      "file": "DE.zip",
+      "id": "DE",
+      "levels": {
+        "4": 1,
+        "5": 4,
+        "6": 6,
+        "7": 17,
+        "8": 57,
+        "9": 192,
+        "10": 691
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Allemagne",
+      "sha256": "cd7a0472435b0ea28bea6e29190a3f2a6047affd804b06930b4c3cb4c1eae4d2",
+      "tiles": 968
+    },
+    {
+      "bytes": 7597895,
+      "country": "FR",
+      "file": "FR.zip",
+      "id": "FR",
+      "levels": {
+        "4": 2,
+        "5": 4,
+        "6": 9,
+        "7": 24,
+        "8": 71,
+        "9": 241,
+        "10": 876
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "France métropolitaine",
+      "sha256": "6f6d6b115e445ef59e45a6b81879dd863347a7b6d17740107e5b793eb77682c0",
+      "tiles": 1227
+    },
+    {
+      "bytes": 6016178,
+      "country": "GB",
+      "file": "GB.zip",
+      "id": "GB",
+      "levels": {
+        "4": 3,
+        "5": 3,
+        "6": 9,
+        "7": 23,
+        "8": 67,
+        "9": 207,
+        "10": 668
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Royaume-Uni",
+      "sha256": "6e4a9e3360064c71ed692ce88a5bd54280236ee5f7686343259a68b744fcf74b",
+      "tiles": 980
+    },
+    {
+      "bytes": 283790,
+      "country": "LU",
+      "file": "LU.zip",
+      "id": "LU",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 4,
+        "10": 11
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Luxembourg",
+      "sha256": "e313d52093d063d1b9514d768b11e4b7ca414d8d3d9de8f297571722c209be17",
+      "tiles": 21
+    },
+    {
+      "bytes": 1850843,
+      "country": "NL",
+      "file": "NL.zip",
+      "id": "NL",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 4,
+        "7": 4,
+        "8": 12,
+        "9": 31,
+        "10": 98
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Pays-Bas",
+      "sha256": "058a5920f9b059e022550a3cf8046b74274f497497352610daca7eb18fb6c6cf",
+      "tiles": 151
+    }
+  ],
+  "credits": "CREDITS.txt",
+  "crs": "EPSG:3857",
+  "format": "XYZ 256x256 PNG RGB8",
+  "maxTileBytes": 36903,
+  "maxZoom": 10,
+  "minZoom": 4,
+  "regions": [
+    {
+      "bytes": 197176,
+      "country": "BE",
+      "file": "BE-bruxelles-brussel.zip",
+      "id": "BE-bruxelles-brussel",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bruxelles-Brussel",
+      "sha256": "c5f0441972113bdef2b4538165b7789c146d5de2ba4fc04f627e3aaf58a3b08b",
+      "tiles": 7
+    },
+    {
+      "bytes": 1369413,
+      "country": "BE",
+      "file": "BE-vlaanderen.zip",
+      "id": "BE-vlaanderen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 6,
+        "8": 8,
+        "9": 18,
+        "10": 42
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Vlaanderen",
+      "sha256": "c56c56d44bd6b8b9b6431b46948eae963d7d981028db06171af2a7e3aacb27fd",
+      "tiles": 78
+    },
+    {
+      "bytes": 1268812,
+      "country": "BE",
+      "file": "BE-wallonie.zip",
+      "id": "BE-wallonie",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 4,
+        "8": 8,
+        "9": 18,
+        "10": 49
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Wallonie",
+      "sha256": "100f830ae89f99b16f042af22883d08f921a48b36a534586ce1c025d90fe89fe",
+      "tiles": 83
+    },
+    {
+      "bytes": 365684,
+      "country": "CH",
+      "file": "CH-aargau.zip",
+      "id": "CH-aargau",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 4,
+        "10": 8
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Aargau",
+      "sha256": "87f5b88019f8d8bd6934897327df198b3e24e01a7b2a8c379f7edb14ab20900e",
+      "tiles": 19
+    },
+    {
+      "bytes": 197166,
+      "country": "CH",
+      "file": "CH-appenzell-ausserrhoden.zip",
+      "id": "CH-appenzell-ausserrhoden",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 3
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Appenzell Ausserrhoden",
+      "sha256": "4760bee6bf828bbcc71e9ecb5f1bf93719982f5ac14ce8ba58cefa9bae448d58",
+      "tiles": 9
+    },
+    {
+      "bytes": 197166,
+      "country": "CH",
+      "file": "CH-appenzell-innerrhoden.zip",
+      "id": "CH-appenzell-innerrhoden",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 3
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Appenzell Innerrhoden",
+      "sha256": "4760bee6bf828bbcc71e9ecb5f1bf93719982f5ac14ce8ba58cefa9bae448d58",
+      "tiles": 9
+    },
+    {
+      "bytes": 263799,
+      "country": "CH",
+      "file": "CH-basel-landschaft.zip",
+      "id": "CH-basel-landschaft",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 4,
+        "10": 5
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Basel-Landschaft",
+      "sha256": "386d60ea388167b72032716b991efe2785bbf276db3a96c98ea341766bce13e5",
+      "tiles": 14
+    },
+    {
+      "bytes": 166593,
+      "country": "CH",
+      "file": "CH-basel-stadt.zip",
+      "id": "CH-basel-stadt",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Basel-Stadt",
+      "sha256": "7ea599aa21dd940823638e8fceb29db665ef001c45281da8b03be03cbce9a029",
+      "tiles": 7
+    },
+    {
+      "bytes": 464359,
+      "country": "CH",
+      "file": "CH-bern.zip",
+      "id": "CH-bern",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 3,
+        "8": 5,
+        "9": 9,
+        "10": 19
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bern",
+      "sha256": "d3f46f081248e82e8f334f390b74f0e7ebdf1e73a36dc51b4f33f25dc6a65df6",
+      "tiles": 39
+    },
+    {
+      "bytes": 250774,
+      "country": "CH",
+      "file": "CH-fribourg.zip",
+      "id": "CH-fribourg",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 4,
+        "10": 6
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Fribourg",
+      "sha256": "153a3a850b25d6a4fdbce8d14655cc907d603491132001cea3d50f1715bac768",
+      "tiles": 16
+    },
+    {
+      "bytes": 180877,
+      "country": "CH",
+      "file": "CH-geneve.zip",
+      "id": "CH-geneve",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 3
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Genève",
+      "sha256": "87b10f6be26374abfd3c7c69d293739a21cc737d42e3d901e77665be803f5180",
+      "tiles": 9
+    },
+    {
+      "bytes": 258424,
+      "country": "CH",
+      "file": "CH-glarus.zip",
+      "id": "CH-glarus",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 4,
+        "10": 4
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Glarus",
+      "sha256": "985d1044de61b386ae7538ec260844573683498c79f8051a763c04e0dc409755",
+      "tiles": 15
+    },
+    {
+      "bytes": 323706,
+      "country": "CH",
+      "file": "CH-graubunden.zip",
+      "id": "CH-graubunden",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "9": 7,
+        "10": 22
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Graubünden",
+      "sha256": "96842235e5647f551af698a595c1a1ab8b73afef41587e7f01055ff22e2e2824",
+      "tiles": 37
+    },
+    {
+      "bytes": 208735,
+      "country": "CH",
+      "file": "CH-jura.zip",
+      "id": "CH-jura",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2,
+        "10": 5
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Jura",
+      "sha256": "7827c256d07be663455b47a10815e4796c65f817e40367024212d78b20349329",
+      "tiles": 13
+    },
+    {
+      "bytes": 394549,
+      "country": "CH",
+      "file": "CH-lucerne.zip",
+      "id": "CH-lucerne",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 8
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Lucerne",
+      "sha256": "ef1ad48ec88061750b5afcc25a36776f0ea9ecbde56ee0c18e32d48414a19864",
+      "tiles": 23
+    },
+    {
+      "bytes": 301367,
+      "country": "CH",
+      "file": "CH-neuchatel.zip",
+      "id": "CH-neuchatel",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 4,
+        "9": 4,
+        "10": 6
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Neuchâtel",
+      "sha256": "977749dde86a801f648c82afb4734c4193b7b349dc293854724681d89ef28af4",
+      "tiles": 19
+    },
+    {
+      "bytes": 194902,
+      "country": "CH",
+      "file": "CH-nidwalden.zip",
+      "id": "CH-nidwalden",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 3
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Nidwalden",
+      "sha256": "393139a2f72e135b113cc878b605bde8a03df38ce2ff05101e5c7e3b2e27aa76",
+      "tiles": 12
+    },
+    {
+      "bytes": 205535,
+      "country": "CH",
+      "file": "CH-obwalden.zip",
+      "id": "CH-obwalden",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 6
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Obwalden",
+      "sha256": "68b27439d7d0e6a88dc828a248671a99df490adb592dcd846aa66d6cae5e0bb9",
+      "tiles": 15
+    },
+    {
+      "bytes": 374299,
+      "country": "CH",
+      "file": "CH-sankt-gallen.zip",
+      "id": "CH-sankt-gallen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 5,
+        "10": 11
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Sankt Gallen",
+      "sha256": "bad3acf1fe98d2faa8dde1c0a7359c8caca1b1d17b232ac3f7c5b381895f4dd6",
+      "tiles": 23
+    },
+    {
+      "bytes": 266795,
+      "country": "CH",
+      "file": "CH-schaffhausen.zip",
+      "id": "CH-schaffhausen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 4
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Schaffhausen",
+      "sha256": "ada265237489e880640061a2af1d4b971d14147ebd46773247c090cd2001aa09",
+      "tiles": 13
+    },
+    {
+      "bytes": 321080,
+      "country": "CH",
+      "file": "CH-schwyz.zip",
+      "id": "CH-schwyz",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 3,
+        "8": 3,
+        "9": 3,
+        "10": 5
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Schwyz",
+      "sha256": "2fd130cdb70003469aca3f68c58206cc283f426f87239c2d523860e053272222",
+      "tiles": 17
+    },
+    {
+      "bytes": 210509,
+      "country": "CH",
+      "file": "CH-solothurn.zip",
+      "id": "CH-solothurn",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 2,
+        "10": 5
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Solothurn",
+      "sha256": "a5fc8ab9211cc3023b3913f784e7b67bac42fe1bab27df1035e01162e3f2d087",
+      "tiles": 12
+    },
+    {
+      "bytes": 321778,
+      "country": "CH",
+      "file": "CH-thurgau.zip",
+      "id": "CH-thurgau",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 4,
+        "10": 7
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Thurgau",
+      "sha256": "5b4ff44025303e2327b64b7a6728b8147adac4b23c4328b661c16f42695ea995",
+      "tiles": 16
+    },
+    {
+      "bytes": 316434,
+      "country": "CH",
+      "file": "CH-ticino.zip",
+      "id": "CH-ticino",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "9": 5,
+        "10": 12
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Ticino",
+      "sha256": "754b2aecbfaffda922c85f5cd18bb981ffe58a875723c23aaf965ff020dc8ccf",
+      "tiles": 25
+    },
+    {
+      "bytes": 212086,
+      "country": "CH",
+      "file": "CH-uri.zip",
+      "id": "CH-uri",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 4,
+        "10": 7
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Uri",
+      "sha256": "ddeb47963d86ccedec5155dbaa42f9a8104a1269ecb484d9a0af5dd9f8f6a9db",
+      "tiles": 18
+    },
+    {
+      "bytes": 363928,
+      "country": "CH",
+      "file": "CH-valais.zip",
+      "id": "CH-valais",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 5,
+        "9": 8,
+        "10": 16
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Valais",
+      "sha256": "91df09193886a6103d76d3bc3f5a0d018467e6fc9c3ec3c608f137ed6347290e",
+      "tiles": 34
+    },
+    {
+      "bytes": 336665,
+      "country": "CH",
+      "file": "CH-vaud.zip",
+      "id": "CH-vaud",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 6,
+        "10": 13
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Vaud",
+      "sha256": "75a29ad1afb49d153344032de1b242765e4ff250bdef4437b11e35e9de603df8",
+      "tiles": 25
+    },
+    {
+      "bytes": 258304,
+      "country": "CH",
+      "file": "CH-zug.zip",
+      "id": "CH-zug",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Zug",
+      "sha256": "75784d2e6c1d86bc6421419a1cf6dd52a5a18417d7fa83264ca8ebcbde6aa4b7",
+      "tiles": 11
+    },
+    {
+      "bytes": 386136,
+      "country": "CH",
+      "file": "CH-zurich.zip",
+      "id": "CH-zurich",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 4,
+        "10": 9
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Zürich",
+      "sha256": "814c82d4dc89c9d95e703abfb0650425a59dea110d5a03f28ab4cd1a19ec3a85",
+      "tiles": 20
+    },
+    {
+      "bytes": 1629092,
+      "country": "DE",
+      "file": "DE-baden-wurttemberg.zip",
+      "id": "DE-baden-wurttemberg",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 4,
+        "8": 9,
+        "9": 22,
+        "10": 72
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Baden-Württemberg",
+      "sha256": "630a23bf3b6e01583e8aff9d0ea12e857c1acc297d44b8da72307ea5b86ae849",
+      "tiles": 112
+    },
+    {
+      "bytes": 2418640,
+      "country": "DE",
+      "file": "DE-bayern.zip",
+      "id": "DE-bayern",
+      "levels": {
+        "4": 1,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 14,
+        "9": 46,
+        "10": 147
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bayern",
+      "sha256": "1f424b562b973d22129cd18845241cf32b6531cf64b711903f14ae1ab42fa0cf",
+      "tiles": 220
+    },
+    {
+      "bytes": 285399,
+      "country": "DE",
+      "file": "DE-berlin.zip",
+      "id": "DE-berlin",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 4,
+        "10": 5
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Berlin",
+      "sha256": "c3b5e1dd160365f1456cca4bb71b8cf9bda109880d56873abbfd0119d724c942",
+      "tiles": 17
+    },
+    {
+      "bytes": 961810,
+      "country": "DE",
+      "file": "DE-brandenburg.zip",
+      "id": "DE-brandenburg",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 4,
+        "8": 11,
+        "9": 24,
+        "10": 77
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Brandenburg",
+      "sha256": "121c269445588029f11c0835e0dac41ec76b33185bd257d17108f0d303185c33",
+      "tiles": 120
+    },
+    {
+      "bytes": 206877,
+      "country": "DE",
+      "file": "DE-bremen.zip",
+      "id": "DE-bremen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2,
+        "10": 6
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bremen",
+      "sha256": "d475e8551c0b6d84235cf911469cb7981d66ba7026f48cae1a6b7828f6b7d4dd",
+      "tiles": 14
+    },
+    {
+      "bytes": 230109,
+      "country": "DE",
+      "file": "DE-hamburg.zip",
+      "id": "DE-hamburg",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2,
+        "10": 6
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Hamburg",
+      "sha256": "1eca47962aa96dcaa92aceb26c1e10b9f29a16c0132a141e70bb261a8ecfbac8",
+      "tiles": 14
+    },
+    {
+      "bytes": 1222859,
+      "country": "DE",
+      "file": "DE-hessen.zip",
+      "id": "DE-hessen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 4,
+        "8": 9,
+        "9": 18,
+        "10": 55
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Hessen",
+      "sha256": "ce095c67397e6ddc050a15bfd56744c7d053755a842f0dee00d13093554e41ea",
+      "tiles": 89
+    },
+    {
+      "bytes": 736613,
+      "country": "DE",
+      "file": "DE-mecklenburg-vorpommern.zip",
+      "id": "DE-mecklenburg-vorpommern",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 4,
+        "8": 10,
+        "9": 24,
+        "10": 68
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Mecklenburg-Vorpommern",
+      "sha256": "a7a2596ed4537c36225bbd231483509c3093993b17d96c39d1b03196fdca9914",
+      "tiles": 111
+    },
+    {
+      "bytes": 1849042,
+      "country": "DE",
+      "file": "DE-niedersachsen.zip",
+      "id": "DE-niedersachsen",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 3,
+        "7": 5,
+        "8": 15,
+        "9": 40,
+        "10": 122
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Niedersachsen",
+      "sha256": "7d681efd82569829f652c591a3ea592b21d9d95cf10f03239aa9e8eaa1db8e64",
+      "tiles": 188
+    },
+    {
+      "bytes": 1809627,
+      "country": "DE",
+      "file": "DE-nordrhein-westfalen.zip",
+      "id": "DE-nordrhein-westfalen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 4,
+        "8": 9,
+        "9": 27,
+        "10": 85
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Nordrhein-Westfalen",
+      "sha256": "27ee766dde4bb99ffda73c28c435b0374994a43b941f6e02ac38e633edff4b68",
+      "tiles": 129
+    },
+    {
+      "bytes": 1080309,
+      "country": "DE",
+      "file": "DE-rheinland-pfalz.zip",
+      "id": "DE-rheinland-pfalz",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 3,
+        "8": 6,
+        "9": 18,
+        "10": 51
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Rheinland-Pfalz",
+      "sha256": "18356960a4a9838e5a74d220ecdaec4b396e8122aa1eed4192e671ba652e2a43",
+      "tiles": 81
+    },
+    {
+      "bytes": 324500,
+      "country": "DE",
+      "file": "DE-saarland.zip",
+      "id": "DE-saarland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 4,
+        "10": 11
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Saarland",
+      "sha256": "db1329a62f71adf4359be17b7ebec3e5c324a00efd09b4c3a3d83179563a0ccc",
+      "tiles": 21
+    },
+    {
+      "bytes": 877562,
+      "country": "DE",
+      "file": "DE-sachsen.zip",
+      "id": "DE-sachsen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 3,
+        "8": 6,
+        "9": 16,
+        "10": 52
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Sachsen",
+      "sha256": "4691b6627c3ef2d02f98fce12850a8775a215e297a4b92099cb54ae5bb35c9f0",
+      "tiles": 80
+    },
+    {
+      "bytes": 865466,
+      "country": "DE",
+      "file": "DE-sachsen-anhalt.zip",
+      "id": "DE-sachsen-anhalt",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 4,
+        "7": 4,
+        "8": 8,
+        "9": 18,
+        "10": 55
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Sachsen-Anhalt",
+      "sha256": "2f19f6d08e38da30c3476a9bff87e1e3c4713662b483583b567a2a3996fad6dd",
+      "tiles": 92
+    },
+    {
+      "bytes": 700903,
+      "country": "DE",
+      "file": "DE-schleswig-holstein.zip",
+      "id": "DE-schleswig-holstein",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 4,
+        "8": 8,
+        "9": 19,
+        "10": 55
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Schleswig-Holstein",
+      "sha256": "a9d46a84a048cbeac58357c6d1d9a909dacf3dfc75e560cf989321aafca7a9e1",
+      "tiles": 91
+    },
+    {
+      "bytes": 786147,
+      "country": "DE",
+      "file": "DE-thuringen.zip",
+      "id": "DE-thuringen",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 4,
+        "8": 5,
+        "9": 14,
+        "10": 42
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Thüringen",
+      "sha256": "8dbaeb7fc0844bd935c6463954f67175adf34d621c5f4e4a51e07b7a6455e24c",
+      "tiles": 70
+    },
+    {
+      "bytes": 1271007,
+      "country": "FR",
+      "file": "FR-auvergne-rhone-alpes.zip",
+      "id": "FR-auvergne-rhone-alpes",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 4,
+        "7": 6,
+        "8": 13,
+        "9": 37,
+        "10": 127
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Auvergne-Rhône-Alpes",
+      "sha256": "eab7db90f960dd72615c2682329ef31afd8a591b2f710f0b7ec8271d69621dfc",
+      "tiles": 189
+    },
+    {
+      "bytes": 894710,
+      "country": "FR",
+      "file": "FR-bourgogne-franche-comte.zip",
+      "id": "FR-bourgogne-franche-comte",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 4,
+        "8": 10,
+        "9": 28,
+        "10": 94
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bourgogne-Franche-Comté",
+      "sha256": "7559c5c97d9e3f414d675fe5bc3c1657cf8487a7fdd12b645fb7db057b56468e",
+      "tiles": 140
+    },
+    {
+      "bytes": 528587,
+      "country": "FR",
+      "file": "FR-bretagne.zip",
+      "id": "FR-bretagne",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 8,
+        "9": 22,
+        "10": 62
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Bretagne",
+      "sha256": "20a47d464866ed1565903d2893007749fcf0e2e13c5ee4ea6a19319760726d47",
+      "tiles": 97
+    },
+    {
+      "bytes": 802095,
+      "country": "FR",
+      "file": "FR-centre-val-de-loire.zip",
+      "id": "FR-centre-val-de-loire",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 5,
+        "8": 10,
+        "9": 25,
+        "10": 78
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Centre-Val de Loire",
+      "sha256": "219d5d006cfe94fd82d7ec8852f5d62d2ba47f12f545a063e489f997b2aee996",
+      "tiles": 123
+    },
+    {
+      "bytes": 161534,
+      "country": "FR",
+      "file": "FR-corse.zip",
+      "id": "FR-corse",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 8,
+        "10": 21
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Corse",
+      "sha256": "ec5d7f60b08a528c20321ea93f5eff2449674e3b490f747740d8dedea1a2ab63",
+      "tiles": 35
+    },
+    {
+      "bytes": 1490837,
+      "country": "FR",
+      "file": "FR-grand-est.zip",
+      "id": "FR-grand-est",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 4,
+        "7": 4,
+        "8": 14,
+        "9": 37,
+        "10": 118
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Grand Est",
+      "sha256": "dab740db2298b26fdfc1903ccaf8487e615ca060de4b35d95851c32f3407cc47",
+      "tiles": 180
+    },
+    {
+      "bytes": 1138760,
+      "country": "FR",
+      "file": "FR-hauts-de-france.zip",
+      "id": "FR-hauts-de-france",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 5,
+        "8": 10,
+        "9": 24,
+        "10": 74
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Hauts-de-France",
+      "sha256": "b0e46f0e321f4acc01eb32af3ce5a6ec11c35f96b07046c1e654c2e3c5aaea6e",
+      "tiles": 118
+    },
+    {
+      "bytes": 717200,
+      "country": "FR",
+      "file": "FR-ile-de-france.zip",
+      "id": "FR-ile-de-france",
+      "levels": {
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 4,
+        "8": 4,
+        "9": 10,
+        "10": 30
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Île-de-France",
+      "sha256": "61196835b860ce54d630dda3429e833b441298056fcdd520da8e11086bd2aa4d",
+      "tiles": 53
+    },
+    {
+      "bytes": 825586,
+      "country": "FR",
+      "file": "FR-normandie.zip",
+      "id": "FR-normandie",
+      "levels": {
+        "4": 2,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 10,
+        "9": 24,
+        "10": 71
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Normandie",
+      "sha256": "883a9b94edfb515a915085519068866c03a079477d2ed7c98715734fa8f7a87d",
+      "tiles": 119
+    },
+    {
+      "bytes": 1230668,
+      "country": "FR",
+      "file": "FR-nouvelle-aquitaine.zip",
+      "id": "FR-nouvelle-aquitaine",
+      "levels": {
+        "4": 2,
+        "5": 2,
+        "6": 4,
+        "7": 7,
+        "8": 17,
+        "9": 47,
+        "10": 151
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Nouvelle-Aquitaine",
+      "sha256": "ee66f8b24da4f40e832a591b6282941945dd77c05e4423a6ad5339a1df966345",
+      "tiles": 230
+    },
+    {
+      "bytes": 1060682,
+      "country": "FR",
+      "file": "FR-occitanie.zip",
+      "id": "FR-occitanie",
+      "levels": {
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 6,
+        "8": 13,
+        "9": 36,
+        "10": 122
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Occitanie",
+      "sha256": "65dc8832e4d8be2d9a1845fd355a64af4d10c7d448313702e81cc399d4594141",
+      "tiles": 183
+    },
+    {
+      "bytes": 733720,
+      "country": "FR",
+      "file": "FR-pays-de-la-loire.zip",
+      "id": "FR-pays-de-la-loire",
+      "levels": {
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 3,
+        "8": 7,
+        "9": 25,
+        "10": 73
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Pays de la Loire",
+      "sha256": "f4d61ce6df64e033c4ded9de1aa1add7df643e8b690c711b17aaff3f3aa9361e",
+      "tiles": 114
+    },
+    {
+      "bytes": 851767,
+      "country": "FR",
+      "file": "FR-provence-alpes-cote-d-azur.zip",
+      "id": "FR-provence-alpes-cote-d-azur",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 3,
+        "7": 4,
+        "8": 9,
+        "9": 22,
+        "10": 62
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Provence-Alpes-Côte-d'Azur",
+      "sha256": "1ad08706650f690b56581af025be9030945e67ba7b8e605d5d7212f7294529dd",
+      "tiles": 102
+    },
+    {
+      "bytes": 4158197,
+      "country": "GB",
+      "file": "GB-england.zip",
+      "id": "GB-england",
+      "levels": {
+        "4": 3,
+        "5": 3,
+        "6": 6,
+        "7": 12,
+        "8": 32,
+        "9": 92,
+        "10": 299
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "England",
+      "sha256": "8b14fa119816e9e2cfd196764658f7a8fe6b03917809cfe98a2aa684b68b6385",
+      "tiles": 447
+    },
+    {
+      "bytes": 494685,
+      "country": "GB",
+      "file": "GB-northern-ireland.zip",
+      "id": "GB-northern-ireland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 3,
+        "8": 7,
+        "9": 16,
+        "10": 45
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Northern Ireland",
+      "sha256": "15397eb1493c6296679bcd3c01a17efb05eeb3fff6f778d0a60c3335a41783e7",
+      "tiles": 75
+    },
+    {
+      "bytes": 1453842,
+      "country": "GB",
+      "file": "GB-scotland.zip",
+      "id": "GB-scotland",
+      "levels": {
+        "4": 2,
+        "5": 2,
+        "6": 5,
+        "7": 13,
+        "8": 31,
+        "9": 96,
+        "10": 285
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Scotland",
+      "sha256": "577a19aec750ea51abfaf217778b15e2677fa12893d2bd09f0c997b080c1ee31",
+      "tiles": 434
+    },
+    {
+      "bytes": 855462,
+      "country": "GB",
+      "file": "GB-wales.zip",
+      "id": "GB-wales",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 4,
+        "8": 11,
+        "9": 24,
+        "10": 66
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Wales",
+      "sha256": "64ef171e907182bea8a69cad295b5bd9ae71324e01dc25dd1b473893cabe070e",
+      "tiles": 109
+    },
+    {
+      "bytes": 311630,
+      "country": "NL",
+      "file": "NL-drenthe.zip",
+      "id": "NL-drenthe",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 6,
+        "10": 13
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Drenthe",
+      "sha256": "f805bea386c0256ec3077df6d40f26438894a2cddae5d79a96a1d4b31c1d48d4",
+      "tiles": 25
+    },
+    {
+      "bytes": 492438,
+      "country": "NL",
+      "file": "NL-flevoland.zip",
+      "id": "NL-flevoland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 10
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Flevoland",
+      "sha256": "79f5404fdba691e25bbf2da536a56e8c8248c56d15fc86c3a12c4b395843ca66",
+      "tiles": 28
+    },
+    {
+      "bytes": 331052,
+      "country": "NL",
+      "file": "NL-friesland.zip",
+      "id": "NL-friesland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 4,
+        "9": 10,
+        "10": 20
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Friesland",
+      "sha256": "6aba0f0ec14e8de3ad66edea205dd8aad033438799928c1c975f9b37f7a4ab46",
+      "tiles": 40
+    },
+    {
+      "bytes": 672681,
+      "country": "NL",
+      "file": "NL-gelderland.zip",
+      "id": "NL-gelderland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 3,
+        "7": 3,
+        "8": 3,
+        "9": 7,
+        "10": 21
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Gelderland",
+      "sha256": "ceefa2972a7033a7f26d9ee8e92fc050057b613e2f991756534476d9f17130b8",
+      "tiles": 39
+    },
+    {
+      "bytes": 286059,
+      "country": "NL",
+      "file": "NL-groningen.zip",
+      "id": "NL-groningen",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "9": 7,
+        "10": 14
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Groningen",
+      "sha256": "4f8d574ac1b3db302cb930c5a4d8178da424aa96d9ac75870c76f3caadceec9a",
+      "tiles": 28
+    },
+    {
+      "bytes": 530559,
+      "country": "NL",
+      "file": "NL-limburg.zip",
+      "id": "NL-limburg",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 3,
+        "9": 5,
+        "10": 12
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Limburg",
+      "sha256": "73523b8369437e55fd24c5ec37cb33da0ea6fc8a404367f13e5f8f3c2b58ae7f",
+      "tiles": 26
+    },
+    {
+      "bytes": 732285,
+      "country": "NL",
+      "file": "NL-noord-brabant.zip",
+      "id": "NL-noord-brabant",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 6,
+        "9": 8,
+        "10": 19
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Noord-Brabant",
+      "sha256": "198c7d0cf1c7838646951bdc97538636b90b0fc5be7b95e83af06504778416b9",
+      "tiles": 39
+    },
+    {
+      "bytes": 420452,
+      "country": "NL",
+      "file": "NL-noord-holland.zip",
+      "id": "NL-noord-holland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 6,
+        "10": 16
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Noord-Holland",
+      "sha256": "dbd308aaa103d3c7703c8b3381d69b2b0db37d4e424faedd2cd47ed2bf989407",
+      "tiles": 30
+    },
+    {
+      "bytes": 440063,
+      "country": "NL",
+      "file": "NL-overijssel.zip",
+      "id": "NL-overijssel",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 3,
+        "9": 5,
+        "10": 14
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Overijssel",
+      "sha256": "332f3c7b3eb0183b5f8d83a93a30aa0be19bd6b1d29a7f7c9a46a533083e6320",
+      "tiles": 28
+    },
+    {
+      "bytes": 355724,
+      "country": "NL",
+      "file": "NL-utrecht.zip",
+      "id": "NL-utrecht",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 4,
+        "10": 8
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Utrecht",
+      "sha256": "4b927ae552cba9db46dce5384513b85b594179e57abf33791225d5c995e840ef",
+      "tiles": 17
+    },
+    {
+      "bytes": 327700,
+      "country": "NL",
+      "file": "NL-zeeland.zip",
+      "id": "NL-zeeland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "9": 4,
+        "10": 10
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Zeeland",
+      "sha256": "99c828e71d446a066e4d2aa5d39b14eeb811c9375d60f9105a03b370f8e95e88",
+      "tiles": 21
+    },
+    {
+      "bytes": 395469,
+      "country": "NL",
+      "file": "NL-zuid-holland.zip",
+      "id": "NL-zuid-holland",
+      "levels": {
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 5,
+        "10": 14
+      },
+      "maxZoom": 10,
+      "minZoom": 4,
+      "name": "Zuid-Holland",
+      "sha256": "daa38fa4d41e519895083b82a7b8d4887040149011f1256827be77d89ce75e05",
+      "tiles": 25
+    }
+  ],
+  "sources": {
+    "admin_0_countries": {
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip"
+    },
+    "admin_1_states_provinces": {
+      "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip"
+    },
+    "cities5000": {
+      "sha256": "fceef357d4fd49f2f4411b378cda06049b2369882e429a1089a127daf3dd5c17",
+      "url": "https://download.geonames.org/export/dump/cities5000.zip"
+    },
+    "lakes": {
+      "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip"
+    },
+    "rivers_lake_centerlines": {
+      "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip"
+    },
+    "roads": {
+      "sha256": "880b235383a1e1ccf33f4ea6f82b6755a2ffbce07e3974e412b43e88fe954ae9",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_roads.zip"
+    }
+  },
+  "tileBytes": 24720354,
+  "tiles": 3351,
+  "version": "1.0.0"
+}

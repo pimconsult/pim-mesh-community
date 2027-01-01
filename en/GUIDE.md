@@ -1,0 +1,107 @@
+# PIM Mesh Community 9.1 · Field guide
+
+[Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
+
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)
+
+[Installation and recovery](INSTALLATION.md)
+
+## First start
+
+The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.
+
+![Nickname selection, LVGL test bench 9.1](start91.png)
+
+GPS and location sharing are separate settings. Sharing is off by default at first start.
+
+At first setup choose Country / network. Later, open Settings → Radio profile. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.
+
+The last step requires a country or network choice. Enable GPS to use Auto GPS.
+
+## Countries and MeshCore networks
+
+![Countries and MeshCore networks](radio91.png)
+
+Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.
+
+Outside the covered area, Auto GPS keeps the last profile and warns after three out-of-area fixes. Without a fix there is no warning. The warning does not prevent transmission.
+
+GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.
+
+- [Belgium · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
+- [Netherlands · Mesh-Up](https://www.mesh-up.nl/sf7/)
+- [Luxembourg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
+- [Metropolitan France · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
+- [Germany · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
+- [Switzerland · MeshCore Switzerland](https://www.meshcore.ch/regions/)
+- [Great Britain · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+
+## Update profiles on microSD
+
+Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio profile → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.
+
+[Switzerland](../profiles/CH/profiles.txt) · [Great Britain](../profiles/GB/profiles.txt)
+
+SD replaces the saved extra list. The active network changes only after you select and confirm a profile.
+
+Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.
+
+`PIM91,1`
+
+`ch-fr` · `ch-de` · `ch-it` · `gb-est` · `gb-sco` · `gb-eng`
+
+## Plan your walk
+
+Check your antenna and radio profile. Insert your microSD card and open SD card, then SD areas. Turn GPS on and wait for a valid fix to locate your readings.
+
+Quote a message in your reply. Combine favourites, recent activity, GPS distance and direct receptions to find a contact. You can optionally archive conversations on microSD.
+
+Swipe down from the top for shortcuts. Display profiles adjust the screen and alerts. Use the Bluetooth log to check pairing, or open radio analysis and battery diagnostics.
+
+## Offline maps by country
+
+Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.
+
+[Belgium](https://pimconsult.github.io/pim-mesh-community/maps/BE.zip) · [Netherlands](https://pimconsult.github.io/pim-mesh-community/maps/NL.zip) · [Luxembourg](https://pimconsult.github.io/pim-mesh-community/maps/LU.zip) · [Metropolitan France](https://pimconsult.github.io/pim-mesh-community/maps/FR.zip) · [Germany](https://pimconsult.github.io/pim-mesh-community/maps/DE.zip) · [Switzerland](https://pimconsult.github.io/pim-mesh-community/maps/CH.zip) · [United Kingdom](https://pimconsult.github.io/pim-mesh-community/maps/GB.zip)
+
+[Regions](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#atlas) · [Sizes, zoom levels and SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
+
+[Made with Natural Earth](https://www.naturalearthdata.com/) · Town data adapted from [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+
+Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder to the root of the microSD card. Keep existing files unless you intend to replace them. Repeat with a new ZIP to update an atlas.
+
+For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.
+
+Use a microSD card, password-protected Wi-Fi and the correct time. Open Tools → SD areas → Countries, select a country and confirm the HTTPS download. For 7 × 5 tiles at the current zoom, choose Regions and favorites → Internet → OK HTTPS. Restart to fill missing tiles. Existing tiles are kept.
+
+If Wi-Fi is starting, wait for the connection and tap OK HTTPS or Internet again, depending on the mode. Keep the screen awake during transfer. The catalogue covers zoom levels 4 to 10. Higher levels require your own maps.
+
+The map server receives your IP address and the requested tile IDs, which may reveal the area you are viewing.
+
+For custom maps use 256 × 256 PNG tiles licensed for offline storage.
+
+`/tiles/{z}/{x}/{y}.png` → `/tiles/12/2010/1420.png`
+
+Folders show zoom levels but cannot guarantee local coverage. Check your start and end points at several levels. Drag the map and tap Recenter for the best available detail at your position. The radar can locate known repeaters without tiles.
+
+## One walk, both directions
+
+Can the repeater hear you as well as you can hear it? The readings can be very different.
+
+In Tools → GPS trip, start a free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.
+
+Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.
+
+For example, −5 dB outbound and −9 dB return on the same link indicate a lower signal-to-noise ratio on the return path. These readings do not measure distance or delivery rate.
+
+End the trip, confirm and wait for the microSD write to finish. A write error may leave the log incomplete. Remove sensitive coordinates before sharing it.
+
+## Troubleshooting
+
+Bars fade as the reading ages. Missing bars do not mean every repeater is out of range. A name appears when the repeater can be identified.
+
+Test a nearby exchange first. Without a GPS fix, readings lack coordinates. For Bluetooth drops, note the phone, system, lock state and log. Do not calibrate the battery from a USB reading alone.
+
+Include the version, steps and result. Never share keys, pairing codes or private conversations.
+
+[Contact PIM](https://pim-consult.be/#contact)

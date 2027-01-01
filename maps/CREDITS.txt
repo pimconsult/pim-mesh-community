@@ -1,0 +1,11 @@
+PIM Mesh · Atlas 1.0.0 · XYZ Web Mercator · z4–10
+Orientation régionale uniquement. Ni navigation ni itinéraires.
+Regional overview only. Not suitable for navigation or routing.
+Merge the tiles directory into /tiles on your microSD. Back up existing tiles first.
+Copiez le contenu du dossier tiles dans /tiles sur la microSD après sauvegarde.
+Made with Natural Earth. 1:10m. Public domain. https://www.naturalearthdata.com/
+https://www.naturalearthdata.com/about/terms-of-use/
+Town labels adapted from GeoNames cities5000, https://www.geonames.org/
+Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Data filtered, projected, ranked and rendered by PIM. Names and roads are incomplete.
+Font rendering with DejaVu Sans. No font files included.

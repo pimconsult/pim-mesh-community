@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Community 9.1 · Langues, radio et cartes
+
+La page et ses guides étaient uniquement en français. Ils sont désormais disponibles en français, néerlandais, anglais et allemand avec sélection de langue. La [9.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) ajoute un choix de pays ou de réseau à la configuration initiale et une alerte lorsque le GPS ne reconnaît pas la zone. Le catalogue de cartes par pays et région, les liens vers les communautés et les listes de profils supplémentaires sur microSD complètent les guides.
+
 ## Répéteur RC6 · Téléchargement de l’UF2 depuis le navigateur
 
 Le kit source demandait de compiler localement avec Python et Git. Le [nouveau bouton](https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2) effectue la liaison dans le navigateur avec la bibliothèque ARM d’origine récupérée chez Adafruit. L’UF2 est vérifié avant téléchargement. Les sources correspondantes, les notices et les instructions de réédition des liens sont disponibles dans [sensecap/uf2](sensecap/uf2/). La version radio et la procédure USB restent les mêmes.
