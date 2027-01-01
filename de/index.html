@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PIM Mesh Community 9.1 für LILYGO T-Deck | PIM Consult</title>
+<title>MeshCore auf dem T-Deck · PIM Mesh Community 9.1</title>
 <meta name="description" content="MeshCore-Firmware für T-Deck und T-Deck Plus. Offlinekarten nach Land laden, Funknetz auswählen und den Empfang mit GPS messen.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/de/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/">
@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#102c48">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="PIM Mesh Community 9.1 für LILYGO T-Deck">
+<meta property="og:title" content="MeshCore auf dem T-Deck · PIM Mesh Community 9.1">
 <meta property="og:description" content="MeshCore-Firmware für T-Deck und T-Deck Plus. Offlinekarten nach Land laden, Funknetz auswählen und den Empfang mit GPS messen.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/de/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
@@ -52,12 +52,16 @@
         "de"
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/de/",
-      "description": "MeshCore-Firmware für T-Deck und T-Deck Plus. Offlinekarten nach Land laden, Funknetz auswählen und den Empfang mit GPS messen."
+      "description": "PIM Mesh Community ist eine MeshCore-Firmware für LILYGO T-Deck und T-Deck Plus. Senden Sie Nachrichten über LoRa, nutzen Sie Offlinekarten und prüfen Sie unterwegs die Verbindung zum Repeater.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "softwareHelp": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/de/guide/"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "de",
-      "name": "PIM Mesh Community 9.1 für LILYGO T-Deck",
+      "name": "MeshCore auf dem T-Deck · PIM Mesh Community 9.1",
       "url": "https://pimconsult.github.io/pim-mesh-community/de/",
       "publisher": {
         "@id": "https://pim-consult.be/#pim"
@@ -113,43 +117,69 @@
             "@type": "Answer",
             "text": "Das Foto stammt von LILYGO. Die sechs Menüs der Galerie stammen vom LVGL-Prüfstand der 9.0, die Namenswahl und das Funkprofil aus der 9.1."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Firmware passt zum SenseCAP Solar Node P1-Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die RC6-Beta von PIM Mesh ist für den Solar-Repeater mit 868 MHz bestimmt. Prüfen Sie die LEDs und erstellen Sie die UF2-Datei für die Übertragung per USB-C. Die Datei ist mit dem T-Deck nicht kompatibel."
+          }
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
+      "name": "PIM Mesh RC6",
+      "softwareVersion": "1.19.0-pim1rc6",
+      "operatingSystem": "MeshCore Repeater",
+      "availableOnDevice": "SenseCAP Solar Node P1-Pro 868 MHz",
+      "applicationCategory": "CommunicationApplication",
+      "url": "https://pimconsult.github.io/pim-mesh-community/sensecap/",
+      "downloadUrl": "https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2",
+      "description": "Die RC6-Beta von PIM Mesh ist für den Solar-Repeater mit 868 MHz bestimmt. Prüfen Sie die LEDs und erstellen Sie die UF2-Datei für die Übertragung per USB-C. Die Datei ist mit dem T-Deck nicht kompatibel.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      }
     }
   ]
 }
 </script>
 <script defer src="../lang.js"></script>
 <script defer src="../demo.js"></script>
+<link rel="stylesheet" href="../field.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Zum Inhalt</a>
-<nav class="langs" aria-label="Sprache"><a href=".././?lang=fr" lang="fr" hreflang="fr">Français</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="../en/?lang=en" lang="en" hreflang="en">English</a><a href="../de/?lang=de" lang="de" hreflang="de" aria-current="page">Deutsch</a></nav>
+<nav class="langs" aria-label="Sprache"><a href="../?lang=fr" lang="fr" hreflang="fr">Français</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="../en/?lang=en" lang="en" hreflang="en">English</a><a href="../de/?lang=de" lang="de" hreflang="de" aria-current="page">Deutsch</a></nav>
 <header>
  <a class="brand" href="https://pim-consult.be/"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
  <nav aria-label="Hauptnavigation">
-  <a href="#guide">Praxisleitfaden</a><a href="#atlas">Karten</a><a href="#radio">Netze</a><a href="#version">9.1</a><a href="../sensecap/">Repeater RC6</a><a class="contact" href="https://pim-consult.be/#contact">Kontakt mit PIM</a>
+  <a href="guide/">Praxisleitfaden</a><a href="#atlas">Karten</a><a href="#radio">Netze</a><a href="#version">T-Deck 9.1</a><a class="replink" href="../sensecap/"><span>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6 Beta</span></a><a class="contact" href="https://pim-consult.be/#contact">Kontakt mit PIM</a>
  </nav>
 </header>
 <main id="contenu">
 <div class="hero" id="demo">
  <div class="intro">
   <h1>PIM Mesh<br>Community</h1>
-  <p class="lead">MeshCore-Funk, Karten und GPS auf Ihrem LILYGO T-Deck.</p><p>Senden Sie Nachrichten ohne Mobilfunk. Prüfen Sie unterwegs, wo Sie den Repeater empfangen und wo er Sie empfängt.</p>
+  <p class="lead">Bleiben Sie auch ohne Mobilfunk in Kontakt.</p><p>PIM Mesh Community ist eine MeshCore-Firmware für LILYGO T-Deck und T-Deck Plus. Senden Sie Nachrichten über LoRa, nutzen Sie Offlinekarten und prüfen Sie unterwegs die Verbindung zum Repeater.</p>
   <p class="by">In Belgien entwickelt von <a href="https://pim-consult.be/">PIM Consult</a>.</p>
-  <div class="actions"><a class="cta" href="#guide">Praxisleitfaden öffnen</a><a href="#version">9.1 herunterladen</a></div>
+  <div class="actions"><a class="cta" href="guide/">Praxisleitfaden öffnen</a><a href="#version">9.1 herunterladen</a></div>
   <p class="notice">Werksabbild · Vollständige Sicherung erforderlich</p>
  </div>
  <figure>
   <div class="device">
-   <img class="photo" src="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg" referrerpolicy="no-referrer" alt="Offizielles Foto des T-Deck Plus von LILYGO" width="1000" height="1000">
-   <img id="display" src="../home.png" alt="Startbildschirm, Funkstatus und GPS-Tour" width="320" height="240">
+   <img class="photo" src="../apercu.png" fetchpriority="high" alt="Offizielles Foto des T-Deck Plus von LILYGO" width="1200" height="630">
+   <img id="display" src="radio91.png" alt="Funkprofil · Community 9.1" width="320" height="240">
   </div>
-  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Offizielles Foto des T-Deck Plus von LILYGO</a><br>Französische Menüs aus Community 9.0</figcaption>
+  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Offizielles Foto des T-Deck Plus von LILYGO</a><br>Profil und Spitzname auf Deutsch (9.1) · Weitere Menüs auf Französisch (9.0)</figcaption>
  </figure>
  <div class="picker">
   <strong>Menü auf dem T-Deck Plus anzeigen</strong>
-  <div class="steps" role="group" aria-label="Menü auf dem T-Deck Plus anzeigen" hidden><button type="button" aria-pressed="true" data-screen="home" data-alt="Startbildschirm, Funkstatus und GPS-Tour">Start</button>
+  <div class="steps" role="group" aria-label="Menü auf dem T-Deck Plus anzeigen" hidden><button type="button" aria-pressed="true" data-screen="de/radio91" data-alt="Funkprofil · Community 9.1">Funkprofil</button>
+<button type="button" aria-pressed="false" data-screen="de/start91" data-alt="Spitzname · Community 9.1">Spitzname</button>
+<button type="button" aria-pressed="false" data-screen="home" data-alt="Startbildschirm, Funkstatus und GPS-Tour">Start</button>
 <button type="button" aria-pressed="false" data-screen="quick" data-alt="Helligkeit, Ton, GPS und Sperre">Schnellzugriff</button>
 <button type="button" aria-pressed="false" data-screen="outils" data-alt="Funkanalyse, Verlauf, SD-Gebiete, GPS-Tour, Akku und SD-Karte">Werkzeuge</button>
 <button type="button" aria-pressed="false" data-screen="trip" data-alt="Empfang auf Hin- und Rückweg">GPS-Tour</button>
@@ -159,8 +189,12 @@
   <noscript><a href="#ecrans">Alle Ansichten öffnen</a></noscript>
  </div>
 </div>
+<section id="repeater">
+ <img src="../sensecap/panel.png" width="1399" height="1050" alt="SenseCAP Solar Node P1-Pro">
+ <div><h2>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6 Beta</h2><p>Die RC6-Beta von PIM Mesh ist für den Solar-Repeater mit 868 MHz bestimmt. Prüfen Sie die LEDs und erstellen Sie die UF2-Datei für die Übertragung per USB-C. Die Datei ist mit dem T-Deck nicht kompatibel.</p><div class="actions"><a href="../sensecap/" hreflang="fr">Repeater-Anleitung (FR)</a><a href="../sensecap/#uf2" hreflang="fr">UF2 erstellen (FR)</a></div></div>
+</section>
 <section id="guide">
- <div><h2>Eine Tour, beide Richtungen</h2><p>Empfängt der Repeater Sie genauso gut wie Sie ihn? Die Messwerte können stark voneinander abweichen.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/GUIDE.md">Praxisleitfaden</a> · <a href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung</a></p></div>
+ <div><nav class="jump"><a href="guide/#check">Vor dem Start</a><a href="guide/#message">Erste Nachricht</a><a href="guide/#gps">GPS-Tour</a><a href="guide/#help">Fehlerbehebung</a></nav><h2>Eine Tour, beide Richtungen</h2><p>Empfängt der Repeater Sie genauso gut wie Sie ihn? Die Messwerte können stark voneinander abweichen.</p><p><a href="guide/">Praxisleitfaden öffnen</a> · <a href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung</a></p></div>
  <div><h3>Tour vorbereiten</h3><p>Prüfen Sie Antenne und Funkprofil. Legen Sie die microSD ein und öffnen Sie SD-Karte und dann SD-Gebiete. Schalten Sie GPS ein und warten Sie auf eine gültige Position, um Messwerte zu verorten.</p>
  <h3>Messung starten</h3><p>Starten Sie die freie Tour unter Werkzeuge → GPS-Tour. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</p>
  <h3>Antwort auswerten</h3><p>Der Hinweg misst den Empfang am Repeater, der Rückweg am T-Deck. Beide Werte geben den Signal-Rausch-Abstand in dB an. Fehlt die Antwort, bleibt offen, welche Richtung ausgefallen ist.</p><p>Beenden und bestätigen Sie die Tour. Warten Sie, bis die microSD fertig beschrieben ist. Bei Schreibfehlern kann das Protokoll unvollständig sein. Entfernen Sie sensible Koordinaten vor der Weitergabe.</p></div>
@@ -184,17 +218,17 @@
  <div><h3>Nachrichten und Kontakte</h3><p>Zitieren Sie eine Nachricht in Ihrer Antwort. Kombinieren Sie Favoriten, letzte Aktivität, GPS-Entfernung und direkten Empfang zur Kontaktsuche. Die Archivierung auf microSD ist optional.</p>
  <h3>Einstellungen und Diagnose</h3><p>Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile regeln Bildschirm und Hinweise. Prüfen Sie die Kopplung im Bluetooth-Protokoll oder öffnen Sie Funkanalyse und Akkudiagnose.</p><p>Testen Sie zuerst im Nahbereich. Ohne GPS-Position fehlen Koordinaten. Notieren Sie bei Bluetooth-Abbrüchen Telefon, System, Sperrzustand und Protokoll. Kalibrieren Sie den Akku nicht allein anhand einer USB-Messung.</p></div>
 </section>
-<div class="gallery" id="ecrans"><h2>Französische Menüs aus Community 9.0</h2><p>Diese Ansichten mit 320 × 240 Pixeln stammen vom LVGL-Prüfstand. Uhrzeit und Empfangswerte sind Beispiele. Öffnen Sie eine Ansicht in Originalgröße.</p><div><a href="../home.png"><img src="../home.png" width="320" height="240" alt="Startbildschirm, Funkstatus und GPS-Tour">Start</a>
-<a href="../quick.png"><img src="../quick.png" width="320" height="240" alt="Helligkeit, Ton, GPS und Sperre">Schnellzugriff</a>
-<a href="../outils.png"><img src="../outils.png" width="320" height="240" alt="Funkanalyse, Verlauf, SD-Gebiete, GPS-Tour, Akku und SD-Karte">Werkzeuge</a>
-<a href="../trip.png"><img src="../trip.png" width="320" height="240" alt="Empfang auf Hin- und Rückweg">GPS-Tour</a>
-<a href="../profiles.png"><img src="../profiles.png" width="320" height="240" alt="Profile für Zuhause, draußen, Nacht und Energiesparen">Profile</a>
-<a href="../settings.png"><img src="../settings.png" width="320" height="240" alt="Einstellungen und Tastenkürzel">Einstellungen</a></div></div>
+<div class="gallery" id="ecrans"><h2>Französische Menüs aus Community 9.0</h2><p>Diese Ansichten mit 320 × 240 Pixeln stammen vom LVGL-Prüfstand. Uhrzeit und Empfangswerte sind Beispiele. Öffnen Sie eine Ansicht in Originalgröße.</p><div><a href="../home.png"><img loading="lazy" src="../home.png" width="320" height="240" alt="Startbildschirm, Funkstatus und GPS-Tour">Start</a>
+<a href="../quick.png"><img loading="lazy" src="../quick.png" width="320" height="240" alt="Helligkeit, Ton, GPS und Sperre">Schnellzugriff</a>
+<a href="../outils.png"><img loading="lazy" src="../outils.png" width="320" height="240" alt="Funkanalyse, Verlauf, SD-Gebiete, GPS-Tour, Akku und SD-Karte">Werkzeuge</a>
+<a href="../trip.png"><img loading="lazy" src="../trip.png" width="320" height="240" alt="Empfang auf Hin- und Rückweg">GPS-Tour</a>
+<a href="../profiles.png"><img loading="lazy" src="../profiles.png" width="320" height="240" alt="Profile für Zuhause, draußen, Nacht und Energiesparen">Profile</a>
+<a href="../settings.png"><img loading="lazy" src="../settings.png" width="320" height="240" alt="Einstellungen und Tastenkürzel">Einstellungen</a></div></div>
 <section id="version">
  <div><h2>9.1 herunterladen</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0">Firmware und SHA-256 auf GitHub</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung</a></p></div>
  <div><h3>Sichern Sie Ihr T-Deck</h3><p>Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.</p><p>Das Werksabbild ersetzt alle 16 MiB des internen Speichers. Funkidentität, Kontakte, Gespräche, Kopplungen, Einstellungen und bisherige Software werden gelöscht. Für die Wiederherstellung benötigen Sie Ihre eigene geprüfte Sicherung.</p>
  <h3>Erster Start</h3><p>Der Name ist in Ankündigungen und Kanalnachrichten sichtbar. Behalten Sie den Vorschlag oder wählen Sie einen kurzen Namen wie Lynx-27. Vermeiden Sie vollständige Namen, Adressen und Telefonnummern. Der Name ist kein Identitätsnachweis.</p><p>GPS und Standortfreigabe sind getrennte Einstellungen. Beim ersten Start ist die Freigabe standardmäßig deaktiviert.</p>
- <img src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Namenswahl, LVGL-Prüfstand 9.1">
+ <img loading="lazy" src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Namenswahl, LVGL-Prüfstand 9.1">
  <p>Community nutzt MeshCore. Die private Duo-Brücke zu Meshtastic, Wetterstationsdaten und interne PIM-Updates sind nicht enthalten.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests und Grenzen (FR)</a></p></div>
 </section>
 <section id="questions"><h2>Praktische Fragen</h2><div><details id="disponibilite" open><summary>Wo finde ich die Firmware 9.1?</summary><p>Wählen Sie unter GitHub Release v9.1.0 die ZIP-Datei von PIM Mesh Community für T-Deck 16 MiB und die SHA-256-Prüfsumme. Die automatischen Quellcodearchive enthalten keine Firmware. Sichern Sie Ihr Gerät vor dem Schreiben.</p></details>
@@ -202,7 +236,8 @@
 <details><summary>Brauche ich GPS für Karten?</summary><p>Sie können Karten auf der microSD ohne GPS ansehen. Mit GPS-Empfänger und gültiger Position können Sie die Karte zentrieren und Messwerte verorten.</p></details>
 <details><summary>Warum verschwinden die Empfangsbalken?</summary><p>Die Balken verschwinden mit zunehmendem Alter des Messwerts. Das bedeutet nicht, dass alle Repeater außer Reichweite sind. Ein Name erscheint, wenn sich der Repeater identifizieren lässt.</p></details>
 <details><summary>Funktioniert Community mit Meshtastic?</summary><p>Community nutzt MeshCore. Die private Duo-Brücke zu Meshtastic, Wetterstationsdaten und interne PIM-Updates sind nicht enthalten.</p></details>
-<details><summary>Woher stammen die Bilder?</summary><p>Das Foto stammt von LILYGO. Die sechs Menüs der Galerie stammen vom LVGL-Prüfstand der 9.0, die Namenswahl und das Funkprofil aus der 9.1.</p></details></div></section>
+<details><summary>Woher stammen die Bilder?</summary><p>Das Foto stammt von LILYGO. Die sechs Menüs der Galerie stammen vom LVGL-Prüfstand der 9.0, die Namenswahl und das Funkprofil aus der 9.1.</p></details>
+<details><summary>Welche Firmware passt zum SenseCAP Solar Node P1-Pro?</summary><p>Die RC6-Beta von PIM Mesh ist für den Solar-Repeater mit 868 MHz bestimmt. Prüfen Sie die LEDs und erstellen Sie die UF2-Datei für die Übertragung per USB-C. Die Datei ist mit dem T-Deck nicht kompatibel.</p></details></div></section>
 <section id="pim">
  <h2>Das Projekt bei PIM</h2>
  <div><p><a href="https://pim-consult.be/">PIM Consult</a> ist ein Drohnenintegrator und Berater in Nivelles, Belgien. Unser Team entwickelt die Touch-Oberfläche, Karten und Messwerkzeuge auf Basis von <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a>.</p>

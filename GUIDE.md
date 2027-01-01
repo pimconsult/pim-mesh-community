@@ -1,5 +1,7 @@
 # PIM Mesh Community 9.1 · Guide terrain
 
+**[Ouvrir le guide terrain](https://pimconsult.github.io/pim-mesh-community/guide/?lang=fr)**
+
 [Français](GUIDE.md) · [Nederlands](nl/GUIDE.md) · [English](en/GUIDE.md) · [Deutsch](de/GUIDE.md)
 
 [PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)

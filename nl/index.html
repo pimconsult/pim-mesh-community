@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PIM Mesh Community 9.1 voor LILYGO T-Deck | PIM Consult</title>
+<title>MeshCore op T-Deck · PIM Mesh Community 9.1</title>
 <meta name="description" content="MeshCore-firmware voor T-Deck en T-Deck Plus. Download offlinekaarten per land, kies een radionetwerk en meet de ontvangst met gps.">
 <link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/nl/">
 <link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/">
@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#102c48">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_NL">
-<meta property="og:title" content="PIM Mesh Community 9.1 voor LILYGO T-Deck">
+<meta property="og:title" content="MeshCore op T-Deck · PIM Mesh Community 9.1">
 <meta property="og:description" content="MeshCore-firmware voor T-Deck en T-Deck Plus. Download offlinekaarten per land, kies een radionetwerk en meet de ontvangst met gps.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/nl/">
 <meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
@@ -52,12 +52,16 @@
         "de"
       ],
       "url": "https://pimconsult.github.io/pim-mesh-community/nl/",
-      "description": "MeshCore-firmware voor T-Deck en T-Deck Plus. Download offlinekaarten per land, kies een radionetwerk en meet de ontvangst met gps."
+      "description": "PIM Mesh Community is MeshCore-firmware voor de LILYGO T-Deck en T-Deck Plus. Verstuur berichten via LoRa, bekijk offlinekaarten en test onderweg de verbinding met een repeater.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "softwareHelp": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/nl/guide/"
+      }
     },
     {
       "@type": "FAQPage",
       "inLanguage": "nl",
-      "name": "PIM Mesh Community 9.1 voor LILYGO T-Deck",
+      "name": "MeshCore op T-Deck · PIM Mesh Community 9.1",
       "url": "https://pimconsult.github.io/pim-mesh-community/nl/",
       "publisher": {
         "@id": "https://pim-consult.be/#pim"
@@ -113,43 +117,69 @@
             "@type": "Answer",
             "text": "De foto komt van LILYGO. De zes menu’s komen uit de LVGL-testomgeving van 9.0. Het naamveld en het radioprofiel komen uit 9.1."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Welke firmware is geschikt voor de SenseCAP Solar Node P1-Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De RC6-bèta van PIM Mesh is voor de zonnerepeater op 868 MHz. Leer de leds aflezen en maak het UF2-bestand voor USB-C aan. Dit bestand is niet geschikt voor de T-Deck."
+          }
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/sensecap/#rc6",
+      "name": "PIM Mesh RC6",
+      "softwareVersion": "1.19.0-pim1rc6",
+      "operatingSystem": "MeshCore Repeater",
+      "availableOnDevice": "SenseCAP Solar Node P1-Pro 868 MHz",
+      "applicationCategory": "CommunicationApplication",
+      "url": "https://pimconsult.github.io/pim-mesh-community/sensecap/",
+      "downloadUrl": "https://pimconsult.github.io/pim-mesh-community/sensecap/#uf2",
+      "description": "De RC6-bèta van PIM Mesh is voor de zonnerepeater op 868 MHz. Leer de leds aflezen en maak het UF2-bestand voor USB-C aan. Dit bestand is niet geschikt voor de T-Deck.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      }
     }
   ]
 }
 </script>
 <script defer src="../lang.js"></script>
 <script defer src="../demo.js"></script>
+<link rel="stylesheet" href="../field.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Naar de inhoud</a>
-<nav class="langs" aria-label="Taal"><a href=".././?lang=fr" lang="fr" hreflang="fr">Français</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl" aria-current="page">Nederlands</a><a href="../en/?lang=en" lang="en" hreflang="en">English</a><a href="../de/?lang=de" lang="de" hreflang="de">Deutsch</a></nav>
+<nav class="langs" aria-label="Taal"><a href="../?lang=fr" lang="fr" hreflang="fr">Français</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl" aria-current="page">Nederlands</a><a href="../en/?lang=en" lang="en" hreflang="en">English</a><a href="../de/?lang=de" lang="de" hreflang="de">Deutsch</a></nav>
 <header>
  <a class="brand" href="https://pim-consult.be/"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
  <nav aria-label="Hoofdnavigatie">
-  <a href="#guide">Veldgids</a><a href="#atlas">Kaarten</a><a href="#radio">Netwerken</a><a href="#version">9.1</a><a href="../sensecap/">Repeater RC6</a><a class="contact" href="https://pim-consult.be/#contact">Contact met PIM</a>
+  <a href="guide/">Veldgids</a><a href="#atlas">Kaarten</a><a href="#radio">Netwerken</a><a href="#version">T-Deck 9.1</a><a class="replink" href="../sensecap/"><span>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6-bèta</span></a><a class="contact" href="https://pim-consult.be/#contact">Contact met PIM</a>
  </nav>
 </header>
 <main id="contenu">
 <div class="hero" id="demo">
  <div class="intro">
   <h1>PIM Mesh<br>Community</h1>
-  <p class="lead">MeshCore-radio, kaart en gps op uw LILYGO T-Deck.</p><p>Stuur berichten zonder mobiel netwerk. Ontdek onderweg waar u de repeater hoort en waar de repeater u ontvangt.</p>
+  <p class="lead">Blijf in contact zonder mobiel netwerk.</p><p>PIM Mesh Community is MeshCore-firmware voor de LILYGO T-Deck en T-Deck Plus. Verstuur berichten via LoRa, bekijk offlinekaarten en test onderweg de verbinding met een repeater.</p>
   <p class="by">In België ontwikkeld door <a href="https://pim-consult.be/">PIM Consult</a>.</p>
-  <div class="actions"><a class="cta" href="#guide">Veldgids openen</a><a href="#version">9.1 downloaden</a></div>
+  <div class="actions"><a class="cta" href="guide/">Veldgids openen</a><a href="#version">9.1 downloaden</a></div>
   <p class="notice">Fabrieksimage · Volledige back-up vereist</p>
  </div>
  <figure>
   <div class="device">
-   <img class="photo" src="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg" referrerpolicy="no-referrer" alt="Officiële foto van de T-Deck Plus door LILYGO" width="1000" height="1000">
-   <img id="display" src="../home.png" alt="Startscherm, radiostatus en snelkoppeling naar GPS-rit" width="320" height="240">
+   <img class="photo" src="../apercu.png" fetchpriority="high" alt="Officiële foto van de T-Deck Plus door LILYGO" width="1200" height="630">
+   <img id="display" src="radio91.png" alt="Radioprofiel · Community 9.1" width="320" height="240">
   </div>
-  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Officiële foto van de T-Deck Plus door LILYGO</a><br>Franse menu’s van Community 9.0</figcaption>
+  <figcaption><a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">Officiële foto van de T-Deck Plus door LILYGO</a><br>Profiel en bijnaam in het Nederlands (9.1) · Andere menu’s in het Frans (9.0)</figcaption>
  </figure>
  <div class="picker">
   <strong>Toon een menu op de T-Deck Plus</strong>
-  <div class="steps" role="group" aria-label="Toon een menu op de T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="home" data-alt="Startscherm, radiostatus en snelkoppeling naar GPS-rit">Start</button>
+  <div class="steps" role="group" aria-label="Toon een menu op de T-Deck Plus" hidden><button type="button" aria-pressed="true" data-screen="nl/radio91" data-alt="Radioprofiel · Community 9.1">Radioprofiel</button>
+<button type="button" aria-pressed="false" data-screen="nl/start91" data-alt="Bijnaam · Community 9.1">Bijnaam</button>
+<button type="button" aria-pressed="false" data-screen="home" data-alt="Startscherm, radiostatus en snelkoppeling naar GPS-rit">Start</button>
 <button type="button" aria-pressed="false" data-screen="quick" data-alt="Helderheid, geluid, gps en vergrendeling">Snelle toegang</button>
 <button type="button" aria-pressed="false" data-screen="outils" data-alt="Radioanalyse, historiek, SD-zones, gps-rit, batterij en SD-kaart">Tools</button>
 <button type="button" aria-pressed="false" data-screen="trip" data-alt="Ontvangst op de heen- en terugweg">GPS-rit</button>
@@ -159,8 +189,12 @@
   <noscript><a href="#ecrans">Alle schermen bekijken</a></noscript>
  </div>
 </div>
+<section id="repeater">
+ <img src="../sensecap/panel.png" width="1399" height="1050" alt="SenseCAP Solar Node P1-Pro">
+ <div><h2>Repeater SenseCAP Solar Node <span style="white-space:nowrap">P1-Pro</span> · RC6-bèta</h2><p>De RC6-bèta van PIM Mesh is voor de zonnerepeater op 868 MHz. Leer de leds aflezen en maak het UF2-bestand voor USB-C aan. Dit bestand is niet geschikt voor de T-Deck.</p><div class="actions"><a href="../sensecap/" hreflang="fr">Repeatergids (FR)</a><a href="../sensecap/#uf2" hreflang="fr">UF2 aanmaken (FR)</a></div></div>
+</section>
 <section id="guide">
- <div><h2>Eén route, twee richtingen</h2><p>Hoort de repeater u even goed als u hem hoort? De twee metingen kunnen sterk verschillen.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/GUIDE.md">Veldgids</a> · <a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p></div>
+ <div><nav class="jump"><a href="guide/#check">Voor vertrek</a><a href="guide/#message">Eerste bericht</a><a href="guide/#gps">Gps-rit</a><a href="guide/#help">Problemen oplossen</a></nav><h2>Eén route, twee richtingen</h2><p>Hoort de repeater u even goed als u hem hoort? De twee metingen kunnen sterk verschillen.</p><p><a href="guide/">Veldgids openen</a> · <a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p></div>
  <div><h3>De route voorbereiden</h3><p>Controleer de antenne en het radioprofiel. Plaats de microSD, open SD-kaart en daarna SD-zones. Schakel gps in en wacht op een geldige positie om metingen te lokaliseren.</p>
  <h3>Meting starten</h3><p>Start de vrije rit via Tools → GPS-rit. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.</p>
  <h3>Antwoord lezen</h3><p>Heen meet de ontvangst bij de repeater en Terug die bij de T-Deck. Beide waarden geven de signaal-ruisverhouding in dB. Zonder antwoord blijft onduidelijk in welke richting de verbinding uitviel.</p><p>Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.</p></div>
@@ -184,17 +218,17 @@
  <div><h3>Berichten en contacten</h3><p>Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.</p>
  <h3>Instellingen en diagnose</h3><p>Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de weergave en meldingen. Het Bluetooth-logboek helpt bij de koppeling. Bekijk ook de radioanalyse en de batterij.</p><p>Test eerst een uitwisseling dichtbij. Zonder gps-positie ontbreken de coördinaten. Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.</p></div>
 </section>
-<div class="gallery" id="ecrans"><h2>Franse menu’s van Community 9.0</h2><p>Deze beelden van 320 × 240 pixels komen uit de LVGL-testomgeving. Tijd en ontvangstgegevens zijn voorbeelden. Open een scherm op ware grootte.</p><div><a href="../home.png"><img src="../home.png" width="320" height="240" alt="Startscherm, radiostatus en snelkoppeling naar GPS-rit">Start</a>
-<a href="../quick.png"><img src="../quick.png" width="320" height="240" alt="Helderheid, geluid, gps en vergrendeling">Snelle toegang</a>
-<a href="../outils.png"><img src="../outils.png" width="320" height="240" alt="Radioanalyse, historiek, SD-zones, gps-rit, batterij en SD-kaart">Tools</a>
-<a href="../trip.png"><img src="../trip.png" width="320" height="240" alt="Ontvangst op de heen- en terugweg">GPS-rit</a>
-<a href="../profiles.png"><img src="../profiles.png" width="320" height="240" alt="Profielen voor thuis, buiten, nacht en energiebesparing">Profielen</a>
-<a href="../settings.png"><img src="../settings.png" width="320" height="240" alt="Instellingen en sneltoetsen">Instellingen</a></div></div>
+<div class="gallery" id="ecrans"><h2>Franse menu’s van Community 9.0</h2><p>Deze beelden van 320 × 240 pixels komen uit de LVGL-testomgeving. Tijd en ontvangstgegevens zijn voorbeelden. Open een scherm op ware grootte.</p><div><a href="../home.png"><img loading="lazy" src="../home.png" width="320" height="240" alt="Startscherm, radiostatus en snelkoppeling naar GPS-rit">Start</a>
+<a href="../quick.png"><img loading="lazy" src="../quick.png" width="320" height="240" alt="Helderheid, geluid, gps en vergrendeling">Snelle toegang</a>
+<a href="../outils.png"><img loading="lazy" src="../outils.png" width="320" height="240" alt="Radioanalyse, historiek, SD-zones, gps-rit, batterij en SD-kaart">Tools</a>
+<a href="../trip.png"><img loading="lazy" src="../trip.png" width="320" height="240" alt="Ontvangst op de heen- en terugweg">GPS-rit</a>
+<a href="../profiles.png"><img loading="lazy" src="../profiles.png" width="320" height="240" alt="Profielen voor thuis, buiten, nacht en energiebesparing">Profielen</a>
+<a href="../settings.png"><img loading="lazy" src="../settings.png" width="320" height="240" alt="Instellingen en sneltoetsen">Instellingen</a></div></div>
 <section id="version">
  <div><h2>9.1 downloaden</h2><p><a href="https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0">Firmware en SHA-256 op GitHub</a></p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p></div>
  <div><h3>Maak een back-up van uw T-Deck</h3><p>Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.</p><p>Het fabrieksimage vervangt alle 16 MiB intern geheugen. Uw radio-identiteit, contacten, gesprekken, koppelingen, instellingen en oude software worden gewist. Terugzetten vereist uw eigen gecontroleerde back-up.</p>
  <h3>Eerste start</h3><p>De naam is zichtbaar in aankondigingen en kanaalberichten. Behoud de voorgestelde naam of kies een korte bijnaam zoals Lynx-27. Vermijd volledige namen, adressen en telefoonnummers. De naam bewijst de identiteit van een contact niet.</p><p>Gps en het delen van uw positie zijn afzonderlijke instellingen. Delen is bij de eerste start standaard uitgeschakeld.</p>
- <img src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Bijnaam kiezen, LVGL-test 9.1">
+ <img loading="lazy" src="start91.png" width="320" height="240" style="max-width:100%;height:auto" alt="Bijnaam kiezen, LVGL-test 9.1">
  <p>Community gebruikt MeshCore. De Duo-brug naar Meshtastic, het weerstation en interne updates van PIM zijn niet inbegrepen.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/VALIDATION.md">Tests en beperkingen (FR)</a></p></div>
 </section>
 <section id="questions"><h2>Praktische vragen</h2><div><details id="disponibilite" open><summary>Waar download ik firmware 9.1?</summary><p>Kies in GitHub-release v9.1.0 het ZIP-bestand van PIM Mesh Community voor T-Deck 16 MiB en de bijbehorende SHA-256. De automatische broncodearchieven bevatten geen firmware. Maak eerst een back-up.</p></details>
@@ -202,7 +236,8 @@
 <details><summary>Is gps nodig voor kaarten?</summary><p>U kunt zonder gps door microSD-kaarten bladeren. Met een gps-ontvanger en een geldige positie kunt u opnieuw centreren en metingen lokaliseren.</p></details>
 <details><summary>Waarom verdwijnen de signaalbalkjes?</summary><p>De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.</p></details>
 <details><summary>Werkt Community met Meshtastic?</summary><p>Community gebruikt MeshCore. De Duo-brug naar Meshtastic, het weerstation en interne updates van PIM zijn niet inbegrepen.</p></details>
-<details><summary>Waar komen de beelden vandaan?</summary><p>De foto komt van LILYGO. De zes menu’s komen uit de LVGL-testomgeving van 9.0. Het naamveld en het radioprofiel komen uit 9.1.</p></details></div></section>
+<details><summary>Waar komen de beelden vandaan?</summary><p>De foto komt van LILYGO. De zes menu’s komen uit de LVGL-testomgeving van 9.0. Het naamveld en het radioprofiel komen uit 9.1.</p></details>
+<details><summary>Welke firmware is geschikt voor de SenseCAP Solar Node P1-Pro?</summary><p>De RC6-bèta van PIM Mesh is voor de zonnerepeater op 868 MHz. Leer de leds aflezen en maak het UF2-bestand voor USB-C aan. Dit bestand is niet geschikt voor de T-Deck.</p></details></div></section>
 <section id="pim">
  <h2>Het project bij PIM</h2>
  <div><p><a href="https://pim-consult.be/">PIM Consult</a> is een drone-integrator en adviseur in Nijvel, België. Ons team ontwikkelt de aanraakinterface, kaarten en veldmetingen op basis van <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a>.</p>

@@ -10,7 +10,7 @@ PIM Mesh Community est un firmware pour le **LILYGO T-Deck ESP32-S3 avec radio L
 
 [![PIM Mesh Community sur la photo du T-Deck Plus de LILYGO](apercu.png)](https://pimconsult.github.io/pim-mesh-community/)
 
-**[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain](GUIDE.md) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
+**[Explorer les menus](https://pimconsult.github.io/pim-mesh-community/#demo)** · [Guide terrain illustré](https://pimconsult.github.io/pim-mesh-community/guide/) · [Résultats et limites des essais](VALIDATION.md) · [Historique](CHANGELOG.md)
 
 ## [Télécharger Community 9.1 pour T-Deck](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0)
 
@@ -27,10 +27,10 @@ Au premier démarrage, sélectionnez le pays et le réseau de vos correspondants
 
 | Langue | Guide terrain | Installation |
 | --- | --- | --- |
-| Français | [Guide](GUIDE.md) | [Installation](INSTALLATION.md) |
-| Nederlands | [Veldgids](nl/GUIDE.md) | [Installatie](nl/INSTALLATION.md) |
-| English | [Field guide](en/GUIDE.md) | [Installation](en/INSTALLATION.md) |
-| Deutsch | [Praxisleitfaden](de/GUIDE.md) | [Installation](de/INSTALLATION.md) |
+| Français | [Guide](https://pimconsult.github.io/pim-mesh-community/guide/) | [Installation](INSTALLATION.md) |
+| Nederlands | [Veldgids](https://pimconsult.github.io/pim-mesh-community/nl/guide/) | [Installatie](nl/INSTALLATION.md) |
+| English | [Field guide](https://pimconsult.github.io/pim-mesh-community/en/guide/) | [Installation](en/INSTALLATION.md) |
+| Deutsch | [Praxisleitfaden](https://pimconsult.github.io/pim-mesh-community/de/guide/) | [Installation](de/INSTALLATION.md) |
 
 | Premier démarrage | Profil radio |
 | --- | --- |

@@ -2,10 +2,11 @@
 const steps = document.querySelector('.steps');
 const buttons = steps.querySelectorAll('button');
 const display = document.getElementById('display');
+const assetRoot = new URL(".", document.currentScript.src);
 const photo = document.querySelector('.photo');
 const report = document.getElementById('report');
 function showMenu(button) {
-  display.src = new URL(button.dataset.screen + '.png', display.src).href;
+  display.src = new URL(button.dataset.screen + '.png', assetRoot).href;
   display.alt = button.dataset.alt;
   buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
   report.textContent = display.alt;

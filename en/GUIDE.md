@@ -1,5 +1,7 @@
 # PIM Mesh Community 9.1 · Field guide
 
+**[Open the field guide](https://pimconsult.github.io/pim-mesh-community/en/guide/?lang=en)**
+
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
 [PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.1.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) · [PIM Consult](https://pim-consult.be/) · [Tests and limitations (FR)](../VALIDATION.md)

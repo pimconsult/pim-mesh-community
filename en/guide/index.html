@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field guide · MeshCore on T-Deck | PIM Mesh 9.1</title>
+<meta name="description" content="Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/en/guide/">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/guide/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/guide/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/guide/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/guide/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/guide/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+<meta name="theme-color" content="#102c48">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Field guide · MeshCore on T-Deck | PIM Mesh 9.1">
+<meta property="og:description" content="Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.">
+<meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/guide/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image:alt" content="PIM Mesh Community · Official T-Deck Plus photo by LILYGO">
+<meta name="twitter:card" content="summary_large_image">
+
+<script defer src="../../lang.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/",
+      "url": "https://pimconsult.github.io/pim-mesh-community/en/guide/",
+      "headline": "Field guide · MeshCore on T-Deck | PIM Mesh 9.1",
+      "inLanguage": "en",
+      "description": "Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "publisher": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "about": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
+      },
+      "image": "https://pimconsult.github.io/pim-mesh-community/en/radio91.png",
+      "articleSection": [
+        "Before you leave",
+        "First start",
+        "Radio network",
+        "Offline maps",
+        "First message",
+        "GPS trip",
+        "Read the results",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PIM Mesh Community",
+          "item": "https://pimconsult.github.io/pim-mesh-community/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Field guide",
+          "item": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
+      "name": "PIM Mesh Community",
+      "softwareVersion": "9.1",
+      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0",
+      "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
+      "applicationCategory": "CommunicationApplication",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "inLanguage": [
+        "fr",
+        "nl",
+        "en",
+        "de"
+      ],
+      "url": "https://pimconsult.github.io/pim-mesh-community/en/",
+      "description": "PIM Mesh Community is MeshCore firmware for the LILYGO T-Deck and T-Deck Plus. Send messages over LoRa, use offline maps and test your link to a repeater as you walk.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "softwareHelp": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/en/guide/"
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../../field.css">
+</head>
+<body class="manual">
+<a class="skip" href="#contenu">Skip to content</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Language"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en" aria-current="page">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de">Deutsch</a></nav></header>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Field guide · LILYGO T-Deck</h1><p>Set up your T-Deck, choose a MeshCore network, test a message and read two-way GPS survey results. Illustrated guide with a checklist and troubleshooting.</p><button hidden id="print">Print or save as PDF</button></div>
+<div class="pages"><nav id="toc" aria-label="Contents"><strong>Contents</strong><a href="#check">Before you leave</a>
+<a href="#start">First start</a>
+<a href="#radio">Radio network</a>
+<a href="#maps">Offline maps</a>
+<a href="#message">First message</a>
+<a href="#gps">GPS trip</a>
+<a href="#snr">Read the results</a>
+<a href="#help">Troubleshooting</a></nav><article>
+<section id="check"><h2>Before you leave</h2>
+<label><input type="checkbox">Battery charged and correct antenna fitted.</label>
+<label><input type="checkbox">Radio profile checked with the local group.</label>
+<label><input type="checkbox">microSD detected and maps visible at both ends of the route.</label>
+<label><input type="checkbox">GPS fix acquired and location sharing checked.</label>
+<label><input type="checkbox">Reply to the test message received.</label><p><a href="#gps">Two-point field test</a></p>
+</section>
+<section id="start"><h2>First start</h2>
+<aside><strong>For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.</strong><p>The factory image replaces all 16 MiB of internal flash. It erases your radio identity, contacts, conversations, pairings, settings and previous software. You need your own verified backup to roll back.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md">Installation and recovery</a></p></aside><img class="screen" src="../start91.png" width="320" height="240" alt="Nickname selection, LVGL test bench 9.1"><p>The name appears in adverts and channel messages. Keep the suggested name or pick a short nickname such as Lynx-27. Avoid full names, addresses and phone numbers. A name does not prove a contact’s identity.</p>
+<p>GPS and location sharing are separate settings. Sharing is off by default at first start.</p>
+<p>At first setup choose Country / network. Later, open Settings → Radio profile. Browse the pages, select the network your contacts use and confirm. Choosing a language or map does not set the radio profile.</p>
+<p>The last step requires a country or network choice. Enable GPS to use Auto GPS.</p>
+</section>
+<section id="radio"><h2>Radio network</h2>
+<img class="screen" src="../radio91.png" width="320" height="240" alt="Countries and MeshCore networks"><p>Auto GPS covers Belgium, France, Luxembourg and the Netherlands. In France, also check the Hauts-de-France, Côte d’Opale and Brittany profiles. Near a border, on a warning or outside these areas, check the network manually. Select Germany, Switzerland or Great Britain manually.</p>
+<p>Outside the covered area, Auto GPS keeps the last profile and warns after three out-of-area fixes. Without a fix there is no warning. The warning does not prevent transmission.</p>
+<p>GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Great Britain · Essex MeshCore</a></li></ul><h3>Update profiles on microSD</h3><p>Download a sample, put profiles.txt at the root of the microSD card, then open Settings → Radio profile → SD. Check the proposed network and confirm your choice. The file adds permitted choices without changing the firmware.</p>
+<p><a href="../../profiles/CH/profiles.txt">Switzerland</a> · <a href="../../profiles/GB/profiles.txt">Great Britain</a></p>
+<p>SD replaces the saved extra list. The active network changes only after you select and confirm a profile.</p>
+<p>Back up the old file before replacing it. Use UTF-8 without a BOM. After the first line, enter one to four distinct codes from the list, one per line. Do not add a key or frequency.</p>
+<p><code>PIM91,1</code></p>
+<p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
+</section>
+<section id="maps"><h2>Offline maps</h2>
+<p>Download a ZIP to prepare your microSD card on a computer. These regional overview maps do not include routing or street-level detail.</p>
+<p><a href="https://pimconsult.github.io/pim-mesh-community/maps/BE.zip">Belgium</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/NL.zip">Netherlands</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/LU.zip">Luxembourg</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/FR.zip">Metropolitan France</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/DE.zip">Germany</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/CH.zip">Switzerland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/GB.zip">United Kingdom</a></p>
+<p><a href="https://pimconsult.github.io/pim-mesh-community/en/?lang=en#atlas">Regions</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/manifest.json">Sizes, zoom levels and SHA-256</a></p>
+<p><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Town data adapted from <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p><h3>From a computer</h3><p>Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder to the root of the microSD card. Keep existing files unless you intend to replace them. Repeat with a new ZIP to update an atlas.</p>
+<p>For the same tile, /pimmap takes precedence over /tiles. If you have downloaded the area over Wi-Fi, back up /pimmap and update the matching files there too. Keep unrelated maps intact.</p><h3>Wi-Fi on the T-Deck</h3><p>Use a microSD card, password-protected Wi-Fi and the correct time. Open Tools → SD areas → Countries, select a country and confirm the HTTPS download. For 7 × 5 tiles at the current zoom, choose Regions and favorites → Internet → OK HTTPS. Restart to fill missing tiles. Existing tiles are kept.</p>
+<p>If Wi-Fi is starting, wait for the connection and tap OK HTTPS or Internet again, depending on the mode. Keep the screen awake during transfer. The catalogue covers zoom levels 4 to 10. Higher levels require your own maps.</p>
+<p>The map server receives your IP address and the requested tile IDs, which may reveal the area you are viewing.</p><h3>Your own maps</h3><p>For custom maps use 256 × 256 PNG tiles licensed for offline storage.</p>
+<p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
+<p>Folders show zoom levels but cannot guarantee local coverage. Check your start and end points at several levels. Drag the map and tap Recenter for the best available detail at your position. The radar can locate known repeaters without tiles.</p>
+</section>
+<section id="message"><h2>First message</h2>
+<ol><li>Start near your partner. Compare radio profiles and select the same MeshCore channel.</li>
+<li>Open the channel in Messages. Send “Test A, can you confirm?” and ask your partner to quote your message in the reply.</li>
+<li>Check that the reply quotes test A. The messages may have travelled via repeaters. Use a GPS trip to measure the direct link to a repeater.</li></ol><p>Quote a message in your reply. Combine favourites, recent activity, GPS distance and direct receptions to find a contact. You can optionally archive conversations on microSD.</p>
+<p>Swipe down from the top for shortcuts. Display profiles adjust the screen and alerts. Use the Bluetooth log to check pairing, or open radio analysis and battery diagnostics.</p>
+</section>
+<section id="gps"><h2>GPS trip</h2>
+<h3>Two-point field test</h3><ol><li>Check your antenna and radio profile. Insert your microSD card and open SD card, then SD areas. Turn GPS on and wait for a valid fix to locate your readings.</li>
+<li>In Tools → GPS trip, start a free trip. Direct calls to repeaters are scheduled every 31 to 35 seconds for up to three hours. A busy radio can delay a call. You can lock the screen.</li>
+<li>At point A, wait for several exchanges. Record the time, repeater name and each pair of outbound and return readings. Include unanswered calls.</li>
+<li>At point B, keep the same profile, antenna orientation and observation time. Compare readings for the same repeater. Log other repeaters separately.</li>
+<li>End the trip, confirm and wait for the microSD write to finish. A write error may leave the log incomplete. Remove sensitive coordinates before sharing it.</li></ol>
+</section>
+<section id="snr"><h2>Read the results</h2>
+<h3>Example readings</h3><div class="directions"><div><strong>T-Deck → repeater</strong>Outbound &nbsp; +5.5 dB</div><div><strong>Repeater → T-Deck</strong>Return &nbsp; +7.5 dB</div></div>
+<p>Outbound measures reception at the repeater. Return measures reception at the T-Deck. Both show signal-to-noise ratio in dB. A missing reply does not tell you which direction failed.</p><figure><img src="../../trip.png" width="320" height="240" alt="GPS trip · Community 9.0"><figcaption>On this French demo screen (9.0), the repeater receives the call at +5.5 dB and the T-Deck receives the reply at +7.5 dB. GPS shows “--”, so the reading has no valid location.</figcaption></figure><aside><p>For example, −5 dB outbound and −9 dB return on the same link indicate a lower signal-to-noise ratio on the return path. These readings do not measure distance or delivery rate.</p></aside>
+</section>
+<section id="help"><h2>Troubleshooting</h2>
+<h3>No reply</h3><p>Return to point A. Check both devices for the same channel and profile, then repeat the short-range test. One missing reply cannot tell you where the exchange failed.</p>
+<h3>Missing signal bars</h3><p>Bars fade as the reading ages. Missing bars do not mean every repeater is out of range. A name appears when the repeater can be identified.</p>
+<h3>Blank map</h3><p>Check that the microSD is detected and files are in the right folder. Zoom out and check coverage. Over Wi-Fi, restart the transfer to fetch missing tiles.</p>
+<h3>No GPS fix</h3><p>Check that GPS is on and wait under open sky. Until you have a fix, avoid assigning readings to an exact location.</p>
+<h3>Bluetooth and battery</h3><p>For Bluetooth drops, note the phone, system, lock state and log. Do not calibrate the battery from a USB reading alone.</p><aside><p>Include the version, steps and result. Never share keys, pairing codes or private conversations.</p>
+<p><a href="https://pim-consult.be/#contact">Contact PIM</a></p></aside>
+</section>
+</article></div></main>
+<footer><span>PIM Consult SRL · Belgium</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Back to top</a></footer>
+<script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
+</body></html>

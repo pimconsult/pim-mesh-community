@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veldgids · MeshCore op T-Deck | PIM Mesh 9.1</title>
+<meta name="description" content="Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.">
+<link rel="canonical" href="https://pimconsult.github.io/pim-mesh-community/nl/guide/">
+<link rel="alternate" hreflang="fr" href="https://pimconsult.github.io/pim-mesh-community/guide/">
+<link rel="alternate" hreflang="nl" href="https://pimconsult.github.io/pim-mesh-community/nl/guide/">
+<link rel="alternate" hreflang="en" href="https://pimconsult.github.io/pim-mesh-community/en/guide/">
+<link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/guide/">
+<link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/guide/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+<meta name="theme-color" content="#102c48">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Veldgids · MeshCore op T-Deck | PIM Mesh 9.1">
+<meta property="og:description" content="Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.">
+<meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/nl/guide/">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/apercu.png">
+<meta property="og:image:alt" content="PIM Mesh Community · Officiële foto van de T-Deck Plus door LILYGO">
+<meta name="twitter:card" content="summary_large_image">
+
+<script defer src="../../lang.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pim-consult.be/#pim",
+      "name": "PIM Consult",
+      "legalName": "PIM Consult SRL",
+      "url": "https://pim-consult.be/",
+      "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/nl/guide/",
+      "url": "https://pimconsult.github.io/pim-mesh-community/nl/guide/",
+      "headline": "Veldgids · MeshCore op T-Deck | PIM Mesh 9.1",
+      "inLanguage": "nl",
+      "description": "Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "publisher": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "about": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
+      },
+      "image": "https://pimconsult.github.io/pim-mesh-community/nl/radio91.png",
+      "articleSection": [
+        "Voor vertrek",
+        "Eerste start",
+        "Radionetwerk",
+        "Offlinekaarten",
+        "Eerste bericht",
+        "Gps-rit",
+        "Resultaten lezen",
+        "Problemen oplossen"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PIM Mesh Community",
+          "item": "https://pimconsult.github.io/pim-mesh-community/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Veldgids",
+          "item": "https://pimconsult.github.io/pim-mesh-community/nl/guide/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel",
+      "name": "PIM Mesh Community",
+      "softwareVersion": "9.1",
+      "downloadUrl": "https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0",
+      "operatingSystem": "LILYGO T-Deck (ESP32-S3)",
+      "applicationCategory": "CommunicationApplication",
+      "author": {
+        "@id": "https://pim-consult.be/#pim"
+      },
+      "inLanguage": [
+        "fr",
+        "nl",
+        "en",
+        "de"
+      ],
+      "url": "https://pimconsult.github.io/pim-mesh-community/nl/",
+      "description": "PIM Mesh Community is MeshCore-firmware voor de LILYGO T-Deck en T-Deck Plus. Verstuur berichten via LoRa, bekijk offlinekaarten en test onderweg de verbinding met een repeater.",
+      "image": "https://pimconsult.github.io/pim-mesh-community/apercu.png",
+      "softwareHelp": {
+        "@id": "https://pimconsult.github.io/pim-mesh-community/nl/guide/"
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../../field.css">
+</head>
+<body class="manual">
+<a class="skip" href="#contenu">Naar de inhoud</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Taal"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl" aria-current="page">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de">Deutsch</a></nav></header>
+<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.1</a><h1>Veldgids · LILYGO T-Deck</h1><p>Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.</p><button hidden id="print">Afdrukken of opslaan als pdf</button></div>
+<div class="pages"><nav id="toc" aria-label="Inhoud"><strong>Inhoud</strong><a href="#check">Voor vertrek</a>
+<a href="#start">Eerste start</a>
+<a href="#radio">Radionetwerk</a>
+<a href="#maps">Offlinekaarten</a>
+<a href="#message">Eerste bericht</a>
+<a href="#gps">Gps-rit</a>
+<a href="#snr">Resultaten lezen</a>
+<a href="#help">Problemen oplossen</a></nav><article>
+<section id="check"><h2>Voor vertrek</h2>
+<label><input type="checkbox">Batterij opgeladen en juiste antenne aangesloten.</label>
+<label><input type="checkbox">Radioprofiel bij de lokale groep gecontroleerd.</label>
+<label><input type="checkbox">microSD herkend, kaarten zichtbaar bij vertrek en aankomst.</label>
+<label><input type="checkbox">Geldige gps-positie en instellingen voor delen gecontroleerd.</label>
+<label><input type="checkbox">Antwoord op het testbericht ontvangen.</label><p><a href="#gps">Oefening op twee meetpunten</a></p>
+</section>
+<section id="start"><h2>Eerste start</h2>
+<aside><strong>Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.</strong><p>Het fabrieksimage vervangt alle 16 MiB intern geheugen. Uw radio-identiteit, contacten, gesprekken, koppelingen, instellingen en oude software worden gewist. Terugzetten vereist uw eigen gecontroleerde back-up.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p></aside><img class="screen" src="../start91.png" width="320" height="240" alt="Bijnaam kiezen, LVGL-test 9.1"><p>De naam is zichtbaar in aankondigingen en kanaalberichten. Behoud de voorgestelde naam of kies een korte bijnaam zoals Lynx-27. Vermijd volledige namen, adressen en telefoonnummers. De naam bewijst de identiteit van een contact niet.</p>
+<p>Gps en het delen van uw positie zijn afzonderlijke instellingen. Delen is bij de eerste start standaard uitgeschakeld.</p>
+<p>Kies bij de eerste configuratie Land / netwerk. Open later Instellingen → Radioprofiel. Blader door de pagina’s, kies het netwerk van uw contactpersonen en bevestig. De taal of kaart bepaalt het radioprofiel niet.</p>
+<p>Kies bij de laatste stap verplicht een land of netwerk. Schakel gps in voor Auto GPS.</p>
+</section>
+<section id="radio"><h2>Radionetwerk</h2>
+<img class="screen" src="../radio91.png" width="320" height="240" alt="Landen en MeshCore-netwerken"><p>Auto GPS omvat België, Frankrijk, Luxemburg en Nederland. Controleer in Frankrijk ook de profielen Hauts-de-France, Côte d’Opale en Bretagne. Controleer aan de grens, bij een waarschuwing of buiten dit gebied het netwerk handmatig. Kies Duitsland, Zwitserland of Groot-Brittannië handmatig.</p>
+<p>Buiten het gebied behoudt Auto GPS het laatste profiel. Na drie positiebepalingen buiten het gebied verschijnt een waarschuwing. Zonder positiebepaling krijg je geen waarschuwing. De waarschuwing blokkeert het zenden niet.</p>
+<p>Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">België · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Nederland · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Europees Frankrijk · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Duitsland · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Zwitserland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Groot-Brittannië · Essex MeshCore</a></li></ul><h3>Profielen op microSD bijwerken</h3><p>Download een voorbeeld, plaats profiles.txt in de hoofdmap van de microSD en open Instellingen → Radioprofiel → SD. Controleer het voorgestelde netwerk en bevestig uw keuze. Het bestand voegt toegestane opties toe zonder de firmware te wijzigen.</p>
+<p><a href="../../profiles/CH/profiles.txt">Zwitserland</a> · <a href="../../profiles/GB/profiles.txt">Groot-Brittannië</a></p>
+<p>SD vervangt de opgeslagen extra lijst. Het actieve netwerk verandert pas als u een profiel kiest en bevestigt.</p>
+<p>Bewaar het oude bestand voor u het vervangt. Gebruik UTF-8 zonder BOM. Zet na de eerste regel één tot vier verschillende codes uit de lijst, één per regel. Voeg geen sleutel of frequentie toe.</p>
+<p><code>PIM91,1</code></p>
+<p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
+</section>
+<section id="maps"><h2>Offlinekaarten</h2>
+<p>Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.</p>
+<p><a href="https://pimconsult.github.io/pim-mesh-community/maps/BE.zip">België</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/NL.zip">Nederland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/LU.zip">Luxemburg</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/FR.zip">Europees Frankrijk</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/DE.zip">Duitsland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/CH.zip">Zwitserland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/GB.zip">Verenigd Koninkrijk</a></p>
+<p><a href="https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#atlas">Regio’s</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/manifest.json">Grootte, zoom en SHA-256</a></p>
+<p><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Plaatsnamen bewerkt op basis van <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p><h3>Vanaf een computer</h3><p>Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.</p>
+<p>Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.</p><h3>Via wifi op de T-Deck</h3><p>Gebruik een microSD, beveiligde wifi en de juiste tijd. Open Tools → SD-zones → Landen, kies een land en bevestig de HTTPS-download. Kies voor 7 × 5 tegels op het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Start opnieuw om ontbrekende tegels aan te vullen. Bestaande tegels blijven behouden.</p>
+<p>Als wifi opstart, wacht dan op de verbinding en tik opnieuw op OK HTTPS of Internet, afhankelijk van de modus. Houd het scherm actief tijdens de overdracht. De catalogus omvat zoomniveaus 4 tot 10. Voor hogere niveaus hebt u eigen kaarten nodig.</p>
+<p>De kaartserver ontvangt uw IP-adres en de nummers van de opgevraagde tegels. Die kunnen het bekeken gebied onthullen.</p><h3>Eigen kaarten</h3><p>Gebruik voor eigen kaarten PNG-bestanden van 256 × 256 pixels die u offline mag opslaan.</p>
+<p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
+<p>De mappen tonen zoomniveaus, zonder dekking van elke plek te garanderen. Controleer vertrek en aankomst op meerdere niveaus. Versleep de kaart en centreer opnieuw voor het hoogste beschikbare detail bij uw positie. Zonder tegels toont de radar bekende repeaters.</p>
+</section>
+<section id="message"><h2>Eerste bericht</h2>
+<ol><li>Blijf dicht bij uw gesprekspartner. Controleer samen het radioprofiel en kies hetzelfde MeshCore-kanaal.</li>
+<li>Open het kanaal in Berichten. Stuur “Test A, kunt u de ontvangst bevestigen?” en vraag uw gesprekspartner uw bericht te citeren in het antwoord.</li>
+<li>Controleer of het antwoord test A citeert. De berichten kunnen via repeaters zijn verzonden. Gebruik de gps-rit om de rechtstreekse verbinding met een repeater te meten.</li></ol><p>Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.</p>
+<p>Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de weergave en meldingen. Het Bluetooth-logboek helpt bij de koppeling. Bekijk ook de radioanalyse en de batterij.</p>
+</section>
+<section id="gps"><h2>Gps-rit</h2>
+<h3>Oefening op twee meetpunten</h3><ol><li>Controleer de antenne en het radioprofiel. Plaats de microSD, open SD-kaart en daarna SD-zones. Schakel gps in en wacht op een geldige positie om metingen te lokaliseren.</li>
+<li>Start de vrije rit via Tools → GPS-rit. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.</li>
+<li>Wacht op punt A op meerdere uitwisselingen. Noteer de tijd, de repeater en elk paar waarden voor heen en terug. Noteer ook oproepen zonder antwoord.</li>
+<li>Houd op punt B hetzelfde profiel, dezelfde antennestand en dezelfde meetduur aan. Vergelijk metingen van dezelfde repeater. Noteer andere repeaters apart.</li>
+<li>Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.</li></ol>
+</section>
+<section id="snr"><h2>Resultaten lezen</h2>
+<h3>Voorbeeld</h3><div class="directions"><div><strong>T-Deck → repeater</strong>Heen &nbsp; +5,5 dB</div><div><strong>Repeater → T-Deck</strong>Terug &nbsp; +7,5 dB</div></div>
+<p>Heen meet de ontvangst bij de repeater en Terug die bij de T-Deck. Beide waarden geven de signaal-ruisverhouding in dB. Zonder antwoord blijft onduidelijk in welke richting de verbinding uitviel.</p><figure><img src="../../trip.png" width="320" height="240" alt="Gps-rit · Community 9.0"><figcaption>Op dit Franse voorbeeldscherm (9.0) ontvangt de repeater de oproep met +5,5 dB en de T-Deck het antwoord met +7,5 dB. Bij GPS staat “--”. U kunt de meting dus niet op de kaart plaatsen.</figcaption></figure><aside><p>Voorbeeld op dezelfde verbinding, −5 dB heen en −9 dB terug. De signaal-ruisverhouding is lager op de terugweg. Deze waarden geven geen afstand of afleverpercentage aan.</p></aside>
+</section>
+<section id="help"><h2>Problemen oplossen</h2>
+<h3>Geen antwoord</h3><p>Ga terug naar punt A. Vergelijk het kanaal en profiel op beide apparaten en herhaal de test van dichtbij. Eén gemist antwoord zegt niet waar het fout liep.</p>
+<h3>Geen signaalbalkjes</h3><p>De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.</p>
+<h3>Lege kaart</h3><p>Controleer of de microSD wordt herkend en de bestanden op de juiste plaats staan. Zoom uit en controleer de dekking. Hervat via wifi de overdracht van ontbrekende tegels.</p>
+<h3>Geen gps-positie</h3><p>Controleer of gps is ingeschakeld en wacht onder de open hemel. Koppel de meting pas aan een plek zodra de positie geldig is.</p>
+<h3>Bluetooth en batterij</h3><p>Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.</p><aside><p>Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.</p>
+<p><a href="https://pim-consult.be/#contact">Contact met PIM</a></p></aside>
+</section>
+</article></div></main>
+<footer><span>PIM Consult SRL · België</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Naar boven</a></footer>
+<script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
+</body></html>
