@@ -6,6 +6,10 @@ La 9.2 proposait un aperçu national aux zooms 4 à 10 et les rues d’une zone 
 
 La rubrique des essais distingue les deux démarrages sur T-Deck Plus des transferts simulés sur le banc. Les guides en quatre langues montrent le choix du pays, la taille et la reprise après une interruption HTTPS.
 
+## Validation Google Search Console
+
+L’accueil contenait la preuve de propriété Bing. Il contient désormais aussi la balise de validation Google pour le préfixe du projet GitHub Pages. Conserver les deux balises lors des mises à jour.
+
 ## Choisir une radio MeshCore et retrouver le répéteur
 
 Avant, le menu omettait SenseCAP et les débutants devaient identifier seuls la bonne variante. Les quatre accueils distinguent désormais la radio Bluetooth MeshCore du T-Deck Plus livré avec Meshtastic, avec photos créditées et fiches chez les fournisseurs. Le menu indique le nom complet du répéteur. La page du P1-Pro rapproche ses références de la photo.
