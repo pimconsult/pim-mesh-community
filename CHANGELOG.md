@@ -4,6 +4,10 @@
 
 Avant, le guide complet se lisait sur GitHub et le menu indiquait seulement RC6. Les quatre accueils ouvrent maintenant un guide HTML imprimable dans la langue choisie, avec liste de départ, exercice à deux points, lecture des mesures et dépannage. Le modèle du répéteur et ses fichiers sont distingués du T-Deck. Les pages du guide ont leurs propres URL, liens linguistiques, métadonnées et entrées dans le plan du site. La démonstration présente les écrans du profil radio et du pseudo dans chaque langue. Changer de langue conserve le chapitre et la première visite respecte la langue de l’URL. Les firmwares et cartes restent inchangés.
 
+## Répéteur RC6 · Comparatif illustré avec MeshCore Repeater 1.19.0
+
+Le guide décrivait les fonctions sans regrouper les différences avec la base officielle. Le [tableau comparatif](https://pimconsult.github.io/pim-mesh-community/sensecap/#comparatif) distingue maintenant les développements PIM, les fonctions conservées et les reprises communautaires. Chaque ligne ouvre une vue du P1-Pro avec une explication, le mode d’emploi et les sources. La mise à jour concerne uniquement le guide.
+
 ## Community 9.1 · Langues, radio et cartes
 
 La page et ses guides étaient uniquement en français. Ils sont désormais disponibles en français, néerlandais, anglais et allemand avec sélection de langue. La [9.1](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.1.0) ajoute un choix de pays ou de réseau à la configuration initiale et une alerte lorsque le GPS ne reconnaît pas la zone. Le catalogue de cartes par pays et région, les liens vers les communautés et les listes de profils supplémentaires sur microSD complètent les guides.
