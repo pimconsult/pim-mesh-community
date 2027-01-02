@@ -2,7 +2,7 @@
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drohnenlösungen (auf Englisch)](https://pimdrone.eu/en/) · [Tests und Grenzen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0 (Versionshinweise auf Französisch)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drohnenlösungen (auf Englisch)](https://pimdrone.eu/en/) · [Tests und Grenzen](GUIDE.md#tests-und-grenzen)
 
 **Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.**
 
@@ -12,7 +12,7 @@
 
 Wählen Sie unter GitHub Release v9.3.0 die ZIP-Datei von PIM Mesh Community für T-Deck 16 MiB und die SHA-256-Prüfsumme. Die automatischen Quellcodearchive enthalten keine Firmware. Sichern Sie Ihr Gerät vor dem Schreiben.
 
-[PIM-Mesh-Community-9.3-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.3-T-Deck-16MB.zip (Versionshinweise auf Französisch)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
 
 Sichern Sie die microSD separat. Speichern Sie die Flash-Sicherung auf einem verschlüsselten, nicht freigegebenen Laufwerk. Sie enthält vertrauliche Daten. Geben Sie sie nicht weiter und verwenden Sie sie nur auf dem Originalgerät.
 
@@ -32,7 +32,7 @@ f93a2c965b82719f6f8464a771b639f82177cf0ba7bdcc747cbd1220ce29154b
 
 ## Sichern Sie Ihr T-Deck
 
-[esptool 5](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
+[esptool 5 (auf Englisch)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash (auf Englisch)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
 
 Ersetzen Sie PORT durch Ihre serielle Schnittstelle. Verwenden Sie einen neuen Sicherungsnamen. Folgen Sie bei Bedarf den Herstellerangaben zum Programmiermodus.
 

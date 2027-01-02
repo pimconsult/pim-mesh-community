@@ -2,7 +2,7 @@
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drone solutions](https://pimdrone.eu/en/) · [Tests and limitations (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.3.0 (release notes in French)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drone solutions](https://pimdrone.eu/en/) · [Tests and limitations](GUIDE.md#tests-and-limitations)
 
 **For LILYGO T-Deck or T-Deck Plus with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Check the exact revision. Do not install on Pro or Max.**
 
@@ -12,7 +12,7 @@
 
 On the GitHub v9.3.0 release page, select the PIM Mesh Community ZIP for T-Deck 16 MiB and its SHA-256 checksum. Automatic source archives do not include the firmware. Back up your device before writing.
 
-[PIM-Mesh-Community-9.3-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.3-T-Deck-16MB.zip (release notes in French)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
 
 Back up the microSD separately. Keep the flash backup on an encrypted, unshared volume. It contains secrets. Never share it or restore it to another device.
 

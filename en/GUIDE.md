@@ -4,7 +4,7 @@
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drone solutions](https://pimdrone.eu/en/) · [Tests and limitations (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/en/?lang=en) · [v9.3.0 (release notes in French)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drone solutions](https://pimdrone.eu/en/) · [Tests and limitations](#tests-and-limitations)
 
 [Installation and recovery](INSTALLATION.md)
 
@@ -30,13 +30,13 @@ Outside the covered area, Auto GPS keeps the last profile and warns after three 
 
 GPS identifies a geographic area. Several networks may share that area. Before transmitting, compare settings with your local group and check local rules and your hardware band. We have not tested radio links in every country.
 
-- [Belgium · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
-- [Netherlands · Mesh-Up](https://www.mesh-up.nl/sf7/)
-- [Luxembourg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
-- [Metropolitan France · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
-- [Germany · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
-- [Switzerland · MeshCore Switzerland](https://www.meshcore.ch/regions/)
-- [Great Britain · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+- [United Kingdom · MeshCore Info](https://meshcore-info.eu/en/country/gb/#settings)
+- [Belgium · MeshCore Info](https://meshcore-info.eu/en/country/be/#settings)
+- [Netherlands · MeshCore Info](https://meshcore-info.eu/en/country/nl/#settings)
+- [Luxembourg · MeshCore Info](https://meshcore-info.eu/en/country/lu/#settings)
+- [France · MeshCore Info](https://meshcore-info.eu/en/country/fr/#settings)
+- [Germany · MeshCore Info](https://meshcore-info.eu/en/country/de/#settings)
+- [Switzerland · MeshCore Info](https://meshcore-info.eu/en/country/ch/#settings)
 
 ## Update profiles on microSD
 
@@ -78,7 +78,7 @@ Download a ZIP to prepare your microSD card on a computer. These regional overvi
 
 [Regions](https://pimconsult.github.io/pim-mesh-community/en/t-deck/?lang=en#atlas) · [Sizes, zoom levels and SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
-[Made with Natural Earth](https://www.naturalearthdata.com/) · Town data adapted from [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+[Made with Natural Earth](https://www.naturalearthdata.com/) · Town data adapted from [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en))
 
 Back up the card, check the SHA-256 and unzip the archive. Copy the tiles folder to the root of the microSD card. Keep existing files unless you intend to replace them. Repeat with a new ZIP to update an atlas.
 
@@ -138,4 +138,12 @@ Test a nearby exchange first. Without a GPS fix, readings lack coordinates. For 
 
 Include the version, steps and result. Never share keys, pairing codes or private conversations.
 
-[MeshCore groups](https://pimconsult.github.io/pim-mesh-community/en/#community) · [Report a software bug on GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
+[MeshCore groups](https://pimconsult.github.io/pim-mesh-community/en/?lang=en#community) · [Report a software bug on GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
+
+## Tests and limitations
+
+After updating the second partition, the T-Deck Plus booted version 9.3 twice. The first partition with 9.2 and the internal data were preserved. Both checks confirmed microSD detection, radio listening mode and Bluetooth advertising. The download interface was tested in a simulator.
+
+A complete Wi-Fi download to a physical microSD card and offline use after a restart still need testing on the device. Installation of 9.3 after a full erase has not been tested on the device either. The factory image overwrites all flash memory. Back up your data first.
+
+Touch input during initial setup and prolonged Bluetooth sessions still need field testing. Neither radio range nor battery gauge accuracy has been certified.

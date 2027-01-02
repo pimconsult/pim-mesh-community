@@ -1,5 +1,13 @@
 # Historique de la publication
 
+## Liens communautaires et ressources par langue
+
+Avant, les quatre accueils et les guides T-Deck et SenseCAP proposaient le groupe wallon et la même liste de sites régionaux, y compris dans les PDF.
+
+Désormais, le menu et les onglets de l’accueil, les raccourcis des guides et les PDF orientent vers des communautés dans la langue choisie. Le groupe Facebook wallon est réservé au français. Les fiches pays restent disponibles dans les quatre langues, indépendamment du choix du profil radio ou des cartes.
+
+Les liens des applications et des licences utilisent les versions localisées disponibles. Les guides du dépôt en néerlandais, anglais et allemand résument les essais et les limites de la version 9.3 dans leur langue. Les anciens liens marchands de la page T-Deck ont été retirés. Aucun changement de logiciel, de profil radio ou de carte.
+
 ## Guide du répéteur SenseCAP Solar Node P1-Pro · PIM Mesh RC6
 
 Avant, la page présentait le téléchargement et le comparatif avant d’expliquer le rôle du relais. Le guide propose désormais deux entrées pour comprendre le trajet d’un message ou vérifier un P1-Pro déjà installé.

@@ -4,7 +4,7 @@
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drohnenlösungen (auf Englisch)](https://pimdrone.eu/en/) · [Tests und Grenzen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/de/?lang=de) · [v9.3.0 (Versionshinweise auf Französisch)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Drohnenlösungen (auf Englisch)](https://pimdrone.eu/en/) · [Tests und Grenzen](#tests-und-grenzen)
 
 [Installation und Wiederherstellung](INSTALLATION.md)
 
@@ -30,13 +30,13 @@ Außerhalb des Gebiets behält Auto GPS das letzte Profil bei. Nach drei Positio
 
 GPS bestimmt ein Gebiet, in dem mehrere Netze aktiv sein können. Vergleichen Sie vor dem Senden die Einstellungen mit der örtlichen Gruppe und prüfen Sie die geltenden Vorschriften und das Frequenzband Ihres Geräts. Wir haben Funkverbindungen nicht in jedem Land getestet.
 
-- [Belgien · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
-- [Niederlande · Mesh-Up](https://www.mesh-up.nl/sf7/)
-- [Luxemburg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
-- [Frankreich in Europa · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
-- [Deutschland · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
-- [Schweiz · MeshCore Switzerland](https://www.meshcore.ch/regions/)
-- [Großbritannien · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+- [Deutschland · MeshCore Info](https://meshcore-info.eu/de/country/de/#settings)
+- [Schweiz · MeshCore Info](https://meshcore-info.eu/de/country/ch/#settings)
+- [Belgien · MeshCore Info](https://meshcore-info.eu/de/country/be/#settings)
+- [Niederlande · MeshCore Info](https://meshcore-info.eu/de/country/nl/#settings)
+- [Luxemburg · MeshCore Info](https://meshcore-info.eu/de/country/lu/#settings)
+- [Frankreich · MeshCore Info](https://meshcore-info.eu/de/country/fr/#settings)
+- [Vereinigtes Königreich · MeshCore Info](https://meshcore-info.eu/de/country/gb/#settings)
 
 ## Profile per microSD aktualisieren
 
@@ -78,7 +78,7 @@ Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersich
 
 [Regionen](https://pimconsult.github.io/pim-mesh-community/de/t-deck/?lang=de#atlas) · [Größen, Zoomstufen und SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
-[Made with Natural Earth](https://www.naturalearthdata.com/) · Ortsdaten bearbeitet nach [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+[Made with Natural Earth (EN)](https://www.naturalearthdata.com/) · Ortsdaten bearbeitet nach [GeoNames (EN)](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de))
 
 Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv. Kopieren Sie den Ordner tiles in das Stammverzeichnis der microSD. Ersetzen Sie vorhandene Dateien nur gezielt. Für eine Aktualisierung wiederholen Sie dies mit der neuen ZIP-Datei.
 
@@ -138,4 +138,12 @@ Testen Sie zuerst im Nahbereich. Ohne GPS-Position fehlen Koordinaten. Notieren 
 
 Nennen Sie Version, Schritte und Ergebnis. Teilen Sie keine Schlüssel, Kopplungscodes oder privaten Gespräche.
 
-[MeshCore-Gruppen](https://pimconsult.github.io/pim-mesh-community/de/#community) · [Softwarefehler auf GitHub melden](https://github.com/pimconsult/pim-mesh-community/issues)
+[MeshCore-Gruppen](https://pimconsult.github.io/pim-mesh-community/de/?lang=de#community) · [Softwarefehler auf GitHub melden](https://github.com/pimconsult/pim-mesh-community/issues)
+
+## Tests und Grenzen
+
+Nach dem Update der zweiten Partition startete der T-Deck Plus zweimal mit Version 9.3. Die erste Partition mit 9.2 und die internen Daten blieben erhalten. Bei beiden Starts wurden die Erkennung der microSD-Karte, der Empfangsmodus des Funkmoduls und die Bluetooth-Ankündigungen geprüft. Die Download-Oberfläche wurde im Simulator getestet.
+
+Der vollständige Download über WLAN auf eine echte microSD-Karte und das anschließende Offline-Lesen nach einem Neustart stehen als Gerätetest noch aus. Auch die Installation von 9.3 nach vollständigem Löschen wurde am Gerät noch nicht getestet. Das Werksabbild überschreibt den gesamten Flash-Speicher. Sichern Sie zuerst Ihre Daten.
+
+Die Touch-Bedienung beim ersten Start und längere Bluetooth-Verbindungen müssen noch im praktischen Einsatz geprüft werden. Funkreichweite und Genauigkeit der Akkuanzeige sind nicht zertifiziert.

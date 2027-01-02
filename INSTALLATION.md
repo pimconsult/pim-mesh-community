@@ -32,7 +32,7 @@ f93a2c965b82719f6f8464a771b639f82177cf0ba7bdcc747cbd1220ce29154b
 
 ## Sauvegardez votre T-Deck
 
-[esptool 5](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
+[esptool 5 (en anglais)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash (en anglais)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
 
 Remplacez PORT par votre port série. Utilisez un nom de sauvegarde neuf. Pour entrer en mode de programmation, suivez si nécessaire les instructions du fabricant.
 

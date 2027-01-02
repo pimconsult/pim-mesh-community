@@ -4,7 +4,7 @@
 
 [Français](../GUIDE.md) · [Nederlands](../nl/GUIDE.md) · [English](../en/GUIDE.md) · [Deutsch](../de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Droneoplossingen](https://pimdrone.eu/nl/) · [Tests en beperkingen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.3.0 (versie-informatie in het Frans)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Droneoplossingen](https://pimdrone.eu/nl/) · [Tests en beperkingen](#tests-en-beperkingen)
 
 [Installatie en herstel](INSTALLATION.md)
 
@@ -30,13 +30,13 @@ Buiten het gebied behoudt Auto GPS het laatste profiel. Na drie positiebepalinge
 
 Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.
 
-- [België · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
-- [Nederland · Mesh-Up](https://www.mesh-up.nl/sf7/)
-- [Luxemburg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
-- [Europees Frankrijk · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
-- [Duitsland · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
-- [Zwitserland · MeshCore Switzerland](https://www.meshcore.ch/regions/)
-- [Groot-Brittannië · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+- [België · BEmesh](https://meshcore.radio-actief.be/instellingen/)
+- [Nederland · MeshCore Nederland](https://www.meshcore.nl/)
+- [Luxemburg · MeshCore Info](https://meshcore-info.eu/nl/country/lu/#settings)
+- [Frankrijk · MeshCore Info](https://meshcore-info.eu/nl/country/fr/#settings)
+- [Duitsland · MeshCore Info](https://meshcore-info.eu/nl/country/de/#settings)
+- [Zwitserland · MeshCore Info](https://meshcore-info.eu/nl/country/ch/#settings)
+- [Verenigd Koninkrijk · MeshCore Info](https://meshcore-info.eu/nl/country/gb/#settings)
 
 ## Profielen op microSD bijwerken
 
@@ -78,7 +78,7 @@ Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bie
 
 [Regio’s](https://pimconsult.github.io/pim-mesh-community/nl/t-deck/?lang=nl#atlas) · [Grootte, zoom en SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
-[Made with Natural Earth](https://www.naturalearthdata.com/) · Plaatsnamen bewerkt op basis van [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+[Made with Natural Earth (EN)](https://www.naturalearthdata.com/) · Plaatsnamen bewerkt op basis van [GeoNames (EN)](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl))
 
 Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.
 
@@ -138,4 +138,12 @@ Test eerst een uitwisseling dichtbij. Zonder gps-positie ontbreken de coördinat
 
 Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.
 
-[MeshCore-groepen](https://pimconsult.github.io/pim-mesh-community/nl/#community) · [Een softwarefout melden op GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
+[MeshCore-groepen](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl#community) · [Een softwarefout melden op GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
+
+## Tests en beperkingen
+
+Op de T-Deck Plus is versie 9.3 tweemaal gestart na een update van de tweede partitie. De eerste partitie met 9.2 en de interne gegevens bleven behouden. De microSD-kaart, radio-ontvangstmodus en Bluetooth-aankondigingen werden bij beide starts gecontroleerd. De tests van de downloadinterface gebruikten een simulator.
+
+Een volledige download via wifi naar een echte microSD-kaart en het offline lezen na een herstart moeten nog op het toestel worden getest. Dat geldt ook voor de installatie van 9.3 na volledig wissen. De fabrieksimage overschrijft het hele flashgeheugen. Maak eerst een back-up.
+
+De bediening via het aanraakscherm bij de eerste start en langdurig gebruik van Bluetooth vragen nog praktijktests. Het bereik en de nauwkeurigheid van de batterijmeter zijn niet gecertificeerd.

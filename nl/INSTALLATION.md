@@ -2,7 +2,7 @@
 
 [Français](../INSTALLATION.md) · [Nederlands](../nl/INSTALLATION.md) · [English](../en/INSTALLATION.md) · [Deutsch](../de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Droneoplossingen](https://pimdrone.eu/nl/) · [Tests en beperkingen (FR)](../VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/nl/?lang=nl) · [v9.3.0 (versie-informatie in het Frans)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Droneoplossingen](https://pimdrone.eu/nl/) · [Tests en beperkingen](GUIDE.md#tests-en-beperkingen)
 
 **Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.**
 
@@ -12,7 +12,7 @@
 
 Kies in GitHub-release v9.3.0 het ZIP-bestand van PIM Mesh Community voor T-Deck 16 MiB en de bijbehorende SHA-256. De automatische broncodearchieven bevatten geen firmware. Maak eerst een back-up.
 
-[PIM-Mesh-Community-9.3-T-Deck-16MB.zip](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
+[PIM-Mesh-Community-9.3-T-Deck-16MB.zip (versie-informatie in het Frans)](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · `PIM-Mesh-Community-9.3-T-Deck-16MB.zip.sha256`
 
 Maak apart een back-up van de microSD. Bewaar de flashback-up op een versleuteld, niet gedeeld volume. Die bevat geheimen. Deel hem nooit en gebruik hem alleen op het originele apparaat.
 
@@ -32,7 +32,7 @@ f93a2c965b82719f6f8464a771b639f82177cf0ba7bdcc747cbd1220ce29154b
 
 ## Maak een back-up van uw T-Deck
 
-[esptool 5](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
+[esptool 5 (in het Engels)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/basic-commands.html) · [verify-flash (in het Engels)](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/esptool/advanced-commands.html)
 
 Vervang PORT door uw seriële poort. Gebruik een nieuwe bestandsnaam voor de back-up. Volg zo nodig de instructies van de fabrikant voor de programmeermodus.
 

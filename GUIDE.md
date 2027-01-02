@@ -30,13 +30,13 @@ Hors zone, Auto GPS conserve le dernier profil et avertit après trois positions
 
 Le GPS repère une zone géographique. Plusieurs réseaux peuvent y coexister. Avant d’émettre, comparez les paramètres avec ceux du groupe local et vérifiez les règles en vigueur et la bande de votre matériel. Nos essais ne couvrent pas les liaisons dans chaque pays.
 
-- [Belgique · MeshCore België](https://meshcore.radio-actief.be/instellingen/)
-- [Pays-Bas · Mesh-Up](https://www.mesh-up.nl/sf7/)
-- [Luxembourg · MeshCore Info](https://meshcore-info.eu/en/country/lu/)
-- [France métropolitaine · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
-- [Allemagne · Mesh Rheinland](https://www.meshrheinland.de/meshcore/companion-setup)
-- [Suisse · MeshCore Switzerland](https://www.meshcore.ch/regions/)
-- [Grande-Bretagne · Essex MeshCore](https://essexmesh.uk/meshcore-settings/)
+- [Belgique · MeshCore Info](https://meshcore-info.eu/fr/country/be/#settings)
+- [France · Gaulix](https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/)
+- [Luxembourg · MeshCore Info](https://meshcore-info.eu/fr/country/lu/#settings)
+- [Pays-Bas · MeshCore Info](https://meshcore-info.eu/fr/country/nl/#settings)
+- [Allemagne · MeshCore Info](https://meshcore-info.eu/fr/country/de/#settings)
+- [Suisse · MeshCore Info](https://meshcore-info.eu/fr/country/ch/#settings)
+- [Royaume-Uni · MeshCore Info](https://meshcore-info.eu/fr/country/gb/#settings)
 
 ## Mettre les profils à jour sur microSD
 
@@ -78,7 +78,7 @@ Téléchargez un ZIP pour préparer la microSD sur ordinateur. Ces cartes serven
 
 [Régions](https://pimconsult.github.io/pim-mesh-community/t-deck/?lang=fr#atlas) · [Tailles, zooms et SHA-256](https://pimconsult.github.io/pim-mesh-community/maps/manifest.json)
 
-[Made with Natural Earth](https://www.naturalearthdata.com/) · Villes adaptées de [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+[Made with Natural Earth (EN)](https://www.naturalearthdata.com/) · Villes adaptées de [GeoNames (EN)](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr))
 
 Sauvegardez la carte, vérifiez le SHA-256 puis extrayez le ZIP. Copiez le dossier tiles à la racine de la microSD. Conservez les fichiers existants sauf si vous souhaitez les remplacer. Pour actualiser un atlas, répétez cette opération avec le nouveau ZIP.
 
@@ -138,4 +138,4 @@ Testez d’abord un échange à proximité. Sans position GPS, les mesures manqu
 
 Précisez la version, les étapes et le résultat. Ne partagez ni clé, ni code de jumelage, ni conversation privée.
 
-[Groupes MeshCore](https://pimconsult.github.io/pim-mesh-community/#community) · [Signaler un bug logiciel sur GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
+[Groupes MeshCore](https://pimconsult.github.io/pim-mesh-community/?lang=fr#community) · [Signaler un bug logiciel sur GitHub](https://github.com/pimconsult/pim-mesh-community/issues)
