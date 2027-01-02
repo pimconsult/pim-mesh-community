@@ -160,3 +160,9 @@ body.home header nav:not(.langs) a{line-height:1.25;text-align:center;justify-co
  body.home header nav:not(.langs) a:last-child,body.deck header nav:not(.langs) a:first-child{grid-column:1/-1}
  .kit{padding:1rem}
 }
+
+#community .network-map{margin-top:1.15rem;border-top:1px solid var(--line);padding-top:.85rem}
+#community .network-map a,#pim .pim-site{font-weight:650}
+#community .network-map p{margin:.32rem 0 0;font-size:.92rem}
+#pim .pim-site{display:inline-flex;align-items:center;min-height:44px}
+#pim #feedback{margin-top:.4rem;border-top:1px solid var(--line);gap:.25rem 1rem}

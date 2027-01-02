@@ -2,7 +2,7 @@
 
 [Français](INSTALLATION.md) · [Nederlands](nl/INSTALLATION.md) · [English](en/INSTALLATION.md) · [Deutsch](de/INSTALLATION.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Solutions drones](https://pimdrone.eu/) · [Essais et limites (FR)](VALIDATION.md)
 
 **Pour LILYGO T-Deck ou T-Deck Plus avec ESP32-S3, 16 Mio de flash, 8 Mio de PSRAM et SX1262. Vérifiez la révision exacte. Ne pas installer sur Pro ou Max.**
 

@@ -73,7 +73,7 @@ Les écrans de 320 × 240 pixels sont produits par le moteur graphique LVGL à p
 - Le projet vise les **LILYGO T-Deck et T-Deck Plus** équipés d’un ESP32-S3, d’une radio SX1262 et de 16 Mio de flash.
 - Le GPS est nécessaire pour géolocaliser les mesures. Le partage de position est désactivé par défaut au premier paramétrage.
 - Prévoyez une **microSD** pour les fonds de carte et la conservation des sorties.
-- Community utilise **MeshCore**. Le pont Duo vers Meshtastic, les photos, la météo de station et les outils de mise à jour internes de PIM sont exclus de cette édition.
+- Community utilise **MeshCore**. Pour un T-Deck livré avec Meshtastic, suivez le [guide d’installation](INSTALLATION.md) après avoir sauvegardé votre appareil.
 
 ## Utiliser ce dépôt
 

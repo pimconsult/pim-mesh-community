@@ -1,6 +1,6 @@
 # Essais et disponibilité de Community
 
-[Présentation](README.md) · [Guide terrain](GUIDE.md) · [Site de PIM](https://pim-consult.be/)
+[Présentation](README.md) · [Guide terrain](GUIDE.md) · [Site de PIM](https://pimdrone.eu/)
 
 ## Community 9.3
 
@@ -57,7 +57,7 @@
 | Premier démarrage | Sur ordinateur, parcours de l’assistant avec gestes simulés, retour en arrière et arrivée à l’accueil avec partage de position désactivé. Sur appareil, contrôles par USB. |
 | Essai matériel | Démarrages sur un T-Deck déjà configuré. Stockage chargé, microSD détectée, activité du récepteur observée. Le logiciel précédent a ensuite été rétabli. |
 | Bluetooth | Sur mémoire vierge, une première écoute de dix secondes n’a pas capté d’annonce. Au second essai, la première a été détectée après 18,6 secondes. Annonces détectées aux deux redémarrages. La réception d’une annonce ne valide pas la stabilité d’une conversation. |
-| Séparation des éditions | Contrôle d’absence de marqueurs internes connus dans les images Community. Les fonctions de station, de maintenance interne et de pont Duo ne sont pas distribuées. |
+| Périmètre de la publication | Contrôle d’absence de marqueurs internes connus dans les images Community. |
 
 ## Limites des essais
 

@@ -4,7 +4,7 @@
 
 [Français](GUIDE.md) · [Nederlands](nl/GUIDE.md) · [English](en/GUIDE.md) · [Deutsch](de/GUIDE.md)
 
-[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM Consult](https://pim-consult.be/) · [Essais et limites (FR)](VALIDATION.md)
+[PIM Mesh](https://pimconsult.github.io/pim-mesh-community/?lang=fr) · [v9.3.0](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) · [PIM · Solutions drones](https://pimdrone.eu/) · [Essais et limites (FR)](VALIDATION.md)
 
 [Installation et restauration](INSTALLATION.md)
 

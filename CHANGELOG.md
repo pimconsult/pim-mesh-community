@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Communauté MeshCore et présentation de PIM
+
+Avant, les visiteurs ne pouvaient pas rejoindre le site principal depuis le parcours et la carte du réseau manquait au premier contact. Les accueils expliquent désormais la messagerie sans Internet et donnent accès à la carte des relais. Une courte présentation de PIM suit le parcours. Les pages du projet proposent un lien localisé vers pimdrone.eu avec un identifiant de provenance par page, sans script de suivi. Les liens des guides Markdown et l’adresse du site dans les données structurées suivent la même marque. Le lien allemand annonce la destination anglaise. La FAQ et les documents publics se limitent à la compatibilité de Community.
+
 ## Community 9.3 · Pays détaillés en Wi-Fi
 
 La 9.2 proposait un aperçu national aux zooms 4 à 10 et les rues d’une zone locale aux zooms 11 à 15. La [9.3](https://github.com/pimconsult/pim-mesh-community/releases/tag/v9.3.0) ajoute le téléchargement en Wi-Fi d’un pays aux zooms 0 à 15 pour les six pays proposés par Oxed. La taille affichée correspond à l’archive réseau. La microSD peut nécessiter plus d’espace. La reprise est manuelle et nécessite la même archive mensuelle. Les tuiles existantes restent prioritaires.
