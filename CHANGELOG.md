@@ -1,5 +1,11 @@
 # Historique de la publication
 
+## Guide terrain du T-Deck · Community 9.3
+
+Avant, les étapes de configuration, les cartes et les mesures GPS se suivaient dans une longue page. Le guide en français, néerlandais, anglais et allemand reprend désormais les deux parcours de la maquette validée. On peut démarrer le T-Deck et confirmer un premier message ou préparer une sortie avec une liste adaptée. Les étapes proposent les écrans du simulateur dans la langue choisie. Les cartes et la mesure GPS restent facultatives pour communiquer.
+
+Les quatre PDF 9.3 ont été actualisés à leurs adresses existantes. Ils comprennent un sommaire cliquable et une feuille de relevés. Les anciens guides PDF 9.1 et 9.2, l’accueil et les logiciels restent inchangés.
+
 ## Accueil MeshCore et premier message
 
 L’accueil envoyait vers des fiches de vendeurs et séparait les conseils de mise en route. Les versions française, néerlandaise, anglaise et allemande permettent désormais de rejoindre un groupe, de choisir une radio, de la configurer et de préparer un premier message. Le T-Deck et le répéteur SenseCAP Solar Node P1-Pro gardent des explications distinctes. Les liens marchands et les indications de stock ont été retirés de l’accueil. Les anciens raccourcis vers le T-Deck et les cartes restent accessibles.

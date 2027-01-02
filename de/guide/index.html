@@ -12,18 +12,18 @@
 <link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/guide/">
 <link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/guide/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../site.css">
-<meta name="theme-color" content="#102c48">
+<meta name="theme-color" content="#0f2b4c">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Praxisleitfaden · MeshCore auf dem T-Deck | PIM Mesh 9.3">
 <meta property="og:description" content="Richten Sie Ihr T-Deck ein, wählen Sie das MeshCore-Netz und prüfen Sie beide Funkrichtungen auf einer GPS-Tour. Mit Checkliste und Fehlerhilfe.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/de/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/de/preview93.png">
-<meta property="og:image:alt" content="PIM Mesh Community · Offizielles Foto des T-Deck Plus von LILYGO">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/de/guide/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Praxisleitfaden für PIM Mesh Community 9.3 mit einem T-Deck auf einer topografischen Karte.">
 <meta name="twitter:card" content="summary_large_image">
 
-<script defer src="../../lang.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
       "@type": "Organization",
       "@id": "https://pim-consult.be/#pim",
       "name": "PIM Consult",
-      "legalName": "PIM Consult SRL",
+      "legalName": "PIM-CONSULT SRL",
       "url": "https://pimdrone.eu/",
       "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
     },
@@ -52,17 +52,24 @@
       "about": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
       },
-      "image": "https://pimconsult.github.io/pim-mesh-community/de/radio91.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/de/guide/cover.jpg",
       "articleSection": [
-        "Vor dem Start",
         "Erster Start",
         "Funknetz",
-        "Offlinekarten",
         "Erste Nachricht",
+        "Vor dem Start",
+        "Offlinekarten",
         "GPS-Tour",
         "Messwerte lesen",
         "Fehlerbehebung"
-      ]
+      ],
+      "dateModified": "2027-01-02",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://pimconsult.github.io/pim-mesh-community/de/guide/PIM-Mesh-9.3-DE.pdf",
+        "inLanguage": "de"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -108,80 +115,846 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../../field.css">
+<meta name="twitter:image" content="https://pimconsult.github.io/pim-mesh-community/de/guide/cover.jpg">
+<meta name="twitter:image:alt" content="Praxisleitfaden für PIM Mesh Community 9.3 mit einem T-Deck auf einer topografischen Karte.">
+<link rel="alternate" type="application/pdf" href="https://pimconsult.github.io/pim-mesh-community/de/guide/PIM-Mesh-9.3-DE.pdf" title="Praxisleitfaden · MeshCore auf dem T-Deck | PIM Mesh 9.3">
+<link rel="stylesheet" href="../../guide/guide.css?v=93-270102">
+<script defer src="../../guide/guide.js?v=93-270102"></script>
 </head>
-<body class="manual">
-<a class="skip" href="#contenu">Zum Inhalt</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Sprache"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de" aria-current="page">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.3</a><h1>Praxisleitfaden · LILYGO T-Deck</h1><p>Richten Sie Ihr T-Deck ein, wählen Sie das MeshCore-Netz und prüfen Sie beide Funkrichtungen auf einer GPS-Tour. Mit Checkliste und Fehlerhilfe.</p><div class="actions"><a href="../#community">Noch kein Funkgerät?</a><a class="pdf" download href="PIM-Mesh-9.3-DE.pdf">PDF 9.3</a><button hidden id="print">Drucken</button></div></div>
-<div class="pages"><nav id="toc" aria-label="Inhalt"><strong>Inhalt</strong><a href="#start">Erster Start</a>
-<a href="#radio">Funknetz</a>
-<a href="#message">Erste Nachricht</a>
-<a href="#check">Vor dem Start</a>
-<a href="#maps">Offlinekarten</a>
-<a href="#gps">GPS-Tour</a>
-<a href="#snr">Messwerte lesen</a>
-<a href="#help">Fehlerbehebung</a></nav><article>
-<section id="start"><h2>Erster Start</h2>
-<aside><strong>Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.</strong><p>Das Werksabbild ersetzt alle 16 MiB des internen Speichers. Funkidentität, Kontakte, Gespräche, Kopplungen, Einstellungen und bisherige Software werden gelöscht. Für die Wiederherstellung benötigen Sie Ihre eigene geprüfte Sicherung.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung</a></p></aside><img class="screen" src="../start91.png" width="320" height="240" alt="Namenswahl, LVGL-Prüfstand 9.1"><p>Der Name ist in Ankündigungen und Kanalnachrichten sichtbar. Behalten Sie den Vorschlag oder wählen Sie einen kurzen Namen wie Lynx-27. Vermeiden Sie vollständige Namen, Adressen und Telefonnummern. Der Name ist kein Identitätsnachweis.</p>
-<p>GPS und Standortfreigabe sind getrennte Einstellungen. Beim ersten Start ist die Freigabe standardmäßig deaktiviert.</p>
-<p>Wählen Sie bei der Einrichtung Land / Netz. Öffnen Sie später Einstellungen → Funkprofil. Blättern Sie durch die Seiten, wählen Sie das Netz Ihrer Kontakte und bestätigen Sie die Auswahl. Sprache und Karte ändern das Funkprofil nicht.</p>
-<p>Im letzten Schritt müssen Sie ein Land oder Netz auswählen. Für Auto GPS aktivieren Sie GPS.</p>
-</section>
-<section id="radio"><h2>Funknetz</h2>
-<img class="screen" src="../radio91.png" width="320" height="240" alt="Länder und MeshCore-Netze"><p>Auto GPS deckt Belgien, Frankreich, Luxemburg und die Niederlande ab. Prüfen Sie in Frankreich auch Hauts-de-France, Côte d’Opale und Bretagne. Prüfen Sie das Netz an Grenzen, bei Warnungen und außerhalb der Abdeckung manuell. Wählen Sie Deutschland, die Schweiz oder Großbritannien manuell.</p>
+<body id="top">
+<div id="root"><a class="skip" href="#content">Zum Leitfaden</a>
+<header class="mast"><div class="wrap head"><a class="logo" href="../../de/?lang=de" title="Zur Startseite" target="_blank" rel="noopener noreferrer"><img src="../../landing/pim.svg" alt="PIM" width="76" height="25"></a>
+<nav id="nav" aria-label="Hauptnavigation"><a class="nav-home" href="../../de/?lang=de" rel="noopener noreferrer" target="_blank">Startseite<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<details class="nav-start"><summary>Erste Schritte<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list"><a href="#start">Erster Start</a><a href="#radio">Funknetz</a><a href="#message">Erste Nachricht</a></div></details>
+<details class="nav-start"><summary>Unterwegs<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list"><a href="#check">Vor dem Start</a><a href="#maps">Offlinekarten</a><a href="#gps">GPS-Tour</a><a href="#snr">Messwerte lesen</a></div></details>
+<a href="#help">Fehlerhilfe</a></nav>
+<details class="lang"><summary aria-label="Sprache wechseln · Deutsch">DE<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list langs"><a href="../../guide/?lang=fr" hreflang="fr" data-lang="fr" lang="fr">Français</a><a href="../../nl/guide/?lang=nl" hreflang="nl" data-lang="nl" lang="nl">Nederlands</a><a href="../../en/guide/?lang=en" hreflang="en" data-lang="en" lang="en">English</a><a href="../../de/guide/?lang=de" hreflang="de" data-lang="de" lang="de" aria-current="true">Deutsch<svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a></div></details>
+<a class="btn solid nav-btn" download="PIM-Mesh-9.3-DE.pdf" aria-label="Leitfaden als PDF herunterladen" href="PIM-Mesh-9.3-DE.pdf">PDF-Leitfaden<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a><button class="hamb" aria-label="Hauptnavigation" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" focusable="false" class="i i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div></header>
+<main>
+<section class="hero" aria-labelledby="headline"><div class="art" aria-hidden="true"><div class="panorama"><img class="photo" src="../../guide/terrain-guide.webp" alt="" width="2061" height="763" fetchpriority="high"><div class="lcd"><img width="320" height="240" alt="" src="screens/home.png"><span class="battery">73%</span></div></div></div><div class="wrap hero-inside"><div class="eyebrow">PIM Mesh Community 9.3</div>
+<h1 id="headline">Praxisleitfaden <br>für das T-Deck.</h1>
+<p>Richten Sie Ihr T-Deck oder T-Deck Plus ein, tauschen Sie eine erste Nachricht aus und testen Sie die Funkverbindung unterwegs.</p>
+<div class="actions"><a class="btn primary" href="#start">T-Deck einrichten<svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><a class="btn outline" href="#check">Tour vorbereiten<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div></section>
+<div class="wrap workspace" id="contenu">
+<nav aria-label="Inhalt" id="side"><div class="toc-group">
+<h3 class="label">Erste Schritte</h3>
+<a href="#start"><span>01</span>Erster Start</a><a href="#radio"><span>02</span>Funknetz</a><a href="#message"><span>03</span>Erste Nachricht</a>
+<h3 class="label">Unterwegs</h3>
+<a href="#check"><span>04</span>Vor dem Start</a><a href="#maps"><span>05</span>Offlinekarten</a><a href="#gps"><span>06</span>GPS-Tour</a><a href="#snr"><span>07</span>Messwerte lesen</a><a href="#help"><span>08</span>Fehlerbehebung</a></div><div class="not-yet">
+<p>Noch kein Funkgerät?</p>
+<a class="line" href="../../de/?lang=de#equipment" rel="noopener noreferrer" target="_blank">Funkgerät wählen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></nav>
+<details class="mobile-toc" id="toc"><summary><svg aria-hidden="true" focusable="false" class="i i-list" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg><span>Inhalt</span><span class="where">01 / 08</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary>
+<nav aria-label="Kapitel"><div class="toc-group">
+<h3 class="label">Erste Schritte</h3>
+<a href="#start"><span>01</span>Erster Start</a><a href="#radio"><span>02</span>Funknetz</a><a href="#message"><span>03</span>Erste Nachricht</a>
+<h3 class="label">Unterwegs</h3>
+<a href="#check"><span>04</span>Vor dem Start</a><a href="#maps"><span>05</span>Offlinekarten</a><a href="#gps"><span>06</span>GPS-Tour</a><a href="#snr"><span>07</span>Messwerte lesen</a><a href="#help"><span>08</span>Fehlerbehebung</a></div><div class="not-yet">
+<p>Noch kein Funkgerät?</p>
+<a class="line" href="../../de/?lang=de#equipment" rel="noopener noreferrer" target="_blank">Funkgerät wählen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></nav>
+</details>
+<article id="content" tabindex="-1" aria-labelledby="headline">
+<section class="chapter" id="start" aria-labelledby="start-title"><div class="chapter-cap"><span class="label">Erste Schritte<span class="separator"> / </span>01<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="start-title" tabindex="-1">Erster Start</h2>
+<p class="lead">PIM Mesh ist bereits installiert? Folgen Sie den vier Bildschirmen beim ersten Start.</p>
+<div class="shortcut"><a class="line" href="#message">Schon eingerichtet? Zur ersten Nachricht<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<details class="fold install" data-ref="install"><summary><span>PIM Mesh erstmals installieren</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.</p>
+<div class="notice warn"><svg aria-hidden="true" focusable="false" class="i i-warn" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 1.8 20h20.4L12 3Zm0 6v4m0 3h.01"/></svg><div><strong>Sichern Sie Ihr T-Deck vor der Installation.</strong>
+<p>Das Werksabbild ersetzt alle 16 MiB des internen Speichers. Funkidentität, Kontakte, Gespräche, Kopplungen, Einstellungen und bisherige Software werden gelöscht. Für die Wiederherstellung benötigen Sie Ihre eigene geprüfte Sicherung.</p>
+</div></div>
+<p>Prüfen Sie Modell und Sicherung. Folgen Sie dann der Anleitung am Computer mit einem USB-C-Datenkabel. Wenn PIM Mesh schon läuft, ist keine Neuinstallation nötig.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+<div class="lesson" data-lesson="start">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-start-0"><span class="step-index">1</span><span>Rufnamen wählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-0">
+<p>Übernehmen Sie unter <strong>Gerätename</strong> den Vorschlag oder wählen Sie einen kurzen Namen wie <strong>Lynx-27</strong>. Tippen Sie auf <strong>Weiter</strong>.</p>
+<p class="note">Dieser Name ist öffentlich. Geben Sie weder vollständigen Namen noch Adresse oder Telefonnummer an.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="start91" aria-label="Vergrößern · Rufnamen wählen"><img loading="lazy" alt="T-Deck-Display · Rufnamen wählen" width="320" height="240" src="screens/start91.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-start-1"><span class="step-index">2</span><span>GPS ein- oder ausschalten</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-1">
+<p>Für Kanalnachrichten genügt <strong>GPS aus</strong>. Wählen Sie <strong>GPS ein</strong> für die Position auf der Karte oder für Auto GPS. Tippen Sie auf <strong>Weiter</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage1" aria-label="Vergrößern · GPS ein- oder ausschalten"><img loading="lazy" alt="T-Deck-Display · GPS ein- oder ausschalten" width="320" height="240" src="screens/stage1.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-start-2"><span class="step-index">3</span><span>Standortfreigabe festlegen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-2">
+<p>Mit <strong>Nicht teilen</strong> sehen Sie Ihren Standort, ohne ihn zu senden. Die Freigabe ist anfangs ausgeschaltet. Tippen Sie auf <strong>Weiter</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage2" aria-label="Vergrößern · Standortfreigabe festlegen"><img loading="lazy" alt="T-Deck-Display · Standortfreigabe festlegen" width="320" height="240" src="screens/stage2.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 3 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-start-3"><span class="step-index">4</span><span>Netz auswählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-3">
+<p>Schließen Sie vor dem Senden die passende Antenne an. Tippen Sie auf <strong>Land / Netz</strong>. Lassen Sie die Profilliste für das nächste Kapitel geöffnet.</p>
+<p class="note">Zum Abschließen des ersten Starts müssen Sie ein Netz auswählen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage3" aria-label="Vergrößern · Netz auswählen"><img loading="lazy" alt="T-Deck-Display · Netz auswählen" width="320" height="240" src="screens/stage3.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 4 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div></section>
+<section class="chapter" id="radio" aria-labelledby="radio-title"><div class="chapter-cap"><span class="label">Erste Schritte<span class="separator"> / </span>02<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="radio-title" tabindex="-1">Funknetz</h2>
+<p class="lead">Fragen Sie Ihre Gruppe nach Funkprofil und Kanal. Menüsprache und Karte legen das Funkprofil nicht fest.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><div class="lesson" data-lesson="radio">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-radio-0"><span class="step-index">1</span><span>Funkprofil öffnen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-0">
+<p>Bei der Einrichtung öffnet <strong>Land / Netz</strong> direkt die Liste. Öffnen Sie bei einem eingerichteten T-Deck <strong>Einstellungen</strong> und scrollen Sie zu <strong>Funkprofil</strong>.</p>
+<p class="note"><strong>Nutzungsprofile</strong> ändert Anzeige und Hinweise. Das Netz bleibt gleich.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="settings" aria-label="Vergrößern · Funkprofil öffnen"><img loading="lazy" alt="T-Deck-Display · Funkprofil öffnen" width="320" height="240" src="../../landing/de/settings.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-radio-1"><span class="step-index">2</span><span>Netz der Gruppe wählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-1">
+<p>Suchen Sie das vereinbarte Profil. Nutzt die Gruppe etwa <strong>Belgien</strong>, wählen Sie es aus und tippen Sie auf <strong>Bestätigen</strong>. Prüfen Sie die Wahl in Grenznähe immer von Hand.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="radio91" aria-label="Vergrößern · Netz der Gruppe wählen"><img loading="lazy" alt="T-Deck-Display · Netz der Gruppe wählen" width="320" height="240" src="screens/radio91.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-radio-2"><span class="step-index">3</span><span>Profil nicht sichtbar?</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-2">
+<p>Steht Ihr Profil auf der ersten Seite, behalten Sie Ihre Auswahl. Andernfalls tippen Sie auf <strong>1/2 &gt;</strong>. Wählen Sie auf der zweiten Seite das Gruppenprofil und tippen Sie auf <strong>Bestätigen</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="radio2" aria-label="Vergrößern · Profil nicht sichtbar?"><img loading="lazy" alt="T-Deck-Display · Profil nicht sichtbar?" width="320" height="240" src="screens/radio2.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 3 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-radio-3"><span class="step-index">4</span><span>Prüfen und abschließen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-3">
+<p>Prüfen Sie beim ersten Start das gewählte Profil und tippen Sie auf <strong>Fertig</strong>. Beide Geräte müssen dasselbe Profil und denselben Kanal verwenden.</p>
+<p class="note">In diesem Beispiel hat die Gruppe auf Seite zwei die Schweiz gewählt. Bei Ihnen muss das mit Ihrer Gruppe vereinbarte Profil stehen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="choice" aria-label="Vergrößern · Prüfen und abschließen"><img loading="lazy" alt="T-Deck-Display · Prüfen und abschließen" width="320" height="240" src="screens/choice.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 4 / 4</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div><div class="more">
+<details class="fold " data-ref="regional"><summary><span>Profil bei einer lokalen Gruppe prüfen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>GPS bestimmt ein Gebiet, in dem mehrere Netze aktiv sein können. Vergleichen Sie vor dem Senden die Einstellungen mit der örtlichen Gruppe und prüfen Sie die geltenden Vorschriften und das Frequenzband Ihres Geräts. Wir haben Funkverbindungen nicht in jedem Land getestet.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><ul class="regions">
+<li><a rel="noopener noreferrer" target="_blank" href="https://meshcore.radio-actief.be/instellingen/">Belgien · MeshCore België<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.mesh-up.nl/sf7/">Niederlande · Mesh-Up<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Frankreich in Europa · Gaulix<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.meshrheinland.de/meshcore/companion-setup">Deutschland · Mesh Rheinland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.meshcore.ch/regions/">Schweiz · MeshCore Switzerland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://essexmesh.uk/meshcore-settings/">Großbritannien · Essex MeshCore<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+</ul></div></details>
+<details class="fold " data-ref="auto"><summary><span>Wann ist Auto GPS sinnvoll?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Auto GPS deckt Belgien, Frankreich, Luxemburg und die Niederlande ab. Prüfen Sie in Frankreich auch Hauts-de-France, Côte d’Opale und Bretagne. Prüfen Sie das Netz an Grenzen, bei Warnungen und außerhalb der Abdeckung manuell. Wählen Sie Deutschland, die Schweiz oder Großbritannien manuell.</p>
 <p>Außerhalb des Gebiets behält Auto GPS das letzte Profil bei. Nach drei Positionsbestimmungen außerhalb des Gebiets erscheint eine Warnung. Ohne Position gibt es keine Warnung. Die Warnung verhindert das Senden nicht.</p>
-<p>GPS bestimmt ein Gebiet, in dem mehrere Netze aktiv sein können. Vergleichen Sie vor dem Senden die Einstellungen mit der örtlichen Gruppe und prüfen Sie die geltenden Vorschriften und das Frequenzband Ihres Geräts. Wir haben Funkverbindungen nicht in jedem Land getestet.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgien · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Niederlande · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Frankreich in Europa · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Deutschland · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Schweiz · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Großbritannien · Essex MeshCore</a></li></ul><p><a href="#message">Erste Nachricht senden</a></p>
-<h3>Profile per microSD aktualisieren</h3><p>Laden Sie ein Beispiel herunter, legen Sie profiles.txt im Stammverzeichnis der microSD ab und öffnen Sie Einstellungen → Funkprofil → SD. Prüfen Sie das vorgeschlagene Netz und bestätigen Sie Ihre Wahl. Die Datei ergänzt zugelassene Optionen, ohne die Firmware zu ändern.</p>
-<p><a href="../../profiles/CH/profiles.txt">Schweiz</a> · <a href="../../profiles/GB/profiles.txt">Großbritannien</a></p>
+</div></details>
+<details class="fold " data-ref="sd"><summary><span>Profile per microSD aktualisieren</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Laden Sie ein Beispiel herunter, legen Sie profiles.txt im Stammverzeichnis der microSD ab und öffnen Sie Einstellungen → Funkprofil → SD. Prüfen Sie das vorgeschlagene Netz und bestätigen Sie Ihre Wahl. Die Datei ergänzt zugelassene Optionen, ohne die Firmware zu ändern.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../profiles/CH/profiles.txt">Schweiz<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../profiles/GB/profiles.txt">Großbritannien<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<p>SD ersetzt die gespeicherte Zusatzliste. Das aktive Netz ändert sich erst, wenn Sie ein Profil auswählen und bestätigen.</p>
+<p>Sichern Sie die alte Datei vor dem Ersetzen. Verwenden Sie UTF-8 ohne BOM. Tragen Sie nach der ersten Zeile ein bis vier verschiedene Codes aus der Liste ein, einen pro Zeile. Fügen Sie weder Schlüssel noch Frequenzen hinzu.</p>
+<p><code>PIM91,1</code></p>
+<p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
+</div></details>
+</div></section>
+<section class="chapter" id="message" aria-labelledby="message-title"><div class="chapter-cap"><span class="label">Erste Schritte<span class="separator"> / </span>03<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="message-title" tabindex="-1">Erste Nachricht</h2>
+<p class="lead">Für den ersten Austausch genügen zwei Funkgeräte in Reichweite mit einem gemeinsamen Kanal. Karten, GPS und Repeater sind optional.</p>
+<div class="split">
+<ol class="numbered">
+<li>
+<h3>Zu zweit testen</h3>
+<p>Bleiben Sie in der Nähe. Prüfen Sie Akku, Antenne und Profil beider Funkgeräte. Vereinbaren Sie einen bereits eingerichteten Kanal.</p>
+</li>
+<li>
+<h3>Vereinbarten Kanal öffnen</h3>
+<p>Tippen Sie auf dem Startbildschirm auf <strong>Nachrichten</strong> und dann auf <strong>Kanäle</strong>. Öffnen Sie den vereinbarten Kanal. <strong>+</strong> öffnet die Kontakte.</p>
+</li>
+<li>
+<h3>Empfang bestätigen</h3>
+<p>Schreiben Sie eine Nachricht und tippen Sie rechts auf das Sendesymbol. Bitten Sie Ihr Gegenüber, das gewählte Wort zu wiederholen. Alle im Kanal können mitlesen.</p>
+</li>
+</ol>
+<figure class="frame"><button type="button" class="picture" data-picture="home" aria-label="Vergrößern · Vereinbarten Kanal öffnen"><img loading="lazy" alt="T-Deck-Display · Vereinbarten Kanal öffnen" width="320" height="240" src="screens/home.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Beispiel</span></figcaption></figure>
+</div><div class="dialogue">
+<h3 class="label">Beispiel im Kanal</h3>
+<dl><dt>Sie</dt><dd>Funkprobe. Können Sie das Wort „Tanne“ wiederholen?</dd><dt>Gegenstelle</dt><dd>Empfangen. Das Wort lautet „Tanne“.</dd></dl>
+<p>Die Antwort mit dem vereinbarten Wort bestätigt den Austausch. Die Sendeanzeige allein genügt nicht. Die Nachricht kann über einen Repeater gelaufen sein.</p>
+</div><div class="more">
+<details class="fold " data-ref="reply"><summary><span>Keine Antwort?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div></details>
+<details class="fold " data-ref="shortcuts"><summary><span>Kontakte und Schnellzugriff</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body"><div class="split"><div>
+<p>Zitieren Sie eine Nachricht in Ihrer Antwort. Kombinieren Sie Favoriten, letzte Aktivität, GPS-Entfernung und direkten Empfang zur Kontaktsuche. Die Archivierung auf microSD ist optional.</p>
+<p>Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile regeln Bildschirm und Hinweise. Prüfen Sie die Kopplung im Bluetooth-Protokoll oder öffnen Sie Funkanalyse und Akkudiagnose.</p>
+</div>
+<figure class="frame"><button type="button" class="picture" data-picture="profiles" aria-label="Vergrößern · Anzeige und Akku"><img loading="lazy" alt="T-Deck-Display · Anzeige und Akku" width="320" height="240" src="screens/profiles.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Beispiel</span></figcaption></figure>
+</div></div></details>
+</div></section>
+<section class="chapter" id="check" aria-labelledby="check-title"><div class="chapter-cap"><span class="label">Unterwegs<span class="separator"> / </span>04<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="check-title" tabindex="-1">Vor dem Start</h2>
+<p class="lead">Haken Sie die Punkte nach der Prüfung am T-Deck ab. Nehmen Sie Karten und GPS nur dazu, wenn Sie sie für diese Tour brauchen.</p>
+<div class="split checklist"><div id="checks"><div class="status" role="status"><div><strong>Punkte geprüft</strong><span>0 / 3</span></div><progress aria-label="Punkte geprüft" max="3" value="0"></progress></div><div class="reset-box"><button type="button" class="line" data-action="reset" disabled><svg aria-hidden="true" focusable="false" class="i i-undo" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.4 7M3 4v7h7"/></svg>Neue Tour</button>
+<p></p>
+</div>
+<h3>Für den Funkkontakt</h3>
+<label class="tick"><input data-task="battery" type="checkbox" ><span>Akku geladen und passende Antenne angeschlossen.</span></label><label class="tick"><input data-task="network" type="checkbox" ><span>Funkprofil mit der lokalen Gruppe abgeglichen.</span></label><label class="tick"><input data-task="message" type="checkbox" ><span>Antwort auf die Testnachricht erhalten.</span></label>
+<h3>Für diese Tour</h3>
+<div class="extra"><label class="switch"><input data-task="maps" type="checkbox" ><span>Ich nutze Offlinekarten</span></label><div class="extra-checks"><label class="tick"><input data-task="coverage" type="checkbox" ><span>microSD erkannt, Karten am Start und Ziel sichtbar.</span></label><a class="line" href="#maps">Offlinekarten<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div><div class="extra"><label class="switch"><input data-task="gps" type="checkbox" ><span>Ich messe eine Repeater-Verbindung</span></label><div class="extra-checks"><label class="tick"><input data-task="location" type="checkbox" ><span>GPS-Position gültig und Standortfreigabe geprüft.</span></label><label class="tick"><input data-task="sd" type="checkbox" ><span>Die microSD ist erkannt und hat Platz für das Protokoll.</span></label><a class="line" href="#gps">GPS-Tour<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div>
+<p class="storage">Die Häkchen bleiben erhalten, solange diese Seite geöffnet ist.</p>
+</div><div class="prep">
+<figure class="frame"><button type="button" class="picture" data-picture="quick" aria-label="Vergrößern · Anzeige und Akku"><img loading="lazy" alt="T-Deck-Display · Anzeige und Akku" width="320" height="240" src="screens/quick.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Beispiel</span></figcaption></figure>
+<h3>Anzeige und Akku</h3>
+<p>Wischen Sie für den <strong>Schnellzugriff</strong> von oben nach unten. Prüfen Sie GPS und Helligkeit. Nutzungsprofile steuern Ruhezustand und Hinweise.</p>
+</div></div><div class="take"><div>
+<h3>Leitfaden offline mitnehmen</h3>
+<p>Speichern Sie die PDF für unterwegs auf dem Smartphone. Externe Links benötigen eine Internetverbindung.</p>
+</div><a class="btn solid " download="PIM-Mesh-9.3-DE.pdf" aria-label="Leitfaden als PDF herunterladen" href="PIM-Mesh-9.3-DE.pdf">Leitfaden als PDF herunterladen<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></section>
+<section class="chapter" id="maps" aria-labelledby="maps-title"><div class="chapter-cap"><span class="label">Unterwegs<span class="separator"> / </span>05<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="maps-title" tabindex="-1">Offlinekarten</h2>
+<p class="lead">Für eine Wanderung laden Sie die Straßen um Ihre Route. Für größere Gebiete wählen Sie ein Land oder eine Übersichtskarte.</p>
+<nav class="tabs" aria-label="Karte auswählen"><a id="tab-streets" href="#streets">Straßen Z15</a><a id="tab-country" href="#country">Land Z15</a><a id="tab-light" href="#light">Klein Z10</a><a id="tab-computer" href="#computer">Am Computer</a></nav>
+<div id="map-panel">
+<section class="map-mode" id="streets" aria-labelledby="tab-streets">
+<h3 class="fallback">Straßen Z15</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Sichern Sie die microSD, schließen Sie das T-Deck an den Strom an und prüfen Sie Uhrzeit und geschütztes WLAN.</div></div><div class="lesson" data-lesson="streets">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-streets-0"><span class="step-index">1</span><span>Kartenmitte festlegen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-0">
+<p>Öffnen Sie <strong>Karte</strong>, zentrieren Sie den gewünschten Ort und tippen Sie auf <strong>SD-Gebiete</strong>. Prüfen Sie oben die Koordinaten und öffnen Sie <strong>Land / Wege</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="coverage92" aria-label="Vergrößern · Kartenmitte festlegen"><img loading="lazy" alt="T-Deck-Display · Kartenmitte festlegen" width="320" height="240" src="screens/coverage92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 3</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-streets-1"><span class="step-index">2</span><span>Straßen im Umkreis wählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-1">
+<p>Tippen Sie unten rechts auf <strong>Straßen Z15</strong>. Sie wählen damit ein Quadrat um den angezeigten Mittelpunkt mit den Zoomstufen 11 bis 15.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergrößern · Straßen im Umkreis wählen"><img loading="lazy" alt="T-Deck-Display · Straßen im Umkreis wählen" width="320" height="240" src="../../de/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 3</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-streets-2"><span class="step-index">3</span><span>Breite wählen und laden</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-2">
+<p>Wählen Sie <strong>2, 4 oder 6 km</strong> Seitenlänge und tippen Sie auf <strong>OK HTTPS</strong>. Wenn WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf <strong>OK HTTPS</strong>. Lassen Sie den Bildschirm aktiv.</p>
+<p class="note">Bei mehr als 180 Kacheln wählen Sie ein kleineres Gebiet. Wählen Sie nach einer Unterbrechung dasselbe Gebiet, um fehlende Kacheln nachzuladen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="streets92" aria-label="Vergrößern · Breite wählen und laden"><img loading="lazy" alt="T-Deck-Display · Breite wählen und laden" width="320" height="240" src="../../de/streets92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 3 / 3</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="country" aria-labelledby="tab-country"><span id="wifi-maps"></span>
+<h3 class="fallback">Land Z15</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Sichern Sie die microSD, schließen Sie das T-Deck an den Strom an und prüfen Sie Uhrzeit und geschütztes WLAN.</div></div><div class="lesson" data-lesson="country">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-country-0"><span class="step-index">1</span><span>Land wählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-0">
+<p>Tippen Sie unter <strong>Karte → SD-Gebiete → Land / Wege</strong> auf das Land. Detailkarten gibt es für Belgien, die Niederlande, Frankreich, Deutschland, die Schweiz und Großbritannien.</p>
+<p class="note">Wählen Sie für Luxemburg Klein Z10 oder laden Sie die Straßen um einen Ort.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergrößern · Land wählen"><img loading="lazy" alt="T-Deck-Display · Land wählen" width="320" height="240" src="../../de/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-country-1"><span class="step-index">2</span><span>Archivgröße abfragen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-1">
+<p>Tippen Sie auf <strong>Land Z15 → Größe</strong>. Wenn WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf <strong>Größe</strong>. Das Archiv enthält Zoomstufen 0 bis 15.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="full93" aria-label="Vergrößern · Archivgröße abfragen"><img loading="lazy" alt="T-Deck-Display · Archivgröße abfragen" width="320" height="240" src="screens/full93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-country-2"><span class="step-index">3</span><span>Speicherplatz auf der microSD prüfen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-2">
+<p>Die Größe bezieht sich auf die ZIP-Datei. Entpackte Dateien können viel mehr Platz belegen. Lassen Sie Reserven und tippen Sie auf <strong>Laden</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="size93" aria-label="Vergrößern · Speicherplatz auf der microSD prüfen"><img loading="lazy" alt="T-Deck-Display · Speicherplatz auf der microSD prüfen" width="320" height="240" src="screens/size93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 3 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-country-3"><span class="step-index">4</span><span>Bildschirm geöffnet lassen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-3">
+<p>Lassen Sie das T-Deck am Strom. Der Transfer stoppt, wenn Sie den Bildschirm verlassen, auf <strong>Stopp</strong> tippen oder die PIN-Sperre aktiv wird.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="active93" aria-label="Vergrößern · Bildschirm geöffnet lassen"><img loading="lazy" alt="T-Deck-Display · Bildschirm geöffnet lassen" width="320" height="240" src="screens/active93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 4 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="4" aria-expanded="true" aria-controls="stage-country-4"><span class="step-index">5</span><span>Nach einer Unterbrechung fortsetzen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-4">
+<p>Wählen Sie dasselbe Land und dann <strong>Land Z15 → Größe → Laden</strong>. Das Fortsetzen erfordert dasselbe Monatsarchiv. Bei einem neuen Archiv beginnt das Lesen von vorn. Vorhandene Kacheln bleiben erhalten.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="resume93" aria-label="Vergrößern · Nach einer Unterbrechung fortsetzen"><img loading="lazy" alt="T-Deck-Display · Nach einer Unterbrechung fortsetzen" width="320" height="240" src="screens/resume93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 5 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="5" aria-expanded="true" aria-controls="stage-country-5"><span class="step-index">6</span><span>Start und Ziel prüfen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-5">
+<p>Öffnen Sie die Karte, sobald <strong>Fertig</strong> erscheint. Prüfen Sie bei ausgeschaltetem WLAN die Straßen an Start und Ziel in mehreren Zoomstufen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="done93" aria-label="Vergrößern · Start und Ziel prüfen"><img loading="lazy" alt="T-Deck-Display · Start und Ziel prüfen" width="320" height="240" src="screens/done93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 6 / 6</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="light" aria-labelledby="tab-light">
+<h3 class="fallback">Klein Z10</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Sichern Sie die microSD, schließen Sie das T-Deck an den Strom an und prüfen Sie Uhrzeit und geschütztes WLAN.</div></div><div class="lesson" data-lesson="light">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-light-0"><span class="step-index">1</span><span>Übersichtskarte wählen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-light-0">
+<p>Wählen Sie unter <strong>Karte → SD-Gebiete → Land / Wege</strong> eines der sieben Länder, auch Luxemburg.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergrößern · Übersichtskarte wählen"><img loading="lazy" alt="T-Deck-Display · Übersichtskarte wählen" width="320" height="240" src="../../de/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 2</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-light-1"><span class="step-index">2</span><span>Zoomstufen 4 bis 10 laden</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-light-1">
+<p>Wählen Sie <strong>Klein Z10</strong>, dann <strong>OK HTTPS</strong>. Die Karte dient der Orientierung in der Region. Für Straßendetails wählen Sie <strong>Straßen Z15</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="belgium93" aria-label="Vergrößern · Zoomstufen 4 bis 10 laden"><img loading="lazy" alt="T-Deck-Display · Zoomstufen 4 bis 10 laden" width="320" height="240" src="screens/belgium93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 2</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="computer" aria-labelledby="tab-computer">
+<h3 class="fallback">Am Computer</h3>
+<div class="computer">
+<p>Erstellen Sie für Straßen eine lokale ZIP-Datei oder wählen Sie eine detaillierte Landeskarte. Für eine Übersicht wählen Sie unten ein Land. Eine PMTiles-Datei allein reicht nicht aus.</p>
+<a class="line" href="../../de/t-deck/?lang=de#streets" rel="noopener noreferrer" target="_blank">Straßen-ZIP vorbereiten<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<h3>Kleine Regionalkarten · Zoom 4 bis 10</h3>
+<p>Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersichtskarten dienen der regionalen Orientierung. Sie bieten weder Routenberechnung noch Straßenpläne.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../maps/BE.zip">Belgien<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/NL.zip">Niederlande<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/LU.zip">Luxemburg<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/FR.zip">Frankreich in Europa<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/DE.zip">Deutschland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/CH.zip">Schweiz<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/GB.zip">Vereinigtes Königreich<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../de/t-deck/?lang=de#atlas">Regionen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Größen, Zoomstufen und SHA-256<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<h3>Dateien auf die microSD kopieren</h3>
+<p>Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv. Kopieren Sie den Ordner tiles in das Stammverzeichnis der microSD. Ersetzen Sie vorhandene Dateien nur gezielt. Für eine Aktualisierung wiederholen Sie dies mit der neuen ZIP-Datei.</p>
+<p>Bei gleicher Kachel hat /pimmap Vorrang vor /tiles. Falls Sie das Gebiet bereits per WLAN geladen haben, sichern Sie /pimmap und aktualisieren Sie auch dort die betreffenden Dateien. Behalten Sie andere Karten bei.</p>
+</div></section>
+</div><div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Schalten Sie vor dem Start WLAN aus und prüfen Sie die Strecke in mehreren Zoomstufen. Das T-Deck berechnet keine Route.</div></div><div class="more">
+<details class="fold " data-ref="interruption"><summary><span>Download unterbrochen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen.</p>
+<p>„Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p>
+</div></details>
+<details class="fold " data-ref="storage"><summary><span>Speicherplatz, Fortsetzen und übertragene Daten</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Die Größe in MB bezieht sich auf das monatliche ZIP-Archiv von Oxed für die Zoomstufen 0 bis 15. Das T-Deck liest es blockweise über HTTPS und speichert die Kacheln unter /pimmap. Vorhandene Dateien unter /pimmap und /tiles bleiben erhalten. Der Server bundle.tiles.coalition.space erhält Ihre IP-Adresse und die Anfrage für das ausgewählte Land.</p>
+<p>Oxed bietet für Luxemburg kein Land-Z15-Archiv an. Für die Übersicht eines der sieben Länder wählen Sie Klein Z10 → OK HTTPS (Zoomstufen 4 bis 10).</p>
+<p>Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.</p>
+</div></details>
+<details class="fold " data-ref="tiles"><summary><span>Kacheln, Ordner und aktuelle Zoomstufe</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.</p>
+<h4>Eigene Karten</h4>
+<p>Für eigene Karten verwenden Sie PNG-Kacheln mit 256 × 256 Pixeln, die Sie offline speichern dürfen.</p>
+<p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
+<p>Ordner zeigen Zoomstufen, garantieren jedoch keine vollständige Abdeckung. Prüfen Sie Start und Ziel in mehreren Stufen. Verschieben Sie die Karte und zentrieren Sie sie erneut für die höchste verfügbare Detailstufe an Ihrem Standort. Ohne Kacheln zeigt das Radar bekannte Repeater.</p>
+</div></details>
+<details class="fold " data-ref="source"><summary><span>Kartenquellen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p><a rel="noopener noreferrer" target="_blank" href="https://www.naturalearthdata.com/">Made with Natural Earth<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · Ortsdaten bearbeitet nach <a rel="noopener noreferrer" target="_blank" href="https://www.geonames.org/">GeoNames<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> (<a rel="noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>)</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../de/t-deck/?lang=de#atlas">Regionen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Größen, Zoomstufen und SHA-256<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+</div></section>
+<section class="chapter" id="gps" aria-labelledby="gps-title"><div class="chapter-cap"><span class="label">Unterwegs<span class="separator"> / </span>06<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="gps-title" tabindex="-1">GPS-Tour</h2>
+<p class="lead">Vergleichen Sie den Empfang an zwei Orten mit demselben Repeater. Wählen Sie einen erreichbaren Repeater und zwei geeignete Haltepunkte.</p>
+<div class="lesson" data-lesson="gps">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-gps-0"><span class="step-index">1</span><span>GPS-Position bestimmen</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-gps-0">
+<p>Prüfen Sie Antenne, Profil und Speicherplatz auf der microSD. Schalten Sie GPS ein und warten Sie unter freiem Himmel auf eine gültige Position. Die Standortfreigabe kann aus bleiben.</p>
+<p class="note">Im Beispiel ist GPS ausgeschaltet. Tippen Sie zum Einschalten auf die GPS-Schaltfläche.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="quick" aria-label="Vergrößern · GPS-Position bestimmen"><img loading="lazy" alt="T-Deck-Display · GPS-Position bestimmen" width="320" height="240" src="screens/quick.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 1 / 2</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-gps-1"><span class="step-index">2</span><span>Freie Tour starten</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-gps-1">
+<p>Werkzeuge → GPS-Tour → Freie Tour starten. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="outils" aria-label="Vergrößern · Freie Tour starten"><img loading="lazy" alt="T-Deck-Display · Freie Tour starten" width="320" height="240" src="../../landing/de/outils.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Schritt 2 / 2</span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Beispiel</p>
+</div></section>
+</div>
+<section class="exercise">
+<h3>Test an zwei Messpunkten</h3>
+<ol class="numbered">
+<li>
+<h4>An Punkt A messen</h4>
+<p>Warten Sie an Punkt A mehrere Funkabfragen ab. Notieren Sie Uhrzeit, Repeater und jedes Wertepaar für Hin- und Rückweg. Erfassen Sie auch unbeantwortete Anfragen.</p>
+</li>
+<li>
+<h4>An Punkt B wiederholen</h4>
+<p>Verwenden Sie an Punkt B dasselbe Profil, dieselbe Antennenausrichtung und dieselbe Messdauer. Vergleichen Sie Messwerte desselben Repeaters. Erfassen Sie andere Repeater getrennt.</p>
+</li>
+<li>
+<h4>Tour speichern</h4>
+<p>Beenden und bestätigen Sie die Tour. Warten Sie, bis die microSD fertig beschrieben ist. Bei Schreibfehlern kann das Protokoll unvollständig sein. Entfernen Sie sensible Koordinaten vor der Weitergabe.</p>
+</li>
+</ol></section>
+<div class="take"><div>
+<h3>Messprotokoll</h3>
+<p>In der PDF finden Sie eine Tabelle für die Messwerte an beiden Punkten.</p>
+</div><a class="btn solid " download="PIM-Mesh-9.3-DE.pdf" aria-label="Leitfaden als PDF herunterladen" href="PIM-Mesh-9.3-DE.pdf">Leitfaden als PDF herunterladen<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></section>
+<section class="chapter" id="snr" aria-labelledby="snr-title"><div class="chapter-cap"><span class="label">Unterwegs<span class="separator"> / </span>07<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="snr-title" tabindex="-1">Messwerte lesen</h2>
+<p class="lead">Was bedeuten die Werte auf dem T-Deck? Betrachten Sie beide Funkrichtungen einzeln.</p>
+<div class="split"><div class="readings">
+<h3 class="label">Beispielmessung</h3>
+<div class="reading"><div><strong>Hin</strong>
+<p>T-Deck → Repeater</p>
+</div><em>+5,5 dB</em></div><div class="reading"><div><strong>Zurück</strong>
+<p>Repeater → T-Deck</p>
+</div><em>+7,5 dB</em></div>
+<p>In diesem Beispiel ist das Signal-Rausch-Verhältnis auf dem Rückweg höher. Die dB-Werte zeigen weder Entfernung noch Zustellrate an.</p>
+</div>
+<figure class="frame"><button type="button" class="picture" data-picture="trip" aria-label="Vergrößern · Beispielmessung"><img loading="lazy" alt="T-Deck-Display · Beispielmessung" width="320" height="240" src="screens/trip.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Beispiel</span></figcaption></figure>
+</div><div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Der Bildschirm zeigt eine gespeicherte Tour. <strong>GPS --</strong> bedeutet, dass keine gültige Position angezeigt wird. Ordnen Sie die Messung keinem genauen Ort zu.</div></div><div class="more">
+<details class="fold " data-ref="missing"><summary><span>Was tun, wenn der Repeater nicht antwortet?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Notieren Sie den Versuch getrennt. Ohne Antwort bleibt offen, in welcher Richtung die Verbindung fehlte. Prüfen Sie den Repeater und wiederholen Sie den Test am selben Ort.</p>
+</div></details>
+<details class="fold " data-ref="compare"><summary><span>Beide Punkte vergleichen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Gruppieren Sie die Messungen nach Repeater. Vergleichen Sie erst Hin an A und B, dann Zurück. Notieren Sie auch die Zahl der Rufe ohne Antwort.</p>
+<p>Bei derselben Verbindung bedeuten etwa −5 dB auf dem Hinweg und −9 dB auf dem Rückweg einen geringeren Signal-Rausch-Abstand auf dem Rückweg. Diese Werte zeigen weder Entfernung noch Zustellrate an.</p>
+</div></details>
+</div></section>
+<section class="chapter" id="help" aria-labelledby="help-title"><div class="chapter-cap"><span class="label">Praxisleitfaden<span class="separator"> / </span>08<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Ganzen Leitfaden drucken" title="Ganzen Leitfaden drucken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Drucken</span></button></div>
+<h2 class="chapter-title" id="help-title" tabindex="-1">Fehlerbehebung</h2>
+<p class="lead">Wählen Sie das passende Problem. Beginnen Sie mit den einfachen Prüfungen, bevor Sie Einstellungen ändern.</p>
+<div class="more">
+<details class="fold " data-ref="q0"><summary><span>Keine Antwort</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p>
+<a class="line" href="#message">Erste Nachricht<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q1"><summary><span>Kein Kanal in Nachrichten</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Öffnen Sie <strong>Nachrichten → Kanäle</strong> und prüfen Sie den Kanal auf beiden Geräten. Ist die Liste leer, fragen Sie die Gruppe vor dem nächsten Versuch nach den Einstellungen. Veröffentlichen Sie keine Schlüssel.</p>
+<a class="line" href="#radio">Funknetz<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q2"><summary><span>Keine Signalbalken</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Die Balken verschwinden mit zunehmendem Alter des Messwerts. Das bedeutet nicht, dass alle Repeater außer Reichweite sind. Ein Name erscheint, wenn sich der Repeater identifizieren lässt.</p>
+<a class="line" href="#snr">Messwerte lesen<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q3"><summary><span>Leere Karte</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Prüfen Sie, ob die microSD erkannt wird und die Dateien im richtigen Ordner liegen. Zoomen Sie heraus und prüfen Sie die Abdeckung. Starten Sie den WLAN-Download für fehlende Kacheln erneut.</p>
+<a class="line" href="#maps">Offlinekarten<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q4"><summary><span>WLAN-Übertragung unterbrochen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen. „Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p>
+<a class="line" href="#country">Land Z15<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q5"><summary><span>Keine GPS-Position</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Prüfen Sie, ob GPS eingeschaltet ist, und warten Sie unter freiem Himmel. Ordnen Sie Messungen erst bei gültiger Position einem genauen Ort zu.</p>
+<a class="line" href="#gps">GPS-Tour<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q6"><summary><span>Bluetooth und Akku</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Notieren Sie bei Bluetooth-Abbrüchen Telefon, System, Sperrzustand und Protokoll. Kalibrieren Sie den Akku nicht allein anhand einer USB-Messung.</p>
+<a class="line" href="#check">Vor dem Start<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="bug"><summary><span>Softwarefehler melden</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Nennen Sie Version, Schritte und Ergebnis. Teilen Sie keine Schlüssel, Kopplungscodes oder privaten Gespräche.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/issues">Softwarefehler auf GitHub melden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+</div><div class="community">
+<p>Fragen Sie die Gruppe Ihrer Region nach einem Kanal oder einer Gegenstelle für den Test.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div></section>
+<nav class="pager" aria-label="Kapitel"><a class="prev-link" href="#start"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span><small></small><span></span></span></a><a href="#help" class="to-help"><svg aria-hidden="true" focusable="false" class="i i-help" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M9 9a3 3 0 1 1 4.65 2.5C12.4 12.2 12 12.8 12 14m0 3h.01"/></svg>Ein Problem?</a><a class="forward" href="#radio"><span><small></small><span></span></span><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><button type="button" class="forward" data-action="next"><span><small></small><span></span></span><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></nav>
+</article>
+</div></main>
+<footer><div class="wrap bottom"><img loading="lazy" src="../../pim.png" alt="PIM · Expert Drone Solutions" class="footer-logo"><span>PIM Mesh Community</span>
+<details class="credits"><summary>Zum Leitfaden<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div>
+<p>Die Bildschirme stammen aus dem LVGL-Simulator von PIM Mesh Community 9.3 und zeigen Beispieldaten. Das Titelbild ist eine KI-generierte Illustration.</p>
+<a class="line" href="../../de/?lang=de" rel="noopener noreferrer" target="_blank">Zur Startseite<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></details>
+<a class="line" href="https://pimdrone.eu/en/?utm_source=pim_mesh_community&amp;utm_medium=referral&amp;utm_campaign=community&amp;utm_content=de_guide" hreflang="en" rel="noopener noreferrer" target="_blank">PIM · Drohnendienste (auf Englisch)<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="#top">Nach oben<svg aria-hidden="true" focusable="false" class="i i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+</div><dialog aria-labelledby="picture-title" class="enlarged">
+<header>
+<h2 id="picture-title"></h2>
+<button type="button" class="square" title="Schließen" aria-label="Schließen" data-action="close"><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></header>
+<img loading="lazy" alt="" width="320" height="240"><div class="foot-zoom"><button type="button" class="square" title="Vorheriger Schritt" aria-label="Vorheriger Schritt" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span></span><button type="button" class="square" title="Nächster Schritt" aria-label="Nächster Schritt" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+<p></p>
+</dialog><div class="paper" aria-hidden="true"><div class="sheet" id="sheet-0"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Praxisleitfaden · T-Deck</h2>
+<p class="paper-lead">Richten Sie Ihr T-Deck oder T-Deck Plus ein, tauschen Sie eine erste Nachricht aus und testen Sie die Funkverbindung unterwegs.</p>
+<h3>Gerät und Sicherung prüfen</h3>
+<p>Für LILYGO T-Deck oder T-Deck Plus mit ESP32-S3, 16 MiB Flash, 8 MiB PSRAM und SX1262. Prüfen Sie die genaue Revision. Nicht auf Pro oder Max installieren.</p>
+<div class="notice warn"><svg aria-hidden="true" focusable="false" class="i i-warn" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 1.8 20h20.4L12 3Zm0 6v4m0 3h.01"/></svg><div><strong>Sichern Sie Ihr T-Deck vor der Installation.</strong> Das Werksabbild ersetzt alle 16 MiB des internen Speichers. Funkidentität, Kontakte, Gespräche, Kopplungen, Einstellungen und bisherige Software werden gelöscht. Für die Wiederherstellung benötigen Sie Ihre eigene geprüfte Sicherung.</div></div>
+<p>Prüfen Sie Modell und Sicherung. Folgen Sie dann der Anleitung am Computer mit einem USB-C-Datenkabel. Wenn PIM Mesh schon läuft, ist keine Neuinstallation nötig.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/blob/main/de/INSTALLATION.md">Installation und Wiederherstellung</a></p>
+<h3>Inhalt</h3>
+<div class="print-toc"><a href="#sheet-1"><span>Erster Start</span><b>02</b></a><a href="#sheet-2"><span>Funknetz</span><b>03</b></a><a href="#sheet-4"><span>Erste Nachricht</span><b>05</b></a><a href="#sheet-5"><span>Vor dem Start</span><b>06</b></a><a href="#sheet-6"><span>Offlinekarten</span><b>07</b></a><a href="#sheet-11"><span>GPS-Tour</span><b>12</b></a><a href="#sheet-12"><span>Messwerte lesen</span><b>13</b></a><a href="#sheet-14"><span>Fehlerbehebung</span><b>15</b></a></div><div class="print-intro"><div>
+<p>Die Bilder des LVGL-Simulators von PIM Mesh Community 9.3 zeigen Beispieldaten. Externe Links benötigen eine Internetverbindung.</p>
+<p>Fragen Sie die Gruppe Ihrer Region nach einem Kanal oder einer Gegenstelle für den Test.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div>
+<figure><img loading="lazy" alt="Simulator 9.3 · Beispiel" width="320" height="240" src="screens/home.png"><figcaption>Simulator 9.3 · Beispiel</figcaption></figure>
+</div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>01 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-1"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Erster Start</h2>
+<p class="paper-lead">PIM Mesh ist bereits installiert? Folgen Sie den vier Bildschirmen beim ersten Start.</p>
+<section class="print-step"><div>
+<h3>1. Rufnamen wählen</h3>
+<p>Übernehmen Sie unter <strong>Gerätename</strong> den Vorschlag oder wählen Sie einen kurzen Namen wie <strong>Lynx-27</strong>. Tippen Sie auf <strong>Weiter</strong>.</p>
+<p>Dieser Name ist öffentlich. Geben Sie weder vollständigen Namen noch Adresse oder Telefonnummer an.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="screens/start91.png"><figcaption>Schritt 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. GPS ein- oder ausschalten</h3>
+<p>Für Kanalnachrichten genügt <strong>GPS aus</strong>. Wählen Sie <strong>GPS ein</strong> für die Position auf der Karte oder für Auto GPS. Tippen Sie auf <strong>Weiter</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="screens/stage1.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Standortfreigabe festlegen</h3>
+<p>Mit <strong>Nicht teilen</strong> sehen Sie Ihren Standort, ohne ihn zu senden. Die Freigabe ist anfangs ausgeschaltet. Tippen Sie auf <strong>Weiter</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 3" width="320" height="240" src="screens/stage2.png"><figcaption>Schritt 3</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>4. Netz auswählen</h3>
+<p>Schließen Sie vor dem Senden die passende Antenne an. Tippen Sie auf <strong>Land / Netz</strong>. Lassen Sie die Profilliste für das nächste Kapitel geöffnet.</p>
+<p>Zum Abschließen des ersten Starts müssen Sie ein Netz auswählen.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 4" width="320" height="240" src="screens/stage3.png"><figcaption>Schritt 4</figcaption></figure>
+</section>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Ist die Profilliste geöffnet? Wählen Sie im nächsten Kapitel das Funknetz und schließen Sie den ersten Start ab.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>02 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-2"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Funknetz</h2>
+<p class="paper-lead">Fragen Sie Ihre Gruppe nach Funkprofil und Kanal. Menüsprache und Karte legen das Funkprofil nicht fest.</p>
+<section class="print-step"><div>
+<h3>1. Funkprofil öffnen</h3>
+<p>Bei der Einrichtung öffnet <strong>Land / Netz</strong> direkt die Liste. Öffnen Sie bei einem eingerichteten T-Deck <strong>Einstellungen</strong> und scrollen Sie zu <strong>Funkprofil</strong>.</p>
+<p><strong>Nutzungsprofile</strong> ändert Anzeige und Hinweise. Das Netz bleibt gleich.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="../../landing/de/settings.png"><figcaption>Schritt 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Netz der Gruppe wählen</h3>
+<p>Suchen Sie das vereinbarte Profil. Nutzt die Gruppe etwa <strong>Belgien</strong>, wählen Sie es aus und tippen Sie auf <strong>Bestätigen</strong>. Prüfen Sie die Wahl in Grenznähe immer von Hand.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="screens/radio91.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Profil nicht sichtbar?</h3>
+<p>Steht Ihr Profil auf der ersten Seite, behalten Sie Ihre Auswahl. Andernfalls tippen Sie auf <strong>1/2 &gt;</strong>. Wählen Sie auf der zweiten Seite das Gruppenprofil und tippen Sie auf <strong>Bestätigen</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 3" width="320" height="240" src="screens/radio2.png"><figcaption>Schritt 3</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>4. Prüfen und abschließen</h3>
+<p>Prüfen Sie beim ersten Start das gewählte Profil und tippen Sie auf <strong>Fertig</strong>. Beide Geräte müssen dasselbe Profil und denselben Kanal verwenden.</p>
+<p>In diesem Beispiel hat die Gruppe auf Seite zwei die Schweiz gewählt. Bei Ihnen muss das mit Ihrer Gruppe vereinbarte Profil stehen.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 4" width="320" height="240" src="screens/choice.png"><figcaption>Schritt 4</figcaption></figure>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>03 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-3"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Funknetz · microSD</h2>
+<p class="paper-lead">GPS bestimmt ein Gebiet, in dem mehrere Netze aktiv sein können. Vergleichen Sie vor dem Senden die Einstellungen mit der örtlichen Gruppe und prüfen Sie die geltenden Vorschriften und das Frequenzband Ihres Geräts. Wir haben Funkverbindungen nicht in jedem Land getestet.</p>
+<section>
+<h3>Wann ist Auto GPS sinnvoll?</h3>
+<p>Auto GPS deckt Belgien, Frankreich, Luxemburg und die Niederlande ab. Prüfen Sie in Frankreich auch Hauts-de-France, Côte d’Opale und Bretagne. Prüfen Sie das Netz an Grenzen, bei Warnungen und außerhalb der Abdeckung manuell. Wählen Sie Deutschland, die Schweiz oder Großbritannien manuell.</p>
+<p>Außerhalb des Gebiets behält Auto GPS das letzte Profil bei. Nach drei Positionsbestimmungen außerhalb des Gebiets erscheint eine Warnung. Ohne Position gibt es keine Warnung. Die Warnung verhindert das Senden nicht.</p>
+</section>
+<section>
+<h3>Profil bei einer lokalen Gruppe prüfen</h3>
+<p><a rel="noopener noreferrer" target="_blank" href="https://meshcore.radio-actief.be/instellingen/">Belgien · MeshCore België</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.mesh-up.nl/sf7/">Niederlande · Mesh-Up</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Frankreich in Europa · Gaulix</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.meshrheinland.de/meshcore/companion-setup">Deutschland · Mesh Rheinland</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.meshcore.ch/regions/">Schweiz · MeshCore Switzerland</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://essexmesh.uk/meshcore-settings/">Großbritannien · Essex MeshCore</a></p>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+<section>
+<h3>Profile per microSD aktualisieren</h3>
+<p>Laden Sie ein Beispiel herunter, legen Sie profiles.txt im Stammverzeichnis der microSD ab und öffnen Sie Einstellungen → Funkprofil → SD. Prüfen Sie das vorgeschlagene Netz und bestätigen Sie Ihre Wahl. Die Datei ergänzt zugelassene Optionen, ohne die Firmware zu ändern.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../profiles/CH/profiles.txt">Schweiz</a> · <a rel="noopener noreferrer" target="_blank" href="../../profiles/GB/profiles.txt">Großbritannien</a></p>
 <p>SD ersetzt die gespeicherte Zusatzliste. Das aktive Netz ändert sich erst, wenn Sie ein Profil auswählen und bestätigen.</p>
 <p>Sichern Sie die alte Datei vor dem Ersetzen. Verwenden Sie UTF-8 ohne BOM. Tragen Sie nach der ersten Zeile ein bis vier verschiedene Codes aus der Liste ein, einen pro Zeile. Fügen Sie weder Schlüssel noch Frequenzen hinzu.</p>
 <p><code>PIM91,1</code></p>
 <p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
 </section>
-<section id="message"><h2>Erste Nachricht</h2>
-<p>Treffen Sie sich in der Nähe. Schließen Sie passende Antennen an und laden Sie die Akkus. Für den direkten Test brauchen Sie weder Repeater noch GPS oder Karten.</p><ol><li>Bleiben Sie zunächst in der Nähe Ihres Funkpartners. Vergleichen Sie die Funkprofile und wählen Sie denselben MeshCore-Kanal.</li>
-<li>Öffnen Sie den Kanal unter Nachrichten. Senden Sie „Test A, bitte bestätigen“ und bitten Sie Ihren Funkpartner, die Nachricht in der Antwort zu zitieren.</li>
-<li>Prüfen Sie, ob die Antwort Test A zitiert. Die Nachrichten können über Repeater gelaufen sein. Eine GPS-Tour misst die direkte Verbindung zu einem Repeater.</li></ol><aside><strong>Keine Antwort?</strong><p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p><p><a href="../#community">MeshCore-Gruppen</a></p></aside><p>Zitieren Sie eine Nachricht in Ihrer Antwort. Kombinieren Sie Favoriten, letzte Aktivität, GPS-Entfernung und direkten Empfang zur Kontaktsuche. Die Archivierung auf microSD ist optional.</p>
-<p>Wischen Sie vom oberen Rand nach unten für den Schnellzugriff. Anzeigeprofile regeln Bildschirm und Hinweise. Prüfen Sie die Kopplung im Bluetooth-Protokoll oder öffnen Sie Funkanalyse und Akkudiagnose.</p>
+<div class="print-intro"><div>
+<p>Anzeige und Akku</p>
+<p>Wischen Sie für den <strong>Schnellzugriff</strong> von oben nach unten. Prüfen Sie GPS und Helligkeit. Nutzungsprofile steuern Ruhezustand und Hinweise.</p>
+</div>
+<figure><img loading="lazy" alt="Anzeige und Akku" width="320" height="240" src="screens/profiles.png"><figcaption>Anzeige und Akku</figcaption></figure>
+</div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>04 / 15</strong></div></div><div class="sheet" id="sheet-4"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Erste Nachricht</h2>
+<p class="paper-lead">Für den ersten Austausch genügen zwei Funkgeräte in Reichweite mit einem gemeinsamen Kanal. Karten, GPS und Repeater sind optional.</p>
+<div class="print-intro"><div>
+<ol class="numbered">
+<li>
+<h3>Zu zweit testen</h3>
+<p>Bleiben Sie in der Nähe. Prüfen Sie Akku, Antenne und Profil beider Funkgeräte. Vereinbaren Sie einen bereits eingerichteten Kanal.</p>
+</li>
+<li>
+<h3>Vereinbarten Kanal öffnen</h3>
+<p>Tippen Sie auf dem Startbildschirm auf <strong>Nachrichten</strong> und dann auf <strong>Kanäle</strong>. Öffnen Sie den vereinbarten Kanal. <strong>+</strong> öffnet die Kontakte.</p>
+</li>
+<li>
+<h3>Empfang bestätigen</h3>
+<p>Schreiben Sie eine Nachricht und tippen Sie rechts auf das Sendesymbol. Bitten Sie Ihr Gegenüber, das gewählte Wort zu wiederholen. Alle im Kanal können mitlesen.</p>
+</li>
+</ol></div>
+<figure><img loading="lazy" alt="Vereinbarten Kanal öffnen" width="320" height="240" src="screens/home.png"><figcaption>Vereinbarten Kanal öffnen</figcaption></figure>
+</div><div class="dialogue">
+<h3 class="label">Beispiel im Kanal</h3>
+<dl><dt>Sie</dt><dd>Funkprobe. Können Sie das Wort „Tanne“ wiederholen?</dd><dt>Gegenstelle</dt><dd>Empfangen. Das Wort lautet „Tanne“.</dd></dl>
+<p>Die Antwort mit dem vereinbarten Wort bestätigt den Austausch. Die Sendeanzeige allein genügt nicht. Die Nachricht kann über einen Repeater gelaufen sein.</p>
+</div>
+<section>
+<h3>Keine Antwort?</h3>
+<p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p>
 </section>
-<section id="check"><h2>Vor dem Start</h2>
-<label><input type="checkbox">Akku geladen und passende Antenne angeschlossen.</label>
-<label><input type="checkbox">Funkprofil mit der lokalen Gruppe abgeglichen.</label>
-<label><input type="checkbox">microSD erkannt, Karten am Start und Ziel sichtbar.</label>
-<label><input type="checkbox">GPS-Position gültig und Standortfreigabe geprüft.</label>
-<label><input type="checkbox">Antwort auf die Testnachricht erhalten.</label><p><a href="#gps">Test an zwei Messpunkten</a></p>
+<section>
+<h3>Kontakte und Schnellzugriff</h3>
+<p>Zitieren Sie eine Nachricht in Ihrer Antwort. Kombinieren Sie Favoriten, letzte Aktivität, GPS-Entfernung und direkten Empfang zur Kontaktsuche. Die Archivierung auf microSD ist optional.</p>
 </section>
-<section id="maps"><h2>Offlinekarten</h2>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/de/t-deck/?lang=de#streets">Straßenkarten · Zoom 15</a> · Erstellen Sie am Computer eine lokale ZIP-Datei für Zoomstufen 11 bis 15 oder laden Sie ein ganzes Land als ZIP herunter. Eine einzelne PMTiles-Datei funktioniert nicht. Dateien unter /pimmap haben Vorrang vor /tiles.</p><p>Wählen Sie am T-Deck über WLAN Land Z15 für eine detaillierte Landeskarte, Klein Z10 für die Übersicht oder Straßen Z15 für einen quadratischen Ausschnitt von 2, 4 oder 6 km um den angezeigten Mittelpunkt.</p><h3>Kleine Regionalkarten · Zoom 4 bis 10</h3><p>Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersichtskarten dienen der regionalen Orientierung. Sie bieten weder Routenberechnung noch Straßenpläne.</p>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/maps/BE.zip">Belgien</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/NL.zip">Niederlande</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/LU.zip">Luxemburg</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/FR.zip">Frankreich in Europa</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/DE.zip">Deutschland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/CH.zip">Schweiz</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/GB.zip">Vereinigtes Königreich</a></p>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/de/t-deck/?lang=de#atlas">Regionen</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/manifest.json">Größen, Zoomstufen und SHA-256</a></p>
-<p><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Ortsdaten bearbeitet nach <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p><h3>Vom Computer</h3><p>Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv. Kopieren Sie den Ordner tiles in das Stammverzeichnis der microSD. Ersetzen Sie vorhandene Dateien nur gezielt. Für eine Aktualisierung wiederholen Sie dies mit der neuen ZIP-Datei.</p>
-<p>Bei gleicher Kachel hat /pimmap Vorrang vor /tiles. Falls Sie das Gebiet bereits per WLAN geladen haben, sichern Sie /pimmap und aktualisieren Sie auch dort die betreffenden Dateien. Behalten Sie andere Karten bei.</p><h3 id="wifi-maps">Ein Land über WLAN herunterladen</h3><p>Schließen Sie das T-Deck an die Stromversorgung an. Sichern Sie die microSD und prüfen Sie das passwortgeschützte WLAN und die Uhrzeit. Öffnen Sie Karte → SD-Gebiete → Land / Wege. Wählen Sie Belgien, die Niederlande, Frankreich, Deutschland, die Schweiz oder das Vereinigte Königreich (Britannien) und dann Land Z15 → Größe. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie erneut auf Größe.</p><figure><img src="../belgium93.png" alt="Land Z15" width="320" height="240"><img src="../size93.png" alt="Land Z15 · Downloadgröße und freien Speicher prüfen." width="320" height="240"></figure><p>Land Z15 · Downloadgröße und freien Speicher prüfen. (LVGL 9.3)</p><p>Die Größe in MB bezieht sich auf das monatliche ZIP-Archiv von Oxed für die Zoomstufen 0 bis 15. Das T-Deck liest es blockweise über HTTPS und speichert die Kacheln unter /pimmap. Vorhandene Dateien unter /pimmap und /tiles bleiben erhalten. Der Server bundle.tiles.coalition.space erhält Ihre IP-Adresse und die Anfrage für das ausgewählte Land.</p><p>Prüfen Sie den freien Speicherplatz auf der microSD, bevor Sie auf Laden tippen. Das belgische ZIP-Archiv vom Januar 2027 ist 1,09 GB groß und enthält 81.220 Kacheln, davon 60.507 auf Zoomstufe 15. Bei einer Clustergröße von 32 KiB belegen allein die Kacheln 2,73 GB, ohne Ordner. Planen Sie zusätzlichen Speicherplatz ein. Die Größe hängt vom Monat und von der Speicherkarte ab.</p><p>Lassen Sie diese Ansicht geöffnet und den Bildschirm aktiv. Stopp, ein Wechsel der Ansicht oder die PIN-Sperre unterbrechen die Übertragung. Wählen Sie zum Fortsetzen dasselbe Land und dann Land Z15 → Größe → Laden. Der letzte Speicherpunkt gilt nur für dasselbe Archiv. Bei einer neuen Monatsversion beginnt das Lesen von vorn. Vorhandene Kacheln behalten Vorrang.</p><p>Oxed bietet für Luxemburg kein Land-Z15-Archiv an. Für die Übersicht eines der sieben Länder wählen Sie Klein Z10 → OK HTTPS (Zoomstufen 4 bis 10).</p><p>Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen.</p><p>„Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p><h3>Straßen in der Umgebung herunterladen</h3><p>Verwenden Sie eine microSD, passwortgeschütztes WLAN und die richtige Uhrzeit. Öffnen Sie für Ihren Standort Werkzeuge → SD-Gebiete. Für einen anderen Ort zentrieren Sie die Karte dort und tippen direkt auf der Karte auf SD-Gebiete. Öffnen Sie Land / Wege → Straßen Z15. Prüfen Sie die angezeigten Koordinaten, wählen Sie eine Breite von 2, 4 oder 6 km und tippen Sie auf OK HTTPS. Wenn das WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf OK HTTPS.</p><figure><img src="../countries92.png" alt="1 · Straßen Z15" width="320" height="240"><img src="../streets92.png" alt="2 · Straßen Z15 · Prüfen Sie Mittelpunkt und Breite vor dem Tippen auf OK HTTPS." width="320" height="240"></figure><p>Straßen Z15 · Prüfen Sie Mittelpunkt und Breite vor dem Tippen auf OK HTTPS. (LVGL 9.2)</p>
-<p>Das T-Deck fordert bei Oxed die fehlenden Kacheln der Zoomstufen 11 bis 15 an, höchstens 180 Kacheln. Wählen Sie bei Überschreitung einen kleineren Ausschnitt. Vorhandene Dateien bleiben erhalten. Wenn Sie eine PIN eingerichtet haben, halten Sie das Display aktiv. Tippen Sie zum Unterbrechen auf Stopp. Wählen Sie zum Fortsetzen denselben Ausschnitt erneut aus.</p><p>Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.</p>
-<p>Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.</p><h3>Eigene Karten</h3><p>Für eigene Karten verwenden Sie PNG-Kacheln mit 256 × 256 Pixeln, die Sie offline speichern dürfen.</p>
+</div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>05 / 15</strong></div></div><div class="sheet" id="sheet-5"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Vor dem Start</h2>
+<p class="paper-lead">Haken Sie die Punkte nach der Prüfung am T-Deck ab. Nehmen Sie Karten und GPS nur dazu, wenn Sie sie für diese Tour brauchen.</p>
+<div class="print-intro"><div>
+<h3>Für den Funkkontakt</h3>
+<p class="paper-check"><i></i>Akku geladen und passende Antenne angeschlossen.</p>
+<p class="paper-check"><i></i>Funkprofil mit der lokalen Gruppe abgeglichen.</p>
+<p class="paper-check"><i></i>Antwort auf die Testnachricht erhalten.</p>
+</div>
+<figure><img loading="lazy" alt="Anzeige und Akku" width="320" height="240" src="screens/quick.png"><figcaption>Anzeige und Akku</figcaption></figure>
+</div>
+<section>
+<h3>Anzeige und Akku</h3>
+<p>Wischen Sie für den <strong>Schnellzugriff</strong> von oben nach unten. Prüfen Sie GPS und Helligkeit. Nutzungsprofile steuern Ruhezustand und Hinweise.</p>
+</section>
+<h3>Ich nutze Offlinekarten</h3>
+<p class="paper-check"><i></i>microSD erkannt, Karten am Start und Ziel sichtbar.</p>
+<p>Schalten Sie vor dem Start WLAN aus und prüfen Sie die Strecke in mehreren Zoomstufen. Das T-Deck berechnet keine Route.</p>
+<h3>Ich messe eine Repeater-Verbindung</h3>
+<p class="paper-check"><i></i>GPS-Position gültig und Standortfreigabe geprüft.</p>
+<p class="paper-check"><i></i>Die microSD ist erkannt und hat Platz für das Protokoll.</p>
+<p>Vergleichen Sie mit demselben Repeater, gleicher Messdauer und gleicher Ausrichtung der Antenne.</p>
+<section>
+<h3>Messprotokoll</h3>
+<p>Fragen Sie die Gruppe Ihrer Region nach einem Kanal oder einer Gegenstelle für den Test.</p>
+</section>
+<div class="ruled"></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>06 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-6"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Offlinekarten · Straßen Z15</h2>
+<p class="paper-lead">Für eine Wanderung laden Sie die Straßen um Ihre Route. Für größere Gebiete wählen Sie ein Land oder eine Übersichtskarte.</p>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Sichern Sie die microSD, schließen Sie das T-Deck an den Strom an und prüfen Sie Uhrzeit und geschütztes WLAN.</div></div>
+<section class="print-step"><div>
+<h3>1. Kartenmitte festlegen</h3>
+<p>Öffnen Sie <strong>Karte</strong>, zentrieren Sie den gewünschten Ort und tippen Sie auf <strong>SD-Gebiete</strong>. Prüfen Sie oben die Koordinaten und öffnen Sie <strong>Land / Wege</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="screens/coverage92.png"><figcaption>Schritt 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Straßen im Umkreis wählen</h3>
+<p>Tippen Sie unten rechts auf <strong>Straßen Z15</strong>. Sie wählen damit ein Quadrat um den angezeigten Mittelpunkt mit den Zoomstufen 11 bis 15.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="../../de/countries92.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Breite wählen und laden</h3>
+<p>Wählen Sie <strong>2, 4 oder 6 km</strong> Seitenlänge und tippen Sie auf <strong>OK HTTPS</strong>. Wenn WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf <strong>OK HTTPS</strong>. Lassen Sie den Bildschirm aktiv.</p>
+<p>Bei mehr als 180 Kacheln wählen Sie ein kleineres Gebiet. Wählen Sie nach einer Unterbrechung dasselbe Gebiet, um fehlende Kacheln nachzuladen.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 3" width="320" height="240" src="../../de/streets92.png"><figcaption>Schritt 3</figcaption></figure>
+</section>
+<p>Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.</p>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Schalten Sie vor dem Start WLAN aus und prüfen Sie die Strecke in mehreren Zoomstufen. Das T-Deck berechnet keine Route.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>07 / 15</strong></div></div><div class="sheet" id="sheet-7"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Offlinekarten · Land Z15</h2>
+<p class="paper-lead">Sichern Sie die microSD, schließen Sie das T-Deck an den Strom an und prüfen Sie Uhrzeit und geschütztes WLAN.</p>
+<section class="print-step"><div>
+<h3>1. Land wählen</h3>
+<p>Tippen Sie unter <strong>Karte → SD-Gebiete → Land / Wege</strong> auf das Land. Detailkarten gibt es für Belgien, die Niederlande, Frankreich, Deutschland, die Schweiz und Großbritannien.</p>
+<p>Wählen Sie für Luxemburg Klein Z10 oder laden Sie die Straßen um einen Ort.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="../../de/countries92.png"><figcaption>Schritt 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Archivgröße abfragen</h3>
+<p>Tippen Sie auf <strong>Land Z15 → Größe</strong>. Wenn WLAN startet, warten Sie auf die Verbindung und tippen Sie erneut auf <strong>Größe</strong>. Das Archiv enthält Zoomstufen 0 bis 15.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="screens/full93.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Speicherplatz auf der microSD prüfen</h3>
+<p>Die Größe bezieht sich auf die ZIP-Datei. Entpackte Dateien können viel mehr Platz belegen. Lassen Sie Reserven und tippen Sie auf <strong>Laden</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 3" width="320" height="240" src="screens/size93.png"><figcaption>Schritt 3</figcaption></figure>
+</section>
+<section>
+<h3>Speicherplatz, Fortsetzen und übertragene Daten</h3>
+<p>Die Größe in MB bezieht sich auf das monatliche ZIP-Archiv von Oxed für die Zoomstufen 0 bis 15. Das T-Deck liest es blockweise über HTTPS und speichert die Kacheln unter /pimmap. Vorhandene Dateien unter /pimmap und /tiles bleiben erhalten. Der Server bundle.tiles.coalition.space erhält Ihre IP-Adresse und die Anfrage für das ausgewählte Land.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>08 / 15</strong></div></div><div class="sheet" id="sheet-8"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Land Z15 · Download unterbrochen</h2>
+<p class="paper-lead">Schalten Sie vor dem Start WLAN aus und prüfen Sie die Strecke in mehreren Zoomstufen. Das T-Deck berechnet keine Route.</p>
+<section class="print-step"><div>
+<h3>4. Bildschirm geöffnet lassen</h3>
+<p>Lassen Sie das T-Deck am Strom. Der Transfer stoppt, wenn Sie den Bildschirm verlassen, auf <strong>Stopp</strong> tippen oder die PIN-Sperre aktiv wird.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 4" width="320" height="240" src="screens/active93.png"><figcaption>Schritt 4</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>5. Nach einer Unterbrechung fortsetzen</h3>
+<p>Wählen Sie dasselbe Land und dann <strong>Land Z15 → Größe → Laden</strong>. Das Fortsetzen erfordert dasselbe Monatsarchiv. Bei einem neuen Archiv beginnt das Lesen von vorn. Vorhandene Kacheln bleiben erhalten.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 5" width="320" height="240" src="screens/resume93.png"><figcaption>Schritt 5</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>6. Start und Ziel prüfen</h3>
+<p>Öffnen Sie die Karte, sobald <strong>Fertig</strong> erscheint. Prüfen Sie bei ausgeschaltetem WLAN die Straßen an Start und Ziel in mehreren Zoomstufen.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 6" width="320" height="240" src="screens/done93.png"><figcaption>Schritt 6</figcaption></figure>
+</section>
+<section>
+<h3>WLAN-Übertragung unterbrochen</h3>
+<p>Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen.</p>
+<p>„Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>09 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-9"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Offlinekarten · Klein Z10</h2>
+<p class="paper-lead">Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersichtskarten dienen der regionalen Orientierung. Sie bieten weder Routenberechnung noch Straßenpläne.</p>
+<section class="print-step"><div>
+<h3>1. Übersichtskarte wählen</h3>
+<p>Wählen Sie unter <strong>Karte → SD-Gebiete → Land / Wege</strong> eines der sieben Länder, auch Luxemburg.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="../../de/countries92.png"><figcaption>Schritt 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Zoomstufen 4 bis 10 laden</h3>
+<p>Wählen Sie <strong>Klein Z10</strong>, dann <strong>OK HTTPS</strong>. Die Karte dient der Orientierung in der Region. Für Straßendetails wählen Sie <strong>Straßen Z15</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="screens/belgium93.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<div class="computer">
+<p>Erstellen Sie für Straßen eine lokale ZIP-Datei oder wählen Sie eine detaillierte Landeskarte. Für eine Übersicht wählen Sie unten ein Land. Eine PMTiles-Datei allein reicht nicht aus.</p>
+<a class="line" href="../../de/t-deck/?lang=de#streets" rel="noopener noreferrer" target="_blank">Straßen-ZIP vorbereiten<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<h3>Kleine Regionalkarten · Zoom 4 bis 10</h3>
+<p>Laden Sie eine ZIP-Datei für Ihre microSD am Computer herunter. Diese Übersichtskarten dienen der regionalen Orientierung. Sie bieten weder Routenberechnung noch Straßenpläne.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../maps/BE.zip">Belgien</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/NL.zip">Niederlande</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/LU.zip">Luxemburg</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/FR.zip">Frankreich in Europa</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/DE.zip">Deutschland</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/CH.zip">Schweiz</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/GB.zip">Vereinigtes Königreich</a></p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../de/t-deck/?lang=de#atlas">Regionen</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Größen, Zoomstufen und SHA-256</a></p>
+<h3>Dateien auf die microSD kopieren</h3>
+<p>Sichern Sie die Karte, prüfen Sie den SHA-256-Wert und entpacken Sie das Archiv. Kopieren Sie den Ordner tiles in das Stammverzeichnis der microSD. Ersetzen Sie vorhandene Dateien nur gezielt. Für eine Aktualisierung wiederholen Sie dies mit der neuen ZIP-Datei.</p>
+<p>Bei gleicher Kachel hat /pimmap Vorrang vor /tiles. Falls Sie das Gebiet bereits per WLAN geladen haben, sichern Sie /pimmap und aktualisieren Sie auch dort die betreffenden Dateien. Behalten Sie andere Karten bei.</p>
+</div>
+<p><a rel="noopener noreferrer" target="_blank" href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Ortsdaten bearbeitet nach <a rel="noopener noreferrer" target="_blank" href="https://www.geonames.org/">GeoNames</a> (<a rel="noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+</div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>10 / 15</strong></div></div><div class="sheet" id="sheet-10"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Kacheln, Ordner und aktuelle Zoomstufe</h2>
+<p class="paper-lead">Für 7 × 5 Kacheln nur auf der aktuellen Zoomstufe wählen Sie Regionen und Favoriten → Internet → OK HTTPS. Warten Sie beim WLAN-Start auf die Verbindung und tippen Sie vor der Bestätigung erneut auf Internet. Auf den Zoomstufen 11 bis 15 nutzt diese Funktion standardmäßig Oxed. Nur die Option Internet gibt einem eigenen Server Vorrang.</p>
+<section>
+<h3>Eigene Karten</h3>
+<p>Für eigene Karten verwenden Sie PNG-Kacheln mit 256 × 256 Pixeln, die Sie offline speichern dürfen.</p>
 <p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
 <p>Ordner zeigen Zoomstufen, garantieren jedoch keine vollständige Abdeckung. Prüfen Sie Start und Ziel in mehreren Stufen. Verschieben Sie die Karte und zentrieren Sie sie erneut für die höchste verfügbare Detailstufe an Ihrem Standort. Ohne Kacheln zeigt das Radar bekannte Repeater.</p>
 </section>
-<section id="gps"><h2>GPS-Tour</h2><img class="screen" src="../outils.png" width="320" height="240" alt="Werkzeuge · PIM Mesh Community 9.1">
-<h3>Test an zwei Messpunkten</h3><ol><li>Prüfen Sie Antenne und Funkprofil. Legen Sie die microSD ein und öffnen Sie SD-Karte und dann SD-Gebiete. Schalten Sie GPS ein und warten Sie auf eine gültige Position, um Messwerte zu verorten.</li>
-<li>Werkzeuge → GPS-Tour → Freie Tour starten. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</li>
-<li>Warten Sie an Punkt A mehrere Funkabfragen ab. Notieren Sie Uhrzeit, Repeater und jedes Wertepaar für Hin- und Rückweg. Erfassen Sie auch unbeantwortete Anfragen.</li>
-<li>Verwenden Sie an Punkt B dasselbe Profil, dieselbe Antennenausrichtung und dieselbe Messdauer. Vergleichen Sie Messwerte desselben Repeaters. Erfassen Sie andere Repeater getrennt.</li>
-<li>Beenden und bestätigen Sie die Tour. Warten Sie, bis die microSD fertig beschrieben ist. Bei Schreibfehlern kann das Protokoll unvollständig sein. Entfernen Sie sensible Koordinaten vor der Weitergabe.</li></ol>
+<div class="print-intro"><div>
+<section>
+<h3>Speicherplatz, Fortsetzen und übertragene Daten</h3>
+<p>Beim Laden von Straßenkarten erhält der Oxed-Server (tiles.coalition.space) Ihre IP-Adresse und die angeforderten Kachelnummern. Das T-Deck sendet für diesen Download keine genaue GPS-Position. Die Kachelnummern können das betrachtete Gebiet erkennen lassen.</p>
 </section>
-<section id="snr"><h2>Messwerte lesen</h2>
-<h3>Beispielmessung</h3><div class="directions"><div><strong>T-Deck → Repeater</strong>Hin &nbsp; +5,5 dB</div><div><strong>Repeater → T-Deck</strong>Zurück &nbsp; +7,5 dB</div></div>
-<p>Der Hinweg misst den Empfang am Repeater, der Rückweg am T-Deck. Beide Werte geben den Signal-Rausch-Abstand in dB an. Fehlt die Antwort, bleibt offen, welche Richtung ausgefallen ist.</p><figure><img src="../trip.png" width="320" height="240" alt="GPS-Tour · PIM Mesh Community 9.1"><figcaption>Im Beispiel aus 9.1 empfängt der Repeater den Ruf mit +5,5 dB und das T-Deck die Antwort mit +7,5 dB. Das GPS-Feld zeigt „--“. Der Messung fehlt eine gültige Position.</figcaption></figure><aside><p>Bei derselben Verbindung bedeuten etwa −5 dB auf dem Hinweg und −9 dB auf dem Rückweg einen geringeren Signal-Rausch-Abstand auf dem Rückweg. Diese Werte zeigen weder Entfernung noch Zustellrate an.</p></aside>
+</div>
+<figure><img loading="lazy" alt="Region wählen" width="320" height="240" src="screens/coverage92.png"><figcaption>Region wählen</figcaption></figure>
+</div>
+<section>
+<h3>Download unterbrochen</h3>
+<p>Oxed bietet für Luxemburg kein Land-Z15-Archiv an. Für die Übersicht eines der sieben Länder wählen Sie Klein Z10 → OK HTTPS (Zoomstufen 4 bis 10).</p>
+<p>„Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p>
 </section>
-<section id="help"><h2>Fehlerbehebung</h2>
-<h3>Keine Antwort</h3><p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p>
-<h3>Keine Signalbalken</h3><p>Die Balken verschwinden mit zunehmendem Alter des Messwerts. Das bedeutet nicht, dass alle Repeater außer Reichweite sind. Ein Name erscheint, wenn sich der Repeater identifizieren lässt.</p>
-<h3>Leere Karte</h3><p>Prüfen Sie, ob die microSD erkannt wird und die Dateien im richtigen Ordner liegen. Zoomen Sie heraus und prüfen Sie die Abdeckung. Starten Sie den WLAN-Download für fehlende Kacheln erneut.</p>
-<h3>Keine GPS-Position</h3><p>Prüfen Sie, ob GPS eingeschaltet ist, und warten Sie unter freiem Himmel. Ordnen Sie Messungen erst bei gültiger Position einem genauen Ort zu.</p>
-<h3>Bluetooth und Akku</h3><p>Notieren Sie bei Bluetooth-Abbrüchen Telefon, System, Sperrzustand und Protokoll. Kalibrieren Sie den Akku nicht allein anhand einer USB-Messung.</p><aside><p>Nennen Sie Version, Schritte und Ergebnis. Teilen Sie keine Schlüssel, Kopplungscodes oder privaten Gespräche.</p>
-<p><a href="https://github.com/pimconsult/pim-mesh-community/issues">Softwarefehler auf GitHub melden</a></p><p><a href="../#community">MeshCore-Gruppen</a></p></aside>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Schalten Sie vor dem Start WLAN aus und prüfen Sie die Strecke in mehreren Zoomstufen. Das T-Deck berechnet keine Route.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>11 / 15</strong></div></div><div class="sheet" id="sheet-11"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>GPS-Tour</h2>
+<p class="paper-lead">Vergleichen Sie den Empfang an zwei Orten mit demselben Repeater. Wählen Sie einen erreichbaren Repeater und zwei geeignete Haltepunkte.</p>
+<section class="print-step"><div>
+<h3>1. GPS-Position bestimmen</h3>
+<p>Prüfen Sie Antenne, Profil und Speicherplatz auf der microSD. Schalten Sie GPS ein und warten Sie unter freiem Himmel auf eine gültige Position. Die Standortfreigabe kann aus bleiben.</p>
+<p>Im Beispiel ist GPS ausgeschaltet. Tippen Sie zum Einschalten auf die GPS-Schaltfläche.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 1" width="320" height="240" src="screens/quick.png"><figcaption>Schritt 1</figcaption></figure>
 </section>
-</article></div></main>
-<footer><a href="../#community">Community</a><a class="pim-site" href="https://pimdrone.eu/en/?utm_source=pim_mesh_community&amp;utm_medium=referral&amp;utm_campaign=community&amp;utm_content=de_guide" hreflang="en">PIM · Drohnenlösungen (auf Englisch)</a><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Nach oben</a></footer>
-<script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
-</body></html>
+<section class="print-step"><div>
+<h3>2. Freie Tour starten</h3>
+<p>Werkzeuge → GPS-Tour → Freie Tour starten. Bis zu drei Stunden lang ist alle 31 bis 35 Sekunden ein direkter Ruf an Repeater vorgesehen. Ein belegter Funkkanal kann ihn verzögern. Sie können den Bildschirm sperren.</p>
+</div>
+<figure><img loading="lazy" alt="Schritt 2" width="320" height="240" src="../../landing/de/outils.png"><figcaption>Schritt 2</figcaption></figure>
+</section>
+<section>
+<h3>3. An Punkt A messen</h3>
+<p>Warten Sie an Punkt A mehrere Funkabfragen ab. Notieren Sie Uhrzeit, Repeater und jedes Wertepaar für Hin- und Rückweg. Erfassen Sie auch unbeantwortete Anfragen.</p>
+</section>
+<section>
+<h3>4. An Punkt B wiederholen</h3>
+<p>Verwenden Sie an Punkt B dasselbe Profil, dieselbe Antennenausrichtung und dieselbe Messdauer. Vergleichen Sie Messwerte desselben Repeaters. Erfassen Sie andere Repeater getrennt.</p>
+</section>
+<section>
+<h3>5. Tour speichern</h3>
+<p>Beenden und bestätigen Sie die Tour. Warten Sie, bis die microSD fertig beschrieben ist. Bei Schreibfehlern kann das Protokoll unvollständig sein. Entfernen Sie sensible Koordinaten vor der Weitergabe.</p>
+</section>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Vergleichen Sie mit demselben Repeater, gleicher Messdauer und gleicher Ausrichtung der Antenne.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>12 / 15</strong></div></div><div class="sheet" id="sheet-12"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Messwerte lesen</h2>
+<p class="paper-lead">Was bedeuten die Werte auf dem T-Deck? Betrachten Sie beide Funkrichtungen einzeln.</p>
+<div class="print-intro"><div><div class="readings">
+<h3 class="label">Beispielmessung</h3>
+<div class="reading"><div><strong>Hin</strong>
+<p>T-Deck → Repeater</p>
+</div><em>+5,5 dB</em></div><div class="reading"><div><strong>Zurück</strong>
+<p>Repeater → T-Deck</p>
+</div><em>+7,5 dB</em></div>
+<p>In diesem Beispiel ist das Signal-Rausch-Verhältnis auf dem Rückweg höher. Die dB-Werte zeigen weder Entfernung noch Zustellrate an.</p>
+</div></div>
+<figure><img loading="lazy" alt="Beispielmessung" width="320" height="240" src="screens/trip.png"><figcaption>Beispielmessung</figcaption></figure>
+</div><div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Der Bildschirm zeigt eine gespeicherte Tour. <strong>GPS --</strong> bedeutet, dass keine gültige Position angezeigt wird. Ordnen Sie die Messung keinem genauen Ort zu.</div></div>
+<section>
+<h3>Was tun, wenn der Repeater nicht antwortet?</h3>
+<p>Notieren Sie den Versuch getrennt. Ohne Antwort bleibt offen, in welcher Richtung die Verbindung fehlte. Prüfen Sie den Repeater und wiederholen Sie den Test am selben Ort.</p>
+</section>
+<section>
+<h3>Beide Punkte vergleichen</h3>
+<p>Gruppieren Sie die Messungen nach Repeater. Vergleichen Sie erst Hin an A und B, dann Zurück. Notieren Sie auch die Zahl der Rufe ohne Antwort.</p>
+<p>Bei derselben Verbindung bedeuten etwa −5 dB auf dem Hinweg und −9 dB auf dem Rückweg einen geringeren Signal-Rausch-Abstand auf dem Rückweg. Diese Werte zeigen weder Entfernung noch Zustellrate an.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>13 / 15</strong></div></div><div class="sheet" id="sheet-13"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Messprotokoll</h2>
+<p class="paper-lead">Vergleichen Sie mit demselben Repeater, gleicher Messdauer und gleicher Ausrichtung der Antenne.</p>
+<p>Warten Sie an Punkt A mehrere Funkabfragen ab. Notieren Sie Uhrzeit, Repeater und jedes Wertepaar für Hin- und Rückweg. Erfassen Sie auch unbeantwortete Anfragen.</p>
+<p>Verwenden Sie an Punkt B dasselbe Profil, dieselbe Antennenausrichtung und dieselbe Messdauer. Vergleichen Sie Messwerte desselben Repeaters. Erfassen Sie andere Repeater getrennt.</p>
+<table class="notebook"><thead><tr><th scope="col">Punkt</th><th scope="col">Uhrzeit</th><th scope="col">Repeater</th><th scope="col">Hin (dB)</th><th scope="col">Zurück (dB)</th><th scope="col">Ohne Antwort</th></tr></thead><tbody><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<section>
+<h3>Beide Punkte vergleichen</h3>
+<p>Gruppieren Sie die Messungen nach Repeater. Vergleichen Sie erst Hin an A und B, dann Zurück. Notieren Sie auch die Zahl der Rufe ohne Antwort.</p>
+</section>
+<div class="ruled"></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>14 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-14"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; DE</span></div><div class="paper-main">
+<h2>Fehlerbehebung</h2>
+<p class="paper-lead">Wählen Sie das passende Problem. Beginnen Sie mit den einfachen Prüfungen, bevor Sie Einstellungen ändern.</p>
+<section>
+<h3>Keine Antwort</h3>
+<p>Prüfen Sie, ob die andere Person gleichzeitig mithört. Gehen Sie näher zusammen, vergleichen Sie Funkprofil, Kanal und Kanaleinstellungen und versuchen Sie es erneut. Fragen Sie bei Bedarf in der Gruppe nach.</p>
+</section>
+<section>
+<h3>Kein Kanal in Nachrichten</h3>
+<p>Öffnen Sie <strong>Nachrichten → Kanäle</strong> und prüfen Sie den Kanal auf beiden Geräten. Ist die Liste leer, fragen Sie die Gruppe vor dem nächsten Versuch nach den Einstellungen. Veröffentlichen Sie keine Schlüssel.</p>
+</section>
+<section>
+<h3>Keine Signalbalken</h3>
+<p>Die Balken verschwinden mit zunehmendem Alter des Messwerts. Das bedeutet nicht, dass alle Repeater außer Reichweite sind. Ein Name erscheint, wenn sich der Repeater identifizieren lässt.</p>
+</section>
+<section>
+<h3>Leere Karte</h3>
+<p>Prüfen Sie, ob die microSD erkannt wird und die Dateien im richtigen Ordner liegen. Zoomen Sie heraus und prüfen Sie die Abdeckung. Starten Sie den WLAN-Download für fehlende Kacheln erneut.</p>
+</section>
+<section>
+<h3>WLAN-Übertragung unterbrochen</h3>
+<p>Wenn „Erneut · HTTPS“ erscheint, prüfen Sie Uhrzeit und WLAN. Warten Sie kurz und wählen Sie erneut dasselbe Land, Größe und Laden. Der T-Deck lehnt unvollständige Blöcke und Antworten ab, die nicht zur angeforderten Datei passen. „Teilweise“ bedeutet, dass mindestens eine lokale Datei nicht lesbar war. Der T-Deck behält diese Dateien und setzt den Download fort. Sichern Sie die microSD vor einer Reparatur.</p>
+</section>
+<section>
+<h3>Keine GPS-Position</h3>
+<p>Prüfen Sie, ob GPS eingeschaltet ist, und warten Sie unter freiem Himmel. Ordnen Sie Messungen erst bei gültiger Position einem genauen Ort zu.</p>
+</section>
+<section>
+<h3>Bluetooth und Akku</h3>
+<p>Notieren Sie bei Bluetooth-Abbrüchen Telefon, System, Sperrzustand und Protokoll. Kalibrieren Sie den Akku nicht allein anhand einer USB-Messung.</p>
+</section>
+<section>
+<h3>Softwarefehler melden</h3>
+<p>Nennen Sie Version, Schritte und Ergebnis. Teilen Sie keine Schlüssel, Kopplungscodes oder privaten Gespräche.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/issues">Softwarefehler auf GitHub melden</a></p>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Gruppe Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../de/?lang=de#community" rel="noopener noreferrer" target="_blank">Lokale Gruppe finden<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div><div class="paper-base"><span>PIM Mesh Community · Praxisleitfaden · T-Deck</span><strong>15 / 15</strong></div></div></div>
+<script type="application/json" id="guide-labels">{"newTrip":"Neue Tour","lastCheck":"Letzte Änderung","earlier":"Diese Liste stammt von einer früheren Tour. Bei der nächsten Änderung werden die früheren Häkchen entfernt.","undo":"Rückgängig","saved":"Die Häkchen bleiben auf diesem Gerät auch beim Sprachwechsel erhalten.","temporary":"Die Häkchen bleiben erhalten, solange diese Seite geöffnet ist.","step":"Schritt","nextStep":"Nächster Schritt","nextChapter":"Nächstes Kapitel","prevChapter":"Vorheriges Kapitel","nextTrip":"Für diese Tour","backCheck":"Zurück zur Checkliste","helpCta":"Ein Problem?","backHelp":"Zurück zum aktuellen Schritt","chapters":"Kapitel","close":"Schließen","sim":"Simulator 9.3 · Beispiel","prevStep":"Vorheriger Schritt","support":"Fehlerhilfe","done":"Alle gewählten Punkte sind geprüft.","top":"Nach oben"}</script>
+</body>
+</html>

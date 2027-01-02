@@ -12,18 +12,18 @@
 <link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/guide/">
 <link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/guide/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../site.css">
-<meta name="theme-color" content="#102c48">
+<meta name="theme-color" content="#0f2b4c">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:title" content="Veldgids · MeshCore op T-Deck | PIM Mesh 9.3">
 <meta property="og:description" content="Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/nl/guide/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/nl/preview93.png">
-<meta property="og:image:alt" content="PIM Mesh Community · Officiële foto van de T-Deck Plus door LILYGO">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/nl/guide/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Veldgids van PIM Mesh Community 9.3 met een T-Deck op een topografische kaart.">
 <meta name="twitter:card" content="summary_large_image">
 
-<script defer src="../../lang.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
       "@type": "Organization",
       "@id": "https://pim-consult.be/#pim",
       "name": "PIM Consult",
-      "legalName": "PIM Consult SRL",
+      "legalName": "PIM-CONSULT SRL",
       "url": "https://pimdrone.eu/",
       "logo": "https://pimconsult.github.io/pim-mesh-community/pim.png"
     },
@@ -52,17 +52,24 @@
       "about": {
         "@id": "https://pimconsult.github.io/pim-mesh-community/#logiciel"
       },
-      "image": "https://pimconsult.github.io/pim-mesh-community/nl/radio91.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/nl/guide/cover.jpg",
       "articleSection": [
-        "Voor vertrek",
         "Eerste start",
         "Radionetwerk",
-        "Offlinekaarten",
         "Eerste bericht",
+        "Voor vertrek",
+        "Offlinekaarten",
         "GPS-rit",
         "Resultaten lezen",
         "Problemen oplossen"
-      ]
+      ],
+      "dateModified": "2027-01-02",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://pimconsult.github.io/pim-mesh-community/nl/guide/PIM-Mesh-9.3-NL.pdf",
+        "inLanguage": "nl"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -108,80 +115,846 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../../field.css">
+<meta name="twitter:image" content="https://pimconsult.github.io/pim-mesh-community/nl/guide/cover.jpg">
+<meta name="twitter:image:alt" content="Veldgids van PIM Mesh Community 9.3 met een T-Deck op een topografische kaart.">
+<link rel="alternate" type="application/pdf" href="https://pimconsult.github.io/pim-mesh-community/nl/guide/PIM-Mesh-9.3-NL.pdf" title="Veldgids · MeshCore op T-Deck | PIM Mesh 9.3">
+<link rel="stylesheet" href="../../guide/guide.css?v=93-270102">
+<script defer src="../../guide/guide.js?v=93-270102"></script>
 </head>
-<body class="manual">
-<a class="skip" href="#contenu">Naar de inhoud</a><header><a class="brand" href="../"><img src="../../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a><nav class="langs" aria-label="Taal"><a lang="fr" hreflang="fr" href="../../guide/?lang=fr">Français</a><a lang="nl" hreflang="nl" href="../../nl/guide/?lang=nl" aria-current="page">Nederlands</a><a lang="en" hreflang="en" href="../../en/guide/?lang=en">English</a><a lang="de" hreflang="de" href="../../de/guide/?lang=de">Deutsch</a></nav></header>
-<main id="contenu"><div class="book"><a href="../">PIM Mesh Community 9.3</a><h1>Veldgids · LILYGO T-Deck</h1><p>Bereid uw T-Deck voor, kies het MeshCore-netwerk, test een bericht en bekijk de gps-metingen in beide richtingen. Met checklist en hulp bij problemen.</p><div class="actions"><a href="../#community">Nog geen radio?</a><a class="pdf" download href="PIM-Mesh-9.3-NL.pdf">PDF 9.3</a><button hidden id="print">Afdrukken</button></div></div>
-<div class="pages"><nav id="toc" aria-label="Inhoud"><strong>Inhoud</strong><a href="#start">Eerste start</a>
-<a href="#radio">Radionetwerk</a>
-<a href="#message">Eerste bericht</a>
-<a href="#check">Voor vertrek</a>
-<a href="#maps">Offlinekaarten</a>
-<a href="#gps">GPS-rit</a>
-<a href="#snr">Resultaten lezen</a>
-<a href="#help">Problemen oplossen</a></nav><article>
-<section id="start"><h2>Eerste start</h2>
-<aside><strong>Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.</strong><p>Het fabrieksimage vervangt alle 16 MiB intern geheugen. Uw radio-identiteit, contacten, gesprekken, koppelingen, instellingen en oude software worden gewist. Terugzetten vereist uw eigen gecontroleerde back-up.</p><p><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p></aside><img class="screen" src="../start91.png" width="320" height="240" alt="Bijnaam kiezen, LVGL-test 9.1"><p>De naam is zichtbaar in aankondigingen en kanaalberichten. Behoud de voorgestelde naam of kies een korte bijnaam zoals Lynx-27. Vermijd volledige namen, adressen en telefoonnummers. De naam bewijst de identiteit van een contact niet.</p>
-<p>Gps en het delen van uw positie zijn afzonderlijke instellingen. Delen is bij de eerste start standaard uitgeschakeld.</p>
-<p>Kies bij de eerste configuratie Land / netwerk. Open later Instellingen → Radioprofiel. Blader door de pagina’s, kies het netwerk van uw contactpersonen en bevestig. De taal of kaart bepaalt het radioprofiel niet.</p>
-<p>Kies bij de laatste stap verplicht een land of netwerk. Schakel gps in voor Auto GPS.</p>
-</section>
-<section id="radio"><h2>Radionetwerk</h2>
-<img class="screen" src="../radio91.png" width="320" height="240" alt="Landen en MeshCore-netwerken"><p>Auto GPS omvat België, Frankrijk, Luxemburg en Nederland. Controleer in Frankrijk ook de profielen Hauts-de-France, Côte d’Opale en Bretagne. Controleer aan de grens, bij een waarschuwing of buiten dit gebied het netwerk handmatig. Kies Duitsland, Zwitserland of Groot-Brittannië handmatig.</p>
+<body id="top">
+<div id="root"><a class="skip" href="#content">Naar de gids</a>
+<header class="mast"><div class="wrap head"><a class="logo" href="../../nl/?lang=nl" title="Terug naar de startpagina" target="_blank" rel="noopener noreferrer"><img src="../../landing/pim.svg" alt="PIM" width="76" height="25"></a>
+<nav id="nav" aria-label="Hoofdnavigatie"><a class="nav-home" href="../../nl/?lang=nl" rel="noopener noreferrer" target="_blank">Startpagina<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<details class="nav-start"><summary>Aan de slag<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list"><a href="#start">Eerste start</a><a href="#radio">Radionetwerk</a><a href="#message">Eerste bericht</a></div></details>
+<details class="nav-start"><summary>Onderweg<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list"><a href="#check">Voor vertrek</a><a href="#maps">Offlinekaarten</a><a href="#gps">GPS-rit</a><a href="#snr">Resultaten lezen</a></div></details>
+<a href="#help">Problemen oplossen</a></nav>
+<details class="lang"><summary aria-label="Taal wijzigen · Nederlands">NL<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div class="menu-list langs"><a href="../../guide/?lang=fr" hreflang="fr" data-lang="fr" lang="fr">Français</a><a href="../../nl/guide/?lang=nl" hreflang="nl" data-lang="nl" lang="nl" aria-current="true">Nederlands<svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a><a href="../../en/guide/?lang=en" hreflang="en" data-lang="en" lang="en">English</a><a href="../../de/guide/?lang=de" hreflang="de" data-lang="de" lang="de">Deutsch</a></div></details>
+<a class="btn solid nav-btn" download="PIM-Mesh-9.3-NL.pdf" aria-label="Veldgids als pdf downloaden" href="PIM-Mesh-9.3-NL.pdf">PDF-gids<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a><button class="hamb" aria-label="Hoofdnavigatie" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" focusable="false" class="i i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div></header>
+<main>
+<section class="hero" aria-labelledby="headline"><div class="art" aria-hidden="true"><div class="panorama"><img class="photo" src="../../guide/terrain-guide.webp" alt="" width="2061" height="763" fetchpriority="high"><div class="lcd"><img width="320" height="240" alt="" src="screens/home.png"><span class="battery">73%</span></div></div></div><div class="wrap hero-inside"><div class="eyebrow">PIM Mesh Community 9.3</div>
+<h1 id="headline">Veldgids voor <br>de T-Deck.</h1>
+<p>Stel uw T-Deck of T-Deck Plus in, wissel een eerste bericht uit en test de radioverbinding onderweg.</p>
+<div class="actions"><a class="btn primary" href="#start">Mijn T-Deck instellen<svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><a class="btn outline" href="#check">Een tocht voorbereiden<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div></section>
+<div class="wrap workspace" id="contenu">
+<nav aria-label="Inhoud" id="side"><div class="toc-group">
+<h3 class="label">Aan de slag</h3>
+<a href="#start"><span>01</span>Eerste start</a><a href="#radio"><span>02</span>Radionetwerk</a><a href="#message"><span>03</span>Eerste bericht</a>
+<h3 class="label">Onderweg</h3>
+<a href="#check"><span>04</span>Voor vertrek</a><a href="#maps"><span>05</span>Offlinekaarten</a><a href="#gps"><span>06</span>GPS-rit</a><a href="#snr"><span>07</span>Resultaten lezen</a><a href="#help"><span>08</span>Problemen oplossen</a></div><div class="not-yet">
+<p>Nog geen radio?</p>
+<a class="line" href="../../nl/?lang=nl#equipment" rel="noopener noreferrer" target="_blank">Een radio kiezen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></nav>
+<details class="mobile-toc" id="toc"><summary><svg aria-hidden="true" focusable="false" class="i i-list" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg><span>Inhoud</span><span class="where">01 / 08</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary>
+<nav aria-label="Hoofdstukken"><div class="toc-group">
+<h3 class="label">Aan de slag</h3>
+<a href="#start"><span>01</span>Eerste start</a><a href="#radio"><span>02</span>Radionetwerk</a><a href="#message"><span>03</span>Eerste bericht</a>
+<h3 class="label">Onderweg</h3>
+<a href="#check"><span>04</span>Voor vertrek</a><a href="#maps"><span>05</span>Offlinekaarten</a><a href="#gps"><span>06</span>GPS-rit</a><a href="#snr"><span>07</span>Resultaten lezen</a><a href="#help"><span>08</span>Problemen oplossen</a></div><div class="not-yet">
+<p>Nog geen radio?</p>
+<a class="line" href="../../nl/?lang=nl#equipment" rel="noopener noreferrer" target="_blank">Een radio kiezen<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></nav>
+</details>
+<article id="content" tabindex="-1" aria-labelledby="headline">
+<section class="chapter" id="start" aria-labelledby="start-title"><div class="chapter-cap"><span class="label">Aan de slag<span class="separator"> / </span>01<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="start-title" tabindex="-1">Eerste start</h2>
+<p class="lead">Staat PIM Mesh al op uw toestel? Volg de vier schermen bij de eerste start.</p>
+<div class="shortcut"><a class="line" href="#message">Al ingesteld? Ga naar het eerste bericht<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<details class="fold install" data-ref="install"><summary><span>PIM Mesh voor het eerst installeren</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.</p>
+<div class="notice warn"><svg aria-hidden="true" focusable="false" class="i i-warn" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 1.8 20h20.4L12 3Zm0 6v4m0 3h.01"/></svg><div><strong>Maak een back-up van de T-Deck voordat u de software installeert.</strong>
+<p>Het fabrieksimage vervangt alle 16 MiB intern geheugen. Uw radio-identiteit, contacten, gesprekken, koppelingen, instellingen en oude software worden gewist. Terugzetten vereist uw eigen gecontroleerde back-up.</p>
+</div></div>
+<p>Controleer het model en de back-up en volg de instructies op uw computer met een USB-C-datakabel. Werkt PIM Mesh al, dan hoeft u het niet opnieuw te installeren.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+<div class="lesson" data-lesson="start">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-start-0"><span class="step-index">1</span><span>Kies een bijnaam</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-0">
+<p>Behoud onder <strong>Apparaatnaam</strong> de voorgestelde naam of typ een korte bijnaam, zoals <strong>Lynx-27</strong>. Tik op <strong>Volgende</strong>.</p>
+<p class="note">Deze naam is openbaar. Gebruik geen volledige naam, adres of telefoonnummer.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="start91" aria-label="Vergroten · Kies een bijnaam"><img loading="lazy" alt="T-Deck-scherm · Kies een bijnaam" width="320" height="240" src="screens/start91.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-start-1"><span class="step-index">2</span><span>Kies of gps aanstaat</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-1">
+<p>Voor een bericht kunt u <strong>GPS uit</strong> kiezen. Kies <strong>GPS aan</strong> voor uw positie op de kaart of voor Auto GPS. Tik op <strong>Volgende</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage1" aria-label="Vergroten · Kies of gps aanstaat"><img loading="lazy" alt="T-Deck-scherm · Kies of gps aanstaat" width="320" height="240" src="screens/stage1.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-start-2"><span class="step-index">3</span><span>Kies of u uw locatie deelt</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-2">
+<p>Laat <strong>Niet delen</strong> geselecteerd om uw positie zelf te zien zonder die te verzenden. Delen staat standaard uit. Tik op <strong>Volgende</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage2" aria-label="Vergroten · Kies of u uw locatie deelt"><img loading="lazy" alt="T-Deck-scherm · Kies of u uw locatie deelt" width="320" height="240" src="screens/stage2.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 3 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-start-3"><span class="step-index">4</span><span>Selecteer het netwerk</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-start-3">
+<p>Sluit de juiste antenne aan voordat u uitzendt. Tik op <strong>Land / netwerk</strong> om de profielen te bekijken. Houd de lijst open voor het volgende hoofdstuk.</p>
+<p class="note">Kies een netwerk om de eerste start te voltooien.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="stage3" aria-label="Vergroten · Selecteer het netwerk"><img loading="lazy" alt="T-Deck-scherm · Selecteer het netwerk" width="320" height="240" src="screens/stage3.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 4 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div></section>
+<section class="chapter" id="radio" aria-labelledby="radio-title"><div class="chapter-cap"><span class="label">Aan de slag<span class="separator"> / </span>02<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="radio-title" tabindex="-1">Radionetwerk</h2>
+<p class="lead">Vraag de groep naar het radioprofiel en het kanaal. De menutaal en de kaart bepalen het radioprofiel niet.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><div class="lesson" data-lesson="radio">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-radio-0"><span class="step-index">1</span><span>Open het radioprofiel</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-0">
+<p>Tijdens het instellen opent <strong>Land / netwerk</strong> meteen de lijst. Is uw T-Deck al ingesteld? Open dan <strong>Instellingen</strong> en scrol naar <strong>Radioprofiel</strong>.</p>
+<p class="note"><strong>Gebruiksprofiel</strong> wijzigt het scherm en de meldingen, niet het netwerk.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="settings" aria-label="Vergroten · Open het radioprofiel"><img loading="lazy" alt="T-Deck-scherm · Open het radioprofiel" width="320" height="240" src="../../landing/nl/settings.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-radio-1"><span class="step-index">2</span><span>Kies het netwerk van de groep</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-1">
+<p>Zoek het afgesproken profiel. Gebruikt uw groep <strong>België</strong>? Tik dan op die optie en op <strong>Bevestigen</strong>. Controleer uw keuze bij de grens altijd handmatig.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="radio91" aria-label="Vergroten · Kies het netwerk van de groep"><img loading="lazy" alt="T-Deck-scherm · Kies het netwerk van de groep" width="320" height="240" src="screens/radio91.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-radio-2"><span class="step-index">3</span><span>Ontbreekt uw profiel?</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-2">
+<p>Staat uw profiel op het eerste scherm, behoud dan uw keuze. Zo niet, tik op <strong>1/2 &gt;</strong>. Selecteer op de tweede pagina het groepsprofiel en tik op <strong>Bevestigen</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="radio2" aria-label="Vergroten · Ontbreekt uw profiel?"><img loading="lazy" alt="T-Deck-scherm · Ontbreekt uw profiel?" width="320" height="240" src="screens/radio2.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 3 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-radio-3"><span class="step-index">4</span><span>Controleer en voltooi</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-radio-3">
+<p>Controleer bij de eerste start de profielnaam en tik op <strong>Voltooien</strong>. Beide radio’s hebben hetzelfde profiel en hetzelfde kanaal nodig.</p>
+<p class="note">In dit voorbeeld koos de groep Zwitserland op de tweede pagina. Op uw scherm hoort het profiel van uw eigen groep te staan.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="choice" aria-label="Vergroten · Controleer en voltooi"><img loading="lazy" alt="T-Deck-scherm · Controleer en voltooi" width="320" height="240" src="screens/choice.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 4 / 4</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div><div class="more">
+<details class="fold " data-ref="regional"><summary><span>Controleer het profiel bij een lokale groep</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><ul class="regions">
+<li><a rel="noopener noreferrer" target="_blank" href="https://meshcore.radio-actief.be/instellingen/">België · MeshCore België<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.mesh-up.nl/sf7/">Nederland · Mesh-Up<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Europees Frankrijk · Gaulix<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.meshrheinland.de/meshcore/companion-setup">Duitsland · Mesh Rheinland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://www.meshcore.ch/regions/">Zwitserland · MeshCore Switzerland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+<li><a rel="noopener noreferrer" target="_blank" href="https://essexmesh.uk/meshcore-settings/">Groot-Brittannië · Essex MeshCore<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></li>
+</ul></div></details>
+<details class="fold " data-ref="auto"><summary><span>Wanneer gebruikt u Auto GPS?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Auto GPS omvat België, Frankrijk, Luxemburg en Nederland. Controleer in Frankrijk ook de profielen Hauts-de-France, Côte d’Opale en Bretagne. Controleer aan de grens, bij een waarschuwing of buiten dit gebied het netwerk handmatig. Kies Duitsland, Zwitserland of Groot-Brittannië handmatig.</p>
 <p>Buiten het gebied behoudt Auto GPS het laatste profiel. Na drie positiebepalingen buiten het gebied verschijnt een waarschuwing. Zonder positiebepaling krijg je geen waarschuwing. De waarschuwing blokkeert het zenden niet.</p>
-<p>Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.</p><ul><li><a href="https://meshcore.radio-actief.be/instellingen/">België · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Nederland · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Europees Frankrijk · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Duitsland · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Zwitserland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">Groot-Brittannië · Essex MeshCore</a></li></ul><p><a href="#message">Mijn eerste bericht versturen</a></p>
-<h3>Profielen op microSD bijwerken</h3><p>Download een voorbeeld, plaats profiles.txt in de hoofdmap van de microSD en open Instellingen → Radioprofiel → SD. Controleer het voorgestelde netwerk en bevestig uw keuze. Het bestand voegt toegestane opties toe zonder de firmware te wijzigen.</p>
-<p><a href="../../profiles/CH/profiles.txt">Zwitserland</a> · <a href="../../profiles/GB/profiles.txt">Groot-Brittannië</a></p>
+</div></details>
+<details class="fold " data-ref="sd"><summary><span>Profielen op microSD bijwerken</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Download een voorbeeld, plaats profiles.txt in de hoofdmap van de microSD en open Instellingen → Radioprofiel → SD. Controleer het voorgestelde netwerk en bevestig uw keuze. Het bestand voegt toegestane opties toe zonder de firmware te wijzigen.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../profiles/CH/profiles.txt">Zwitserland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../profiles/GB/profiles.txt">Groot-Brittannië<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<p>SD vervangt de opgeslagen extra lijst. Het actieve netwerk verandert pas als u een profiel kiest en bevestigt.</p>
+<p>Bewaar het oude bestand voor u het vervangt. Gebruik UTF-8 zonder BOM. Zet na de eerste regel één tot vier verschillende codes uit de lijst, één per regel. Voeg geen sleutel of frequentie toe.</p>
+<p><code>PIM91,1</code></p>
+<p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
+</div></details>
+</div></section>
+<section class="chapter" id="message" aria-labelledby="message-title"><div class="chapter-cap"><span class="label">Aan de slag<span class="separator"> / </span>03<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="message-title" tabindex="-1">Eerste bericht</h2>
+<p class="lead">Eén gedeeld kanaal en twee radio’s binnen elkaars bereik volstaan. Kaarten, gps en een repeater zijn voor dit eerste contact optioneel.</p>
+<div class="split">
+<ol class="numbered">
+<li>
+<h3>Test met twee personen</h3>
+<p>Blijf bij elkaar. Controleer batterij, antenne en profiel op beide radio’s. Spreek een kanaal af dat al is ingesteld.</p>
+</li>
+<li>
+<h3>Open het juiste kanaal</h3>
+<p>Tik op het startscherm op <strong>Berichten</strong> en daarna op <strong>Kanalen</strong>. Open het afgesproken kanaal. Met <strong>+</strong> opent u de contacten.</p>
+</li>
+<li>
+<h3>Controleer de ontvangst</h3>
+<p>Typ uw bericht en tik rechts op het verzendpictogram. Vraag de ander het gekozen woord te herhalen. Alle kanaalleden kunnen meelezen.</p>
+</li>
+</ol>
+<figure class="frame"><button type="button" class="picture" data-picture="home" aria-label="Vergroten · Open het juiste kanaal"><img loading="lazy" alt="T-Deck-scherm · Open het juiste kanaal" width="320" height="240" src="screens/home.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Voorbeeld</span></figcaption></figure>
+</div><div class="dialogue">
+<h3 class="label">Voorbeeld op het kanaal</h3>
+<dl><dt>U</dt><dd>Radiotest. Kunt u het woord ‘den’ herhalen?</dd><dt>Uw gesprekspartner</dt><dd>Goed ontvangen, het woord is ‘den’.</dd></dl>
+<p>Het herhaalde woord bevestigt de uitwisseling. Alleen de verzendstatus volstaat niet. Het bericht kan via een repeater zijn gegaan.</p>
+</div><div class="more">
+<details class="fold " data-ref="reply"><summary><span>Geen antwoord?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div></details>
+<details class="fold " data-ref="shortcuts"><summary><span>Contacten en snelle bediening</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body"><div class="split"><div>
+<p>Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.</p>
+<p>Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de weergave en meldingen. Het Bluetooth-logboek helpt bij de koppeling. Bekijk ook de radioanalyse en de batterij.</p>
+</div>
+<figure class="frame"><button type="button" class="picture" data-picture="profiles" aria-label="Vergroten · Scherm en batterij"><img loading="lazy" alt="T-Deck-scherm · Scherm en batterij" width="320" height="240" src="screens/profiles.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Voorbeeld</span></figcaption></figure>
+</div></div></details>
+</div></section>
+<section class="chapter" id="check" aria-labelledby="check-title"><div class="chapter-cap"><span class="label">Onderweg<span class="separator"> / </span>04<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="check-title" tabindex="-1">Voor vertrek</h2>
+<p class="lead">Vink elke controle op uw T-Deck af. Voeg kaarten en gps alleen toe als u ze onderweg nodig hebt.</p>
+<div class="split checklist"><div id="checks"><div class="status" role="status"><div><strong>Punten gecontroleerd</strong><span>0 / 3</span></div><progress aria-label="Punten gecontroleerd" max="3" value="0"></progress></div><div class="reset-box"><button type="button" class="line" data-action="reset" disabled><svg aria-hidden="true" focusable="false" class="i i-undo" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.4 7M3 4v7h7"/></svg>Nieuwe tocht</button>
+<p></p>
+</div>
+<h3>Voor radiocontact</h3>
+<label class="tick"><input data-task="battery" type="checkbox" ><span>Batterij opgeladen en juiste antenne aangesloten.</span></label><label class="tick"><input data-task="network" type="checkbox" ><span>Radioprofiel bij de lokale groep gecontroleerd.</span></label><label class="tick"><input data-task="message" type="checkbox" ><span>Antwoord op het testbericht ontvangen.</span></label>
+<h3>Voor deze tocht</h3>
+<div class="extra"><label class="switch"><input data-task="maps" type="checkbox" ><span>Ik neem offlinekaarten mee</span></label><div class="extra-checks"><label class="tick"><input data-task="coverage" type="checkbox" ><span>microSD herkend, kaarten zichtbaar bij vertrek en aankomst.</span></label><a class="line" href="#maps">Offlinekaarten<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div><div class="extra"><label class="switch"><input data-task="gps" type="checkbox" ><span>Ik meet de verbinding met een repeater</span></label><div class="extra-checks"><label class="tick"><input data-task="location" type="checkbox" ><span>Geldige gps-positie en instellingen voor delen gecontroleerd.</span></label><label class="tick"><input data-task="sd" type="checkbox" ><span>microSD herkend, met voldoende vrije ruimte voor het logboek.</span></label><a class="line" href="#gps">GPS-rit<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div>
+<p class="storage">De vinkjes blijven staan zolang deze pagina open is.</p>
+</div><div class="prep">
+<figure class="frame"><button type="button" class="picture" data-picture="quick" aria-label="Vergroten · Scherm en batterij"><img loading="lazy" alt="T-Deck-scherm · Scherm en batterij" width="320" height="240" src="screens/quick.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Voorbeeld</span></figcaption></figure>
+<h3>Scherm en batterij</h3>
+<p>Veeg omlaag voor het <strong>Snelmenu</strong>. Controleer de gps en pas de helderheid aan. Het gebruiksprofiel regelt de slaapstand en de meldingen.</p>
+</div></div><div class="take"><div>
+<h3>De gids offline meenemen</h3>
+<p>Bewaar de pdf op uw telefoon voor onderweg. Voor externe links hebt u internet nodig.</p>
+</div><a class="btn solid " download="PIM-Mesh-9.3-NL.pdf" aria-label="Veldgids als pdf downloaden" href="PIM-Mesh-9.3-NL.pdf">Veldgids als pdf downloaden<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></section>
+<section class="chapter" id="maps" aria-labelledby="maps-title"><div class="chapter-cap"><span class="label">Onderweg<span class="separator"> / </span>05<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="maps-title" tabindex="-1">Offlinekaarten</h2>
+<p class="lead">Download voor een wandeling de straten rond uw route. Kies voor een groter gebied een land of een regiokaart.</p>
+<nav class="tabs" aria-label="Gewenste kaart"><a id="tab-streets" href="#streets">Straten Z15</a><a id="tab-country" href="#country">Land Z15</a><a id="tab-light" href="#light">Licht Z10</a><a id="tab-computer" href="#computer">Via computer</a></nav>
+<div id="map-panel">
+<section class="map-mode" id="streets" aria-labelledby="tab-streets">
+<h3 class="fallback">Straten Z15</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Maak een back-up van de microSD, sluit de T-Deck aan op de stroom en controleer de tijd en de beveiligde wifi.</div></div><div class="lesson" data-lesson="streets">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-streets-0"><span class="step-index">1</span><span>Bepaal het middelpunt</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-0">
+<p>Open <strong>Kaart</strong>, centreer de kaart op de gewenste plek en tik op <strong>SD-zones</strong>. Controleer bovenaan de coördinaten en open <strong>Land / straat</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="coverage92" aria-label="Vergroten · Bepaal het middelpunt"><img loading="lazy" alt="T-Deck-scherm · Bepaal het middelpunt" width="320" height="240" src="screens/coverage92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 3</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-streets-1"><span class="step-index">2</span><span>Kies de straten in de buurt</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-1">
+<p>Tik rechtsonder op <strong>Straten Z15</strong>. U maakt een vierkant rond het gekozen middelpunt op zoomniveau 11 tot 15.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergroten · Kies de straten in de buurt"><img loading="lazy" alt="T-Deck-scherm · Kies de straten in de buurt" width="320" height="240" src="../../nl/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 3</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-streets-2"><span class="step-index">3</span><span>Kies de breedte en download</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-streets-2">
+<p>Kies een zijde van <strong>2, 4 of 6 km</strong> en tik op <strong>OK HTTPS</strong>. Wacht bij het opstarten van wifi op de verbinding en tik opnieuw op <strong>OK HTTPS</strong>. Houd dit scherm actief.</p>
+<p class="note">Zijn er meer dan 180 tegels nodig, verklein dan het gebied. Selecteer na een onderbreking hetzelfde gebied om de ontbrekende tegels te laden.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="streets92" aria-label="Vergroten · Kies de breedte en download"><img loading="lazy" alt="T-Deck-scherm · Kies de breedte en download" width="320" height="240" src="../../nl/streets92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 3 / 3</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="country" aria-labelledby="tab-country"><span id="wifi-maps"></span>
+<h3 class="fallback">Land Z15</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Maak een back-up van de microSD, sluit de T-Deck aan op de stroom en controleer de tijd en de beveiligde wifi.</div></div><div class="lesson" data-lesson="country">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-country-0"><span class="step-index">1</span><span>Kies een land</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-0">
+<p>Tik in <strong>Kaart → SD-zones → Land / straat</strong> op het land. De gedetailleerde kaart bestaat voor België, Nederland, Frankrijk, Duitsland, Zwitserland en Groot-Brittannië.</p>
+<p class="note">Kies voor Luxemburg Licht Z10 of download de straten rond een plek.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergroten · Kies een land"><img loading="lazy" alt="T-Deck-scherm · Kies een land" width="320" height="240" src="../../nl/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-country-1"><span class="step-index">2</span><span>Vraag de archiefgrootte op</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-1">
+<p>Tik op <strong>Land Z15 → Grootte</strong>. Wacht bij het opstarten van wifi op de verbinding en tik opnieuw op <strong>Grootte</strong>. Het archief bevat zoomniveaus 0 tot 15.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="full93" aria-label="Vergroten · Vraag de archiefgrootte op"><img loading="lazy" alt="T-Deck-scherm · Vraag de archiefgrootte op" width="320" height="240" src="screens/full93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="2" aria-expanded="true" aria-controls="stage-country-2"><span class="step-index">3</span><span>Controleer de ruimte op de microSD</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-2">
+<p>De getoonde grootte is die van de ZIP. Uitgepakte bestanden kunnen veel meer ruimte innemen. Houd ruimte over en tik op <strong>Download</strong>.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="size93" aria-label="Vergroten · Controleer de ruimte op de microSD"><img loading="lazy" alt="T-Deck-scherm · Controleer de ruimte op de microSD" width="320" height="240" src="screens/size93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 3 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="3" aria-expanded="true" aria-controls="stage-country-3"><span class="step-index">4</span><span>Houd het scherm open</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-3">
+<p>Laat de T-Deck op de stroom aangesloten. De overdracht stopt zodra u dit scherm verlaat, op <strong>Stop</strong> tikt of het toestel met de pincode wordt vergrendeld.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="active93" aria-label="Vergroten · Houd het scherm open"><img loading="lazy" alt="T-Deck-scherm · Houd het scherm open" width="320" height="240" src="screens/active93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 4 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="4" aria-expanded="true" aria-controls="stage-country-4"><span class="step-index">5</span><span>Hervat na een onderbreking</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-4">
+<p>Kies hetzelfde land en daarna <strong>Land Z15 → Grootte → Download</strong>. Hervatten kan bij hetzelfde maandarchief. Bij een ander archief start het lezen opnieuw. Uw tegels blijven behouden.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="resume93" aria-label="Vergroten · Hervat na een onderbreking"><img loading="lazy" alt="T-Deck-scherm · Hervat na een onderbreking" width="320" height="240" src="screens/resume93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 5 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="5" aria-expanded="true" aria-controls="stage-country-5"><span class="step-index">6</span><span>Controleer vertrek en aankomst</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-country-5">
+<p>Zodra <strong>Klaar</strong> verschijnt, opent u de kaart. Controleer zonder wifi de straten bij vertrek en aankomst op meerdere zoomniveaus.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="done93" aria-label="Vergroten · Controleer vertrek en aankomst"><img loading="lazy" alt="T-Deck-scherm · Controleer vertrek en aankomst" width="320" height="240" src="screens/done93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 6 / 6</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="light" aria-labelledby="tab-light">
+<h3 class="fallback">Licht Z10</h3>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Maak een back-up van de microSD, sluit de T-Deck aan op de stroom en controleer de tijd en de beveiligde wifi.</div></div><div class="lesson" data-lesson="light">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-light-0"><span class="step-index">1</span><span>Kies een regiokaart</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-light-0">
+<p>Kies in <strong>Kaart → SD-zones → Land / straat</strong> een van de zeven landen, waaronder Luxemburg.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="countries92" aria-label="Vergroten · Kies een regiokaart"><img loading="lazy" alt="T-Deck-scherm · Kies een regiokaart" width="320" height="240" src="../../nl/countries92.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 2</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-light-1"><span class="step-index">2</span><span>Download zoomniveaus 4 tot 10</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-light-1">
+<p>Tik op <strong>Licht Z10</strong> en <strong>OK HTTPS</strong>. Deze kaart dient voor oriëntatie in de regio. Kies <strong>Straten Z15</strong> voor straatdetails.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="belgium93" aria-label="Vergroten · Download zoomniveaus 4 tot 10"><img loading="lazy" alt="T-Deck-scherm · Download zoomniveaus 4 tot 10" width="320" height="240" src="screens/belgium93.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 2</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div></section>
+<section class="map-mode" id="computer" aria-labelledby="tab-computer">
+<h3 class="fallback">Via computer</h3>
+<div class="computer">
+<p>Maak voor de straten een lokale ZIP of kies een gedetailleerde landkaart. Kies voor een overzichtskaart hieronder een land. Een PMTiles-bestand alleen volstaat niet.</p>
+<a class="line" href="../../nl/t-deck/?lang=nl#streets" rel="noopener noreferrer" target="_blank">Een straten-ZIP maken<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<h3>Lichte regiokaarten · Zoom 4 tot 10</h3>
+<p>Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../maps/BE.zip">België<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/NL.zip">Nederland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/LU.zip">Luxemburg<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/FR.zip">Europees Frankrijk<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/DE.zip">Duitsland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/CH.zip">Zwitserland<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/GB.zip">Verenigd Koninkrijk<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../nl/t-deck/?lang=nl#atlas">Regio’s<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Grootte, zoom en SHA-256<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+<h3>Kopieer de bestanden naar de microSD</h3>
+<p>Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.</p>
+<p>Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.</p>
+</div></section>
+</div><div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Zet voor vertrek de wifi uit en controleer de route op meerdere zoomniveaus. De T-Deck berekent geen route.</div></div><div class="more">
+<details class="fold " data-ref="interruption"><summary><span>De download is gestopt</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen.</p>
+<p>Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p>
+</div></details>
+<details class="fold " data-ref="storage"><summary><span>Opslag, hervatten en verzonden gegevens</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>De grootte in MB geldt voor de maandelijkse ZIP van Oxed voor zoomniveau 0 tot 15. De T-Deck leest het bestand in delen via HTTPS en bewaart de tegels in /pimmap. Bestaande bestanden in /pimmap en /tiles blijven behouden. De server bundle.tiles.coalition.space ontvangt uw IP-adres en de aanvraag voor het gekozen land.</p>
+<p>Oxed biedt geen Land Z15-archief voor Luxemburg. Kies voor een overzicht van een van de zeven landen Licht Z10 → OK HTTPS (zoomniveau 4 tot 10).</p>
+<p>Voor stratenkaarten ontvangt de server van Oxed (tiles.coalition.space) uw IP-adres en de nummers van de opgevraagde tegels. De T-Deck stuurt uw exacte gps-positie niet mee met deze download. De tegelnummers kunnen het bekeken gebied onthullen.</p>
+</div></details>
+<details class="fold " data-ref="tiles"><summary><span>Tegels, mappen en huidig zoomniveau</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Kies voor 7 × 5 tegels op alleen het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik voor de bevestiging opnieuw op Internet. Op zoomniveau 11 tot 15 gebruikt deze optie standaard Oxed. Alleen de optie Internet geeft voorrang aan een eigen server.</p>
+<h4>Eigen kaarten</h4>
+<p>Gebruik voor eigen kaarten PNG-bestanden van 256 × 256 pixels die u offline mag opslaan.</p>
+<p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
+<p>De mappen tonen zoomniveaus, zonder dekking van elke plek te garanderen. Controleer vertrek en aankomst op meerdere niveaus. Versleep de kaart en centreer opnieuw voor het hoogste beschikbare detail bij uw positie. Zonder tegels toont de radar bekende repeaters.</p>
+</div></details>
+<details class="fold " data-ref="source"><summary><span>Kaartbronnen</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p><a rel="noopener noreferrer" target="_blank" href="https://www.naturalearthdata.com/">Made with Natural Earth<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · Plaatsnamen bewerkt op basis van <a rel="noopener noreferrer" target="_blank" href="https://www.geonames.org/">GeoNames<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> (<a rel="noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>)</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../nl/t-deck/?lang=nl#atlas">Regio’s<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Grootte, zoom en SHA-256<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+</div></section>
+<section class="chapter" id="gps" aria-labelledby="gps-title"><div class="chapter-cap"><span class="label">Onderweg<span class="separator"> / </span>06<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="gps-title" tabindex="-1">GPS-rit</h2>
+<p class="lead">Vergelijk de ontvangst op twee plekken met dezelfde repeater. Kies een repeater die al antwoordt en twee plaatsen waar u kunt stilstaan.</p>
+<div class="lesson" data-lesson="gps">
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="0" aria-expanded="true" aria-controls="stage-gps-0"><span class="step-index">1</span><span>Wacht op een gps-positie</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-gps-0">
+<p>Controleer antenne, profiel en vrije ruimte op de microSD. Zet gps aan en wacht buiten tot uw positie bekend is. Locatie delen mag uit blijven.</p>
+<p class="note">In dit voorbeeld staat gps uit. Tik op de gps-knop om gps in te schakelen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="quick" aria-label="Vergroten · Wacht op een gps-positie"><img loading="lazy" alt="T-Deck-scherm · Wacht op een gps-positie" width="320" height="240" src="screens/quick.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev" disabled><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 1 / 2</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+<section class="stage"><div class="stage-copy">
+<h3><button data-stage="1" aria-expanded="true" aria-controls="stage-gps-1"><span class="step-index">2</span><span>Start de vrije rit</span><svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></button></h3>
+<div class="stage-content" id="stage-gps-1">
+<p>Tools → GPS-rit → Vrije rit starten. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.</p>
+</div></div><div class="stage-visual">
+<figure class="frame"><button type="button" class="picture" data-picture="outils" aria-label="Vergroten · Start de vrije rit"><img loading="lazy" alt="T-Deck-scherm · Start de vrije rit" width="320" height="240" src="../../landing/nl/outils.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span>Stap 2 / 2</span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next" disabled><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></figcaption></figure>
+<p class="source">Simulator 9.3 · Voorbeeld</p>
+</div></section>
+</div>
+<section class="exercise">
+<h3>Oefening op twee meetpunten</h3>
+<ol class="numbered">
+<li>
+<h4>Meet op punt A</h4>
+<p>Wacht op punt A op meerdere uitwisselingen. Noteer de tijd, de repeater en elk paar waarden voor heen en terug. Noteer ook oproepen zonder antwoord.</p>
+</li>
+<li>
+<h4>Herhaal op punt B</h4>
+<p>Houd op punt B hetzelfde profiel, dezelfde antennestand en dezelfde meetduur aan. Vergelijk metingen van dezelfde repeater. Noteer andere repeaters apart.</p>
+</li>
+<li>
+<h4>Sla de rit op</h4>
+<p>Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.</p>
+</li>
+</ol></section>
+<div class="take"><div>
+<h3>Meetnotities</h3>
+<p>Gebruik de tabel in de pdf om de resultaten op beide punten te noteren.</p>
+</div><a class="btn solid " download="PIM-Mesh-9.3-NL.pdf" aria-label="Veldgids als pdf downloaden" href="PIM-Mesh-9.3-NL.pdf">Veldgids als pdf downloaden<svg aria-hidden="true" focusable="false" class="i i-save" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div></section>
+<section class="chapter" id="snr" aria-labelledby="snr-title"><div class="chapter-cap"><span class="label">Onderweg<span class="separator"> / </span>07<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="snr-title" tabindex="-1">Resultaten lezen</h2>
+<p class="lead">Wat betekent de meting op uw T-Deck? Bekijk beide richtingen van de verbinding apart.</p>
+<div class="split"><div class="readings">
+<h3 class="label">Voorbeeldmeting</h3>
+<div class="reading"><div><strong>Heen</strong>
+<p>T-Deck → repeater</p>
+</div><em>+5,5 dB</em></div><div class="reading"><div><strong>Terug</strong>
+<p>Repeater → T-Deck</p>
+</div><em>+7,5 dB</em></div>
+<p>In dit voorbeeld is de signaal-ruisverhouding hoger op de terugweg. De waarden in dB zeggen niets over de afstand of het percentage ontvangen berichten.</p>
+</div>
+<figure class="frame"><button type="button" class="picture" data-picture="trip" aria-label="Vergroten · Voorbeeldmeting"><img loading="lazy" alt="T-Deck-scherm · Voorbeeldmeting" width="320" height="240" src="screens/trip.png"><span><svg aria-hidden="true" focusable="false" class="i i-zoom" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M10 7v6m-3-3h6"/></svg></span></button><figcaption><span>Simulator 9.3 · Voorbeeld</span></figcaption></figure>
+</div><div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Dit is een opgeslagen rit. <strong>GPS --</strong> betekent dat geen geldige positie wordt weergegeven. Koppel deze meting niet aan een exacte locatie.</div></div><div class="more">
+<details class="fold " data-ref="missing"><summary><span>Wat als de repeater niet antwoordt?</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Noteer de poging apart. Zonder antwoord weet u niet of de oproep of het antwoord verloren ging. Controleer de repeater en probeer opnieuw op dezelfde plek.</p>
+</div></details>
+<details class="fold " data-ref="compare"><summary><span>Vergelijk de twee punten</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Groepeer de metingen per repeater. Vergelijk eerst Heen op A en B, daarna Terug. Bewaar ook het aantal onbeantwoorde oproepen.</p>
+<p>Voorbeeld op dezelfde verbinding, −5 dB heen en −9 dB terug. De signaal-ruisverhouding is lager op de terugweg. Deze waarden geven geen afstand of afleverpercentage aan.</p>
+</div></details>
+</div></section>
+<section class="chapter" id="help" aria-labelledby="help-title"><div class="chapter-cap"><span class="label">Veldgids<span class="separator"> / </span>08<span class="of"> / 08</span></span><button type="button" class="print" aria-label="Hele gids afdrukken" title="Hele gids afdrukken" data-action="print"><svg aria-hidden="true" focusable="false" class="i i-print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17.5 10.5H18"/></svg><span>Afdrukken</span></button></div>
+<h2 class="chapter-title" id="help-title" tabindex="-1">Problemen oplossen</h2>
+<p class="lead">Kies wat u ziet. Begin met de eenvoudige controles voordat u de instellingen wijzigt.</p>
+<div class="more">
+<details class="fold " data-ref="q0"><summary><span>Geen antwoord</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p>
+<a class="line" href="#message">Eerste bericht<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q1"><summary><span>Geen kanaal bij Berichten</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Open <strong>Berichten → Kanalen</strong> en controleer het afgesproken kanaal op beide toestellen. Vraag bij een lege lijst uw groep om de juiste instellingen voordat u opnieuw test. Maak geen sleutel openbaar.</p>
+<a class="line" href="#radio">Radionetwerk<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q2"><summary><span>Geen signaalbalkjes</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.</p>
+<a class="line" href="#snr">Resultaten lezen<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q3"><summary><span>Lege kaart</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Controleer of de microSD wordt herkend en de bestanden op de juiste plaats staan. Zoom uit en controleer de dekking. Hervat via wifi de overdracht van ontbrekende tegels.</p>
+<a class="line" href="#maps">Offlinekaarten<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q4"><summary><span>Wifi-overdracht onderbroken</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen. Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p>
+<a class="line" href="#country">Land Z15<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q5"><summary><span>Geen gps-positie</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Controleer of gps is ingeschakeld en wacht onder de open hemel. Koppel de meting pas aan een plek zodra de positie geldig is.</p>
+<a class="line" href="#gps">GPS-rit<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="q6"><summary><span>Bluetooth en batterij</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.</p>
+<a class="line" href="#check">Voor vertrek<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></details>
+<details class="fold " data-ref="bug"><summary><span>Een softwareprobleem melden</span><svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="fold-body">
+<p>Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/issues">Een softwarefout melden op GitHub<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p>
+</div></details>
+</div><div class="community">
+<p>Vraag uw regionale groep naar een kanaal of iemand om mee te testen.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div></section>
+<nav class="pager" aria-label="Hoofdstukken"><a class="prev-link" href="#start"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span><small></small><span></span></span></a><a href="#help" class="to-help"><svg aria-hidden="true" focusable="false" class="i i-help" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M9 9a3 3 0 1 1 4.65 2.5C12.4 12.2 12 12.8 12 14m0 3h.01"/></svg>Een probleem?</a><a class="forward" href="#radio"><span><small></small><span></span></span><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><button type="button" class="forward" data-action="next"><span><small></small><span></span></span><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></nav>
+</article>
+</div></main>
+<footer><div class="wrap bottom"><img loading="lazy" src="../../pim.png" alt="PIM · Expert Drone Solutions" class="footer-logo"><span>PIM Mesh Community</span>
+<details class="credits"><summary>Over de gids<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></summary><div>
+<p>De schermen komen uit de LVGL-simulator van PIM Mesh Community 9.3 en tonen voorbeeldgegevens. De openingsfoto is een door AI gemaakte illustratie.</p>
+<a class="line" href="../../nl/?lang=nl" rel="noopener noreferrer" target="_blank">Terug naar de startpagina<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></details>
+<a class="line" href="https://pimdrone.eu/nl/?utm_source=pim_mesh_community&amp;utm_medium=referral&amp;utm_campaign=community&amp;utm_content=nl_guide" hreflang="nl" rel="noopener noreferrer" target="_blank">PIM · Dronediensten<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="#top">Naar boven<svg aria-hidden="true" focusable="false" class="i i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+</div><dialog aria-labelledby="picture-title" class="enlarged">
+<header>
+<h2 id="picture-title"></h2>
+<button type="button" class="square" title="Sluiten" aria-label="Sluiten" data-action="close"><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></header>
+<img loading="lazy" alt="" width="320" height="240"><div class="foot-zoom"><button type="button" class="square" title="Vorige stap" aria-label="Vorige stap" data-action="prev"><svg aria-hidden="true" focusable="false" class="i i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><span></span><button type="button" class="square" title="Volgende stap" aria-label="Volgende stap" data-action="next"><svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+<p></p>
+</dialog><div class="paper" aria-hidden="true"><div class="sheet" id="sheet-0"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Veldgids · T-Deck</h2>
+<p class="paper-lead">Stel uw T-Deck of T-Deck Plus in, wissel een eerste bericht uit en test de radioverbinding onderweg.</p>
+<h3>Controleer toestel en back-up</h3>
+<p>Voor LILYGO T-Deck of T-Deck Plus met ESP32-S3, 16 MiB flash, 8 MiB PSRAM en SX1262. Controleer de exacte revisie. Niet installeren op Pro of Max.</p>
+<div class="notice warn"><svg aria-hidden="true" focusable="false" class="i i-warn" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 1.8 20h20.4L12 3Zm0 6v4m0 3h.01"/></svg><div><strong>Maak een back-up van de T-Deck voordat u de software installeert.</strong> Het fabrieksimage vervangt alle 16 MiB intern geheugen. Uw radio-identiteit, contacten, gesprekken, koppelingen, instellingen en oude software worden gewist. Terugzetten vereist uw eigen gecontroleerde back-up.</div></div>
+<p>Controleer het model en de back-up en volg de instructies op uw computer met een USB-C-datakabel. Werkt PIM Mesh al, dan hoeft u het niet opnieuw te installeren.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/blob/main/nl/INSTALLATION.md">Installatie en herstel</a></p>
+<h3>Inhoud</h3>
+<div class="print-toc"><a href="#sheet-1"><span>Eerste start</span><b>02</b></a><a href="#sheet-2"><span>Radionetwerk</span><b>03</b></a><a href="#sheet-4"><span>Eerste bericht</span><b>05</b></a><a href="#sheet-5"><span>Voor vertrek</span><b>06</b></a><a href="#sheet-6"><span>Offlinekaarten</span><b>07</b></a><a href="#sheet-11"><span>GPS-rit</span><b>12</b></a><a href="#sheet-12"><span>Resultaten lezen</span><b>13</b></a><a href="#sheet-14"><span>Problemen oplossen</span><b>15</b></a></div><div class="print-intro"><div>
+<p>De schermen van de LVGL-simulator van PIM Mesh Community 9.3 tonen voorbeeldgegevens. Voor externe links hebt u internet nodig.</p>
+<p>Vraag uw regionale groep naar een kanaal of iemand om mee te testen.</p>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div>
+<figure><img loading="lazy" alt="Simulator 9.3 · Voorbeeld" width="320" height="240" src="screens/home.png"><figcaption>Simulator 9.3 · Voorbeeld</figcaption></figure>
+</div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>01 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-1"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Eerste start</h2>
+<p class="paper-lead">Staat PIM Mesh al op uw toestel? Volg de vier schermen bij de eerste start.</p>
+<section class="print-step"><div>
+<h3>1. Kies een bijnaam</h3>
+<p>Behoud onder <strong>Apparaatnaam</strong> de voorgestelde naam of typ een korte bijnaam, zoals <strong>Lynx-27</strong>. Tik op <strong>Volgende</strong>.</p>
+<p>Deze naam is openbaar. Gebruik geen volledige naam, adres of telefoonnummer.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="screens/start91.png"><figcaption>Stap 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Kies of gps aanstaat</h3>
+<p>Voor een bericht kunt u <strong>GPS uit</strong> kiezen. Kies <strong>GPS aan</strong> voor uw positie op de kaart of voor Auto GPS. Tik op <strong>Volgende</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="screens/stage1.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Kies of u uw locatie deelt</h3>
+<p>Laat <strong>Niet delen</strong> geselecteerd om uw positie zelf te zien zonder die te verzenden. Delen staat standaard uit. Tik op <strong>Volgende</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 3" width="320" height="240" src="screens/stage2.png"><figcaption>Stap 3</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>4. Selecteer het netwerk</h3>
+<p>Sluit de juiste antenne aan voordat u uitzendt. Tik op <strong>Land / netwerk</strong> om de profielen te bekijken. Houd de lijst open voor het volgende hoofdstuk.</p>
+<p>Kies een netwerk om de eerste start te voltooien.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 4" width="320" height="240" src="screens/stage3.png"><figcaption>Stap 4</figcaption></figure>
+</section>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Staat de lijst met profielen open? Ga naar het radionetwerk en rond de eerste start af.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>02 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-2"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Radionetwerk</h2>
+<p class="paper-lead">Vraag de groep naar het radioprofiel en het kanaal. De menutaal en de kaart bepalen het radioprofiel niet.</p>
+<section class="print-step"><div>
+<h3>1. Open het radioprofiel</h3>
+<p>Tijdens het instellen opent <strong>Land / netwerk</strong> meteen de lijst. Is uw T-Deck al ingesteld? Open dan <strong>Instellingen</strong> en scrol naar <strong>Radioprofiel</strong>.</p>
+<p><strong>Gebruiksprofiel</strong> wijzigt het scherm en de meldingen, niet het netwerk.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="../../landing/nl/settings.png"><figcaption>Stap 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Kies het netwerk van de groep</h3>
+<p>Zoek het afgesproken profiel. Gebruikt uw groep <strong>België</strong>? Tik dan op die optie en op <strong>Bevestigen</strong>. Controleer uw keuze bij de grens altijd handmatig.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="screens/radio91.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Ontbreekt uw profiel?</h3>
+<p>Staat uw profiel op het eerste scherm, behoud dan uw keuze. Zo niet, tik op <strong>1/2 &gt;</strong>. Selecteer op de tweede pagina het groepsprofiel en tik op <strong>Bevestigen</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 3" width="320" height="240" src="screens/radio2.png"><figcaption>Stap 3</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>4. Controleer en voltooi</h3>
+<p>Controleer bij de eerste start de profielnaam en tik op <strong>Voltooien</strong>. Beide radio’s hebben hetzelfde profiel en hetzelfde kanaal nodig.</p>
+<p>In dit voorbeeld koos de groep Zwitserland op de tweede pagina. Op uw scherm hoort het profiel van uw eigen groep te staan.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 4" width="320" height="240" src="screens/choice.png"><figcaption>Stap 4</figcaption></figure>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>03 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-3"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Radionetwerk · microSD</h2>
+<p class="paper-lead">Gps bepaalt een geografisch gebied waarin meerdere netwerken actief kunnen zijn. Vergelijk voor het zenden de instellingen met de lokale groep en controleer de geldende regels en de band van uw toestel. Niet in elk land zijn radioverbindingen getest.</p>
+<section>
+<h3>Wanneer gebruikt u Auto GPS?</h3>
+<p>Auto GPS omvat België, Frankrijk, Luxemburg en Nederland. Controleer in Frankrijk ook de profielen Hauts-de-France, Côte d’Opale en Bretagne. Controleer aan de grens, bij een waarschuwing of buiten dit gebied het netwerk handmatig. Kies Duitsland, Zwitserland of Groot-Brittannië handmatig.</p>
+<p>Buiten het gebied behoudt Auto GPS het laatste profiel. Na drie positiebepalingen buiten het gebied verschijnt een waarschuwing. Zonder positiebepaling krijg je geen waarschuwing. De waarschuwing blokkeert het zenden niet.</p>
+</section>
+<section>
+<h3>Controleer het profiel bij een lokale groep</h3>
+<p><a rel="noopener noreferrer" target="_blank" href="https://meshcore.radio-actief.be/instellingen/">België · MeshCore België</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.mesh-up.nl/sf7/">Nederland · Mesh-Up</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/country/lu/">Luxemburg · MeshCore Info</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Europees Frankrijk · Gaulix</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.meshrheinland.de/meshcore/companion-setup">Duitsland · Mesh Rheinland</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://www.meshcore.ch/regions/">Zwitserland · MeshCore Switzerland</a> &nbsp; / &nbsp; <a rel="noopener noreferrer" target="_blank" href="https://essexmesh.uk/meshcore-settings/">Groot-Brittannië · Essex MeshCore</a></p>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+<section>
+<h3>Profielen op microSD bijwerken</h3>
+<p>Download een voorbeeld, plaats profiles.txt in de hoofdmap van de microSD en open Instellingen → Radioprofiel → SD. Controleer het voorgestelde netwerk en bevestig uw keuze. Het bestand voegt toegestane opties toe zonder de firmware te wijzigen.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../profiles/CH/profiles.txt">Zwitserland</a> · <a rel="noopener noreferrer" target="_blank" href="../../profiles/GB/profiles.txt">Groot-Brittannië</a></p>
 <p>SD vervangt de opgeslagen extra lijst. Het actieve netwerk verandert pas als u een profiel kiest en bevestigt.</p>
 <p>Bewaar het oude bestand voor u het vervangt. Gebruik UTF-8 zonder BOM. Zet na de eerste regel één tot vier verschillende codes uit de lijst, één per regel. Voeg geen sleutel of frequentie toe.</p>
 <p><code>PIM91,1</code></p>
 <p><code>ch-fr</code> · <code>ch-de</code> · <code>ch-it</code> · <code>gb-est</code> · <code>gb-sco</code> · <code>gb-eng</code></p>
 </section>
-<section id="message"><h2>Eerste bericht</h2>
-<p>Ga dicht bij elkaar staan met de juiste antennes aangesloten en opgeladen batterijen. Voor deze rechtstreekse test hebt u geen repeater, gps of kaart nodig.</p><ol><li>Blijf dicht bij uw gesprekspartner. Controleer samen het radioprofiel en kies hetzelfde MeshCore-kanaal.</li>
-<li>Open het kanaal in Berichten. Stuur “Test A, kunt u de ontvangst bevestigen?” en vraag uw gesprekspartner uw bericht te citeren in het antwoord.</li>
-<li>Controleer of het antwoord test A citeert. De berichten kunnen via repeaters zijn verzonden. Gebruik de gps-rit om de rechtstreekse verbinding met een repeater te meten.</li></ol><aside><strong>Geen antwoord?</strong><p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p><p><a href="../#community">MeshCore-groepen</a></p></aside><p>Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.</p>
-<p>Veeg van boven naar beneden voor snelkoppelingen. Schermprofielen regelen de weergave en meldingen. Het Bluetooth-logboek helpt bij de koppeling. Bekijk ook de radioanalyse en de batterij.</p>
+<div class="print-intro"><div>
+<p>Scherm en batterij</p>
+<p>Veeg omlaag voor het <strong>Snelmenu</strong>. Controleer de gps en pas de helderheid aan. Het gebruiksprofiel regelt de slaapstand en de meldingen.</p>
+</div>
+<figure><img loading="lazy" alt="Scherm en batterij" width="320" height="240" src="screens/profiles.png"><figcaption>Scherm en batterij</figcaption></figure>
+</div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>04 / 15</strong></div></div><div class="sheet" id="sheet-4"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Eerste bericht</h2>
+<p class="paper-lead">Eén gedeeld kanaal en twee radio’s binnen elkaars bereik volstaan. Kaarten, gps en een repeater zijn voor dit eerste contact optioneel.</p>
+<div class="print-intro"><div>
+<ol class="numbered">
+<li>
+<h3>Test met twee personen</h3>
+<p>Blijf bij elkaar. Controleer batterij, antenne en profiel op beide radio’s. Spreek een kanaal af dat al is ingesteld.</p>
+</li>
+<li>
+<h3>Open het juiste kanaal</h3>
+<p>Tik op het startscherm op <strong>Berichten</strong> en daarna op <strong>Kanalen</strong>. Open het afgesproken kanaal. Met <strong>+</strong> opent u de contacten.</p>
+</li>
+<li>
+<h3>Controleer de ontvangst</h3>
+<p>Typ uw bericht en tik rechts op het verzendpictogram. Vraag de ander het gekozen woord te herhalen. Alle kanaalleden kunnen meelezen.</p>
+</li>
+</ol></div>
+<figure><img loading="lazy" alt="Open het juiste kanaal" width="320" height="240" src="screens/home.png"><figcaption>Open het juiste kanaal</figcaption></figure>
+</div><div class="dialogue">
+<h3 class="label">Voorbeeld op het kanaal</h3>
+<dl><dt>U</dt><dd>Radiotest. Kunt u het woord ‘den’ herhalen?</dd><dt>Uw gesprekspartner</dt><dd>Goed ontvangen, het woord is ‘den’.</dd></dl>
+<p>Het herhaalde woord bevestigt de uitwisseling. Alleen de verzendstatus volstaat niet. Het bericht kan via een repeater zijn gegaan.</p>
+</div>
+<section>
+<h3>Geen antwoord?</h3>
+<p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p>
 </section>
-<section id="check"><h2>Voor vertrek</h2>
-<label><input type="checkbox">Batterij opgeladen en juiste antenne aangesloten.</label>
-<label><input type="checkbox">Radioprofiel bij de lokale groep gecontroleerd.</label>
-<label><input type="checkbox">microSD herkend, kaarten zichtbaar bij vertrek en aankomst.</label>
-<label><input type="checkbox">Geldige gps-positie en instellingen voor delen gecontroleerd.</label>
-<label><input type="checkbox">Antwoord op het testbericht ontvangen.</label><p><a href="#gps">Oefening op twee meetpunten</a></p>
+<section>
+<h3>Contacten en snelle bediening</h3>
+<p>Citeer een bericht in uw antwoord. Combineer favorieten, recente activiteit, gps-afstand en directe ontvangst om een contact te vinden. Archivering op microSD is optioneel.</p>
 </section>
-<section id="maps"><h2>Offlinekaarten</h2>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/nl/t-deck/?lang=nl#streets">Stratenkaart · Zoom 15</a> · Maak op uw computer een lokale ZIP voor zoomniveau 11 tot 15 of download een heel land als ZIP. Een los PMTiles-bestand werkt niet. Bestanden in /pimmap hebben voorrang op /tiles.</p><p>Kies op de T-Deck via wifi Land Z15 voor een gedetailleerde landkaart, Licht Z10 voor een overzicht of Straten Z15 voor een vierkant van 2, 4 of 6 km rond het getoonde middelpunt.</p><h3>Lichte regiokaarten · Zoom 4 tot 10</h3><p>Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.</p>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/maps/BE.zip">België</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/NL.zip">Nederland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/LU.zip">Luxemburg</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/FR.zip">Europees Frankrijk</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/DE.zip">Duitsland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/CH.zip">Zwitserland</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/GB.zip">Verenigd Koninkrijk</a></p>
-<p><a href="https://pimconsult.github.io/pim-mesh-community/nl/t-deck/?lang=nl#atlas">Regio’s</a> · <a href="https://pimconsult.github.io/pim-mesh-community/maps/manifest.json">Grootte, zoom en SHA-256</a></p>
-<p><a href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Plaatsnamen bewerkt op basis van <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p><h3>Vanaf een computer</h3><p>Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.</p>
-<p>Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.</p><h3 id="wifi-maps">Een land downloaden via wifi</h3><p>Sluit de T-Deck aan op de stroom, maak een back-up van de microSD en controleer de beveiligde wifi en de klok. Open Kaart → SD-zones → Land / straat. Kies België, Nederland, Frankrijk, Duitsland, Zwitserland of het Verenigd Koninkrijk (Britannië) en tik op Land Z15 → Grootte. Als wifi opstart, wacht dan op de verbinding en tik opnieuw op Grootte.</p><figure><img src="../belgium93.png" alt="Land Z15" width="320" height="240"><img src="../size93.png" alt="Land Z15 · Controleer de downloadgrootte en de vrije ruimte." width="320" height="240"></figure><p>Land Z15 · Controleer de downloadgrootte en de vrije ruimte. (LVGL 9.3)</p><p>De grootte in MB geldt voor de maandelijkse ZIP van Oxed voor zoomniveau 0 tot 15. De T-Deck leest het bestand in delen via HTTPS en bewaart de tegels in /pimmap. Bestaande bestanden in /pimmap en /tiles blijven behouden. De server bundle.tiles.coalition.space ontvangt uw IP-adres en de aanvraag voor het gekozen land.</p><p>Controleer de vrije ruimte op de microSD voordat u op Download tikt. De Belgische ZIP van januari 2027 is 1,09 GB groot en bevat 81.220 tegels, waarvan 60.507 op zoomniveau 15. Met clusters van 32 KiB nemen de tegels alleen al 2,73 GB in beslag, zonder de mappen. Houd extra ruimte vrij. De grootte verschilt per maand en per kaart.</p><p>Houd dit scherm open en actief. De overdracht stopt als u op Stop tikt, het scherm verlaat of de pincodevergrendeling ingaat. Kies om te hervatten hetzelfde land en daarna Land Z15 → Grootte → Download. Het laatste hervattingspunt geldt alleen voor hetzelfde archief. Als de maandversie verandert, begint het lezen van voren af aan en blijven bestaande tegels voorrang houden.</p><p>Oxed biedt geen Land Z15-archief voor Luxemburg. Kies voor een overzicht van een van de zeven landen Licht Z10 → OK HTTPS (zoomniveau 4 tot 10).</p><p>Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen.</p><p>Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p><h3>Straten in de buurt downloaden</h3><p>Gebruik een microSD, beveiligde wifi en de juiste tijd. Open Tools → SD-zones voor uw huidige positie. Voor een andere plaats centreert u de kaart op die plaats en tikt u op SD-zones op de kaart. Open Land / straat → Straten Z15. Controleer de getoonde coördinaten, kies een breedte van 2, 4 of 6 km en tik op OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik opnieuw op OK HTTPS.</p><figure><img src="../countries92.png" alt="1 · Straten Z15" width="320" height="240"><img src="../streets92.png" alt="2 · Straten Z15 · Controleer het middelpunt en de breedte voordat u op OK HTTPS tikt." width="320" height="240"></figure><p>Straten Z15 · Controleer het middelpunt en de breedte voordat u op OK HTTPS tikt. (LVGL 9.2)</p>
-<p>De T-Deck vraagt de ontbrekende tegels op zoomniveau 11 tot 15 op bij Oxed, met een maximum van 180 tegels. Kies een kleiner gebied als u de limiet overschrijdt. Bestaande bestanden blijven behouden. Houd het scherm actief als u een pincode hebt ingesteld. Tik op Stop om te onderbreken. Selecteer hetzelfde gebied opnieuw om verder te gaan.</p><p>Kies voor 7 × 5 tegels op alleen het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik voor de bevestiging opnieuw op Internet. Op zoomniveau 11 tot 15 gebruikt deze optie standaard Oxed. Alleen de optie Internet geeft voorrang aan een eigen server.</p>
-<p>Voor stratenkaarten ontvangt de server van Oxed (tiles.coalition.space) uw IP-adres en de nummers van de opgevraagde tegels. De T-Deck stuurt uw exacte gps-positie niet mee met deze download. De tegelnummers kunnen het bekeken gebied onthullen.</p><h3>Eigen kaarten</h3><p>Gebruik voor eigen kaarten PNG-bestanden van 256 × 256 pixels die u offline mag opslaan.</p>
+</div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>05 / 15</strong></div></div><div class="sheet" id="sheet-5"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Voor vertrek</h2>
+<p class="paper-lead">Vink elke controle op uw T-Deck af. Voeg kaarten en gps alleen toe als u ze onderweg nodig hebt.</p>
+<div class="print-intro"><div>
+<h3>Voor radiocontact</h3>
+<p class="paper-check"><i></i>Batterij opgeladen en juiste antenne aangesloten.</p>
+<p class="paper-check"><i></i>Radioprofiel bij de lokale groep gecontroleerd.</p>
+<p class="paper-check"><i></i>Antwoord op het testbericht ontvangen.</p>
+</div>
+<figure><img loading="lazy" alt="Scherm en batterij" width="320" height="240" src="screens/quick.png"><figcaption>Scherm en batterij</figcaption></figure>
+</div>
+<section>
+<h3>Scherm en batterij</h3>
+<p>Veeg omlaag voor het <strong>Snelmenu</strong>. Controleer de gps en pas de helderheid aan. Het gebruiksprofiel regelt de slaapstand en de meldingen.</p>
+</section>
+<h3>Ik neem offlinekaarten mee</h3>
+<p class="paper-check"><i></i>microSD herkend, kaarten zichtbaar bij vertrek en aankomst.</p>
+<p>Zet voor vertrek de wifi uit en controleer de route op meerdere zoomniveaus. De T-Deck berekent geen route.</p>
+<h3>Ik meet de verbinding met een repeater</h3>
+<p class="paper-check"><i></i>Geldige gps-positie en instellingen voor delen gecontroleerd.</p>
+<p class="paper-check"><i></i>microSD herkend, met voldoende vrije ruimte voor het logboek.</p>
+<p>Gebruik dezelfde repeater, meetduur en antennerichting om beide plaatsen te vergelijken.</p>
+<section>
+<h3>Meetnotities</h3>
+<p>Vraag uw regionale groep naar een kanaal of iemand om mee te testen.</p>
+</section>
+<div class="ruled"></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>06 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-6"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Offlinekaarten · Straten Z15</h2>
+<p class="paper-lead">Download voor een wandeling de straten rond uw route. Kies voor een groter gebied een land of een regiokaart.</p>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Maak een back-up van de microSD, sluit de T-Deck aan op de stroom en controleer de tijd en de beveiligde wifi.</div></div>
+<section class="print-step"><div>
+<h3>1. Bepaal het middelpunt</h3>
+<p>Open <strong>Kaart</strong>, centreer de kaart op de gewenste plek en tik op <strong>SD-zones</strong>. Controleer bovenaan de coördinaten en open <strong>Land / straat</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="screens/coverage92.png"><figcaption>Stap 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Kies de straten in de buurt</h3>
+<p>Tik rechtsonder op <strong>Straten Z15</strong>. U maakt een vierkant rond het gekozen middelpunt op zoomniveau 11 tot 15.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="../../nl/countries92.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Kies de breedte en download</h3>
+<p>Kies een zijde van <strong>2, 4 of 6 km</strong> en tik op <strong>OK HTTPS</strong>. Wacht bij het opstarten van wifi op de verbinding en tik opnieuw op <strong>OK HTTPS</strong>. Houd dit scherm actief.</p>
+<p>Zijn er meer dan 180 tegels nodig, verklein dan het gebied. Selecteer na een onderbreking hetzelfde gebied om de ontbrekende tegels te laden.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 3" width="320" height="240" src="../../nl/streets92.png"><figcaption>Stap 3</figcaption></figure>
+</section>
+<p>Voor stratenkaarten ontvangt de server van Oxed (tiles.coalition.space) uw IP-adres en de nummers van de opgevraagde tegels. De T-Deck stuurt uw exacte gps-positie niet mee met deze download. De tegelnummers kunnen het bekeken gebied onthullen.</p>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Zet voor vertrek de wifi uit en controleer de route op meerdere zoomniveaus. De T-Deck berekent geen route.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>07 / 15</strong></div></div><div class="sheet" id="sheet-7"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Offlinekaarten · Land Z15</h2>
+<p class="paper-lead">Maak een back-up van de microSD, sluit de T-Deck aan op de stroom en controleer de tijd en de beveiligde wifi.</p>
+<section class="print-step"><div>
+<h3>1. Kies een land</h3>
+<p>Tik in <strong>Kaart → SD-zones → Land / straat</strong> op het land. De gedetailleerde kaart bestaat voor België, Nederland, Frankrijk, Duitsland, Zwitserland en Groot-Brittannië.</p>
+<p>Kies voor Luxemburg Licht Z10 of download de straten rond een plek.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="../../nl/countries92.png"><figcaption>Stap 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Vraag de archiefgrootte op</h3>
+<p>Tik op <strong>Land Z15 → Grootte</strong>. Wacht bij het opstarten van wifi op de verbinding en tik opnieuw op <strong>Grootte</strong>. Het archief bevat zoomniveaus 0 tot 15.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="screens/full93.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>3. Controleer de ruimte op de microSD</h3>
+<p>De getoonde grootte is die van de ZIP. Uitgepakte bestanden kunnen veel meer ruimte innemen. Houd ruimte over en tik op <strong>Download</strong>.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 3" width="320" height="240" src="screens/size93.png"><figcaption>Stap 3</figcaption></figure>
+</section>
+<section>
+<h3>Opslag, hervatten en verzonden gegevens</h3>
+<p>De grootte in MB geldt voor de maandelijkse ZIP van Oxed voor zoomniveau 0 tot 15. De T-Deck leest het bestand in delen via HTTPS en bewaart de tegels in /pimmap. Bestaande bestanden in /pimmap en /tiles blijven behouden. De server bundle.tiles.coalition.space ontvangt uw IP-adres en de aanvraag voor het gekozen land.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>08 / 15</strong></div></div><div class="sheet" id="sheet-8"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Land Z15 · De download is gestopt</h2>
+<p class="paper-lead">Zet voor vertrek de wifi uit en controleer de route op meerdere zoomniveaus. De T-Deck berekent geen route.</p>
+<section class="print-step"><div>
+<h3>4. Houd het scherm open</h3>
+<p>Laat de T-Deck op de stroom aangesloten. De overdracht stopt zodra u dit scherm verlaat, op <strong>Stop</strong> tikt of het toestel met de pincode wordt vergrendeld.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 4" width="320" height="240" src="screens/active93.png"><figcaption>Stap 4</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>5. Hervat na een onderbreking</h3>
+<p>Kies hetzelfde land en daarna <strong>Land Z15 → Grootte → Download</strong>. Hervatten kan bij hetzelfde maandarchief. Bij een ander archief start het lezen opnieuw. Uw tegels blijven behouden.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 5" width="320" height="240" src="screens/resume93.png"><figcaption>Stap 5</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>6. Controleer vertrek en aankomst</h3>
+<p>Zodra <strong>Klaar</strong> verschijnt, opent u de kaart. Controleer zonder wifi de straten bij vertrek en aankomst op meerdere zoomniveaus.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 6" width="320" height="240" src="screens/done93.png"><figcaption>Stap 6</figcaption></figure>
+</section>
+<section>
+<h3>Wifi-overdracht onderbroken</h3>
+<p>Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen.</p>
+<p>Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>09 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-9"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Offlinekaarten · Licht Z10</h2>
+<p class="paper-lead">Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.</p>
+<section class="print-step"><div>
+<h3>1. Kies een regiokaart</h3>
+<p>Kies in <strong>Kaart → SD-zones → Land / straat</strong> een van de zeven landen, waaronder Luxemburg.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="../../nl/countries92.png"><figcaption>Stap 1</figcaption></figure>
+</section>
+<section class="print-step"><div>
+<h3>2. Download zoomniveaus 4 tot 10</h3>
+<p>Tik op <strong>Licht Z10</strong> en <strong>OK HTTPS</strong>. Deze kaart dient voor oriëntatie in de regio. Kies <strong>Straten Z15</strong> voor straatdetails.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="screens/belgium93.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<div class="computer">
+<p>Maak voor de straten een lokale ZIP of kies een gedetailleerde landkaart. Kies voor een overzichtskaart hieronder een land. Een PMTiles-bestand alleen volstaat niet.</p>
+<a class="line" href="../../nl/t-deck/?lang=nl#streets" rel="noopener noreferrer" target="_blank">Een straten-ZIP maken<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<h3>Lichte regiokaarten · Zoom 4 tot 10</h3>
+<p>Download een ZIP om de microSD op uw computer voor te bereiden. Deze kaarten bieden regionaal overzicht, zonder routeberekening of stratenplan.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../maps/BE.zip">België</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/NL.zip">Nederland</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/LU.zip">Luxemburg</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/FR.zip">Europees Frankrijk</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/DE.zip">Duitsland</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/CH.zip">Zwitserland</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/GB.zip">Verenigd Koninkrijk</a></p>
+<p><a rel="noopener noreferrer" target="_blank" href="../../nl/t-deck/?lang=nl#atlas">Regio’s</a> · <a rel="noopener noreferrer" target="_blank" href="../../maps/manifest.json">Grootte, zoom en SHA-256</a></p>
+<h3>Kopieer de bestanden naar de microSD</h3>
+<p>Maak een back-up van de kaart, controleer de SHA-256 en pak het ZIP-bestand uit. Kopieer de map tiles naar de hoofdmap van de microSD. Behoud bestaande bestanden tenzij u ze wilt vervangen. Herhaal dit met het nieuwe ZIP-bestand voor een update.</p>
+<p>Voor dezelfde tegel gaat /pimmap voor op /tiles. Hebt u het gebied al via wifi gedownload? Maak dan eerst een back-up van /pimmap en werk ook de overeenkomstige bestanden in die map bij. Bewaar uw andere kaarten.</p>
+</div>
+<p><a rel="noopener noreferrer" target="_blank" href="https://www.naturalearthdata.com/">Made with Natural Earth</a> · Plaatsnamen bewerkt op basis van <a rel="noopener noreferrer" target="_blank" href="https://www.geonames.org/">GeoNames</a> (<a rel="noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+</div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>10 / 15</strong></div></div><div class="sheet" id="sheet-10"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Tegels, mappen en huidig zoomniveau</h2>
+<p class="paper-lead">Kies voor 7 × 5 tegels op alleen het huidige zoomniveau Regio’s en favorieten → Internet → OK HTTPS. Als wifi opstart, wacht dan op de verbinding en tik voor de bevestiging opnieuw op Internet. Op zoomniveau 11 tot 15 gebruikt deze optie standaard Oxed. Alleen de optie Internet geeft voorrang aan een eigen server.</p>
+<section>
+<h3>Eigen kaarten</h3>
+<p>Gebruik voor eigen kaarten PNG-bestanden van 256 × 256 pixels die u offline mag opslaan.</p>
 <p><code>/tiles/{z}/{x}/{y}.png</code> → <code>/tiles/12/2010/1420.png</code></p>
 <p>De mappen tonen zoomniveaus, zonder dekking van elke plek te garanderen. Controleer vertrek en aankomst op meerdere niveaus. Versleep de kaart en centreer opnieuw voor het hoogste beschikbare detail bij uw positie. Zonder tegels toont de radar bekende repeaters.</p>
 </section>
-<section id="gps"><h2>GPS-rit</h2><img class="screen" src="../outils.png" width="320" height="240" alt="Tools · PIM Mesh Community 9.1">
-<h3>Oefening op twee meetpunten</h3><ol><li>Controleer de antenne en het radioprofiel. Plaats de microSD, open SD-kaart en daarna SD-zones. Schakel gps in en wacht op een geldige positie om metingen te lokaliseren.</li>
-<li>Tools → GPS-rit → Vrije rit starten. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.</li>
-<li>Wacht op punt A op meerdere uitwisselingen. Noteer de tijd, de repeater en elk paar waarden voor heen en terug. Noteer ook oproepen zonder antwoord.</li>
-<li>Houd op punt B hetzelfde profiel, dezelfde antennestand en dezelfde meetduur aan. Vergelijk metingen van dezelfde repeater. Noteer andere repeaters apart.</li>
-<li>Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.</li></ol>
+<div class="print-intro"><div>
+<section>
+<h3>Opslag, hervatten en verzonden gegevens</h3>
+<p>Voor stratenkaarten ontvangt de server van Oxed (tiles.coalition.space) uw IP-adres en de nummers van de opgevraagde tegels. De T-Deck stuurt uw exacte gps-positie niet mee met deze download. De tegelnummers kunnen het bekeken gebied onthullen.</p>
 </section>
-<section id="snr"><h2>Resultaten lezen</h2>
-<h3>Voorbeeld</h3><div class="directions"><div><strong>T-Deck → repeater</strong>Heen &nbsp; +5,5 dB</div><div><strong>Repeater → T-Deck</strong>Terug &nbsp; +7,5 dB</div></div>
-<p>Heen meet de ontvangst bij de repeater en Terug die bij de T-Deck. Beide waarden geven de signaal-ruisverhouding in dB. Zonder antwoord blijft onduidelijk in welke richting de verbinding uitviel.</p><figure><img src="../trip.png" width="320" height="240" alt="GPS-rit · PIM Mesh Community 9.1"><figcaption>Op dit voorbeeldscherm van 9.1 ontvangt de repeater de oproep met +5,5 dB en de T-Deck het antwoord met +7,5 dB. Bij GPS staat “--”. U kunt de meting dus niet op de kaart plaatsen.</figcaption></figure><aside><p>Voorbeeld op dezelfde verbinding, −5 dB heen en −9 dB terug. De signaal-ruisverhouding is lager op de terugweg. Deze waarden geven geen afstand of afleverpercentage aan.</p></aside>
+</div>
+<figure><img loading="lazy" alt="Kies een regio" width="320" height="240" src="screens/coverage92.png"><figcaption>Kies een regio</figcaption></figure>
+</div>
+<section>
+<h3>De download is gestopt</h3>
+<p>Oxed biedt geen Land Z15-archief voor Luxemburg. Kies voor een overzicht van een van de zeven landen Licht Z10 → OK HTTPS (zoomniveau 4 tot 10).</p>
+<p>Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p>
 </section>
-<section id="help"><h2>Problemen oplossen</h2>
-<h3>Geen antwoord</h3><p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p>
-<h3>Geen signaalbalkjes</h3><p>De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.</p>
-<h3>Lege kaart</h3><p>Controleer of de microSD wordt herkend en de bestanden op de juiste plaats staan. Zoom uit en controleer de dekking. Hervat via wifi de overdracht van ontbrekende tegels.</p>
-<h3>Geen gps-positie</h3><p>Controleer of gps is ingeschakeld en wacht onder de open hemel. Koppel de meting pas aan een plek zodra de positie geldig is.</p>
-<h3>Bluetooth en batterij</h3><p>Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.</p><aside><p>Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.</p>
-<p><a href="https://github.com/pimconsult/pim-mesh-community/issues">Een softwarefout melden op GitHub</a></p><p><a href="../#community">MeshCore-groepen</a></p></aside>
+<div class="notice check"><svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><div>Zet voor vertrek de wifi uit en controleer de route op meerdere zoomniveaus. De T-Deck berekent geen route.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>11 / 15</strong></div></div><div class="sheet" id="sheet-11"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>GPS-rit</h2>
+<p class="paper-lead">Vergelijk de ontvangst op twee plekken met dezelfde repeater. Kies een repeater die al antwoordt en twee plaatsen waar u kunt stilstaan.</p>
+<section class="print-step"><div>
+<h3>1. Wacht op een gps-positie</h3>
+<p>Controleer antenne, profiel en vrije ruimte op de microSD. Zet gps aan en wacht buiten tot uw positie bekend is. Locatie delen mag uit blijven.</p>
+<p>In dit voorbeeld staat gps uit. Tik op de gps-knop om gps in te schakelen.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 1" width="320" height="240" src="screens/quick.png"><figcaption>Stap 1</figcaption></figure>
 </section>
-</article></div></main>
-<footer><a href="../#community">Community</a><a class="pim-site" href="https://pimdrone.eu/nl/?utm_source=pim_mesh_community&amp;utm_medium=referral&amp;utm_campaign=community&amp;utm_content=nl_guide" hreflang="nl">PIM · Droneoplossingen</a><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Naar boven</a></footer>
-<script>const printButton=document.getElementById("print");printButton.hidden=false;printButton.onclick=()=>window.print()</script>
-</body></html>
+<section class="print-step"><div>
+<h3>2. Start de vrije rit</h3>
+<p>Tools → GPS-rit → Vrije rit starten. Gedurende maximaal drie uur staat elke 31 tot 35 seconden een directe oproep naar repeaters gepland. Een bezette radio kan de oproep vertragen. U kunt het scherm vergrendelen.</p>
+</div>
+<figure><img loading="lazy" alt="Stap 2" width="320" height="240" src="../../landing/nl/outils.png"><figcaption>Stap 2</figcaption></figure>
+</section>
+<section>
+<h3>3. Meet op punt A</h3>
+<p>Wacht op punt A op meerdere uitwisselingen. Noteer de tijd, de repeater en elk paar waarden voor heen en terug. Noteer ook oproepen zonder antwoord.</p>
+</section>
+<section>
+<h3>4. Herhaal op punt B</h3>
+<p>Houd op punt B hetzelfde profiel, dezelfde antennestand en dezelfde meetduur aan. Vergelijk metingen van dezelfde repeater. Noteer andere repeaters apart.</p>
+</section>
+<section>
+<h3>5. Sla de rit op</h3>
+<p>Beëindig de rit, bevestig en wacht tot het schrijven op de microSD klaar is. Bij een fout kan het logboek onvolledig zijn. Verwijder gevoelige coördinaten voordat u het deelt.</p>
+</section>
+<div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Gebruik dezelfde repeater, meetduur en antennerichting om beide plaatsen te vergelijken.</div></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>12 / 15</strong></div></div><div class="sheet" id="sheet-12"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Resultaten lezen</h2>
+<p class="paper-lead">Wat betekent de meting op uw T-Deck? Bekijk beide richtingen van de verbinding apart.</p>
+<div class="print-intro"><div><div class="readings">
+<h3 class="label">Voorbeeldmeting</h3>
+<div class="reading"><div><strong>Heen</strong>
+<p>T-Deck → repeater</p>
+</div><em>+5,5 dB</em></div><div class="reading"><div><strong>Terug</strong>
+<p>Repeater → T-Deck</p>
+</div><em>+7,5 dB</em></div>
+<p>In dit voorbeeld is de signaal-ruisverhouding hoger op de terugweg. De waarden in dB zeggen niets over de afstand of het percentage ontvangen berichten.</p>
+</div></div>
+<figure><img loading="lazy" alt="Voorbeeldmeting" width="320" height="240" src="screens/trip.png"><figcaption>Voorbeeldmeting</figcaption></figure>
+</div><div class="notice tip"><svg aria-hidden="true" focusable="false" class="i i-tip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12a9.5 9.5 0 1 0 19 0 9.5 9.5 0 0 0-19 0M12 11v5m0-9h.01"/></svg><div>Dit is een opgeslagen rit. <strong>GPS --</strong> betekent dat geen geldige positie wordt weergegeven. Koppel deze meting niet aan een exacte locatie.</div></div>
+<section>
+<h3>Wat als de repeater niet antwoordt?</h3>
+<p>Noteer de poging apart. Zonder antwoord weet u niet of de oproep of het antwoord verloren ging. Controleer de repeater en probeer opnieuw op dezelfde plek.</p>
+</section>
+<section>
+<h3>Vergelijk de twee punten</h3>
+<p>Groepeer de metingen per repeater. Vergelijk eerst Heen op A en B, daarna Terug. Bewaar ook het aantal onbeantwoorde oproepen.</p>
+<p>Voorbeeld op dezelfde verbinding, −5 dB heen en −9 dB terug. De signaal-ruisverhouding is lager op de terugweg. Deze waarden geven geen afstand of afleverpercentage aan.</p>
+</section>
+</div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>13 / 15</strong></div></div><div class="sheet" id="sheet-13"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Meetnotities</h2>
+<p class="paper-lead">Gebruik dezelfde repeater, meetduur en antennerichting om beide plaatsen te vergelijken.</p>
+<p>Wacht op punt A op meerdere uitwisselingen. Noteer de tijd, de repeater en elk paar waarden voor heen en terug. Noteer ook oproepen zonder antwoord.</p>
+<p>Houd op punt B hetzelfde profiel, dezelfde antennestand en dezelfde meetduur aan. Vergelijk metingen van dezelfde repeater. Noteer andere repeaters apart.</p>
+<table class="notebook"><thead><tr><th scope="col">Punt</th><th scope="col">Tijd</th><th scope="col">Repeater</th><th scope="col">Heen (dB)</th><th scope="col">Terug (dB)</th><th scope="col">Geen antwoord</th></tr></thead><tbody><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">A</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">B</th><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<section>
+<h3>Vergelijk de twee punten</h3>
+<p>Groepeer de metingen per repeater. Vergelijk eerst Heen op A en B, daarna Terug. Bewaar ook het aantal onbeantwoorde oproepen.</p>
+</section>
+<div class="ruled"></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>14 / 15</strong></div></div>
+<div class="sheet compact" id="sheet-14"><div class="paper-head"><img loading="lazy" width="74" height="24" src="../../landing/pim.svg" alt="PIM"><span>PIM Mesh Community 9.3 &nbsp; / &nbsp; NL</span></div><div class="paper-main">
+<h2>Problemen oplossen</h2>
+<p class="paper-lead">Kies wat u ziet. Begin met de eenvoudige controles voordat u de instellingen wijzigt.</p>
+<section>
+<h3>Geen antwoord</h3>
+<p>Controleer of de andere persoon tegelijk luistert. Ga dichter bij elkaar staan, vergelijk het profiel, het kanaal en de kanaalinstellingen op beide toestellen en probeer opnieuw. Vraag bij twijfel de lokale groep om raad.</p>
+</section>
+<section>
+<h3>Geen kanaal bij Berichten</h3>
+<p>Open <strong>Berichten → Kanalen</strong> en controleer het afgesproken kanaal op beide toestellen. Vraag bij een lege lijst uw groep om de juiste instellingen voordat u opnieuw test. Maak geen sleutel openbaar.</p>
+</section>
+<section>
+<h3>Geen signaalbalkjes</h3>
+<p>De balkjes verdwijnen als de meting veroudert. Dat betekent niet dat alle repeaters buiten bereik zijn. De naam verschijnt als de repeater herkenbaar is.</p>
+</section>
+<section>
+<h3>Lege kaart</h3>
+<p>Controleer of de microSD wordt herkend en de bestanden op de juiste plaats staan. Zoom uit en controleer de dekking. Hervat via wifi de overdracht van ontbrekende tegels.</p>
+</section>
+<section>
+<h3>Wifi-overdracht onderbroken</h3>
+<p>Verschijnt « Opnieuw · HTTPS »? Controleer de klok en de wifi. Wacht even en selecteer hetzelfde land, Grootte en Download. De T-Deck weigert onvolledige blokken en antwoorden die niet bij het gevraagde bestand passen. Bij « Deels » zijn een of meer lokale bestanden onleesbaar. De T-Deck bewaart ze en gaat verder met downloaden. Maak een back-up van de microSD voordat u bestanden herstelt.</p>
+</section>
+<section>
+<h3>Geen gps-positie</h3>
+<p>Controleer of gps is ingeschakeld en wacht onder de open hemel. Koppel de meting pas aan een plek zodra de positie geldig is.</p>
+</section>
+<section>
+<h3>Bluetooth en batterij</h3>
+<p>Noteer bij een Bluetooth-storing het toestel, systeem, de vergrendeling en het logboek. Kalibreer de batterij niet alleen op basis van een USB-meting.</p>
+</section>
+<section>
+<h3>Een softwareprobleem melden</h3>
+<p>Vermeld versie, stappen en resultaat. Deel geen sleutels, koppelcodes of privégesprekken.</p>
+<p><a rel="noopener noreferrer" target="_blank" href="https://github.com/pimconsult/pim-mesh-community/issues">Een softwarefout melden op GitHub</a></p>
+</section>
+<div class="links"><a class="line" href="https://www.facebook.com/groups/1539154931016171" rel="noopener noreferrer" target="_blank">Groep Meshcore Wallonie<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a class="line" href="../../nl/?lang=nl#community" rel="noopener noreferrer" target="_blank">Zoek een lokale groep<svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div><div class="paper-base"><span>PIM Mesh Community · Veldgids · T-Deck</span><strong>15 / 15</strong></div></div></div>
+<script type="application/json" id="guide-labels">{"newTrip":"Nieuwe tocht","lastCheck":"Laatst gewijzigd","earlier":"Dit is een lijst van een eerdere tocht. Bij de volgende wijziging worden de oude vinkjes verwijderd.","undo":"Ongedaan maken","saved":"De vinkjes blijven op dit apparaat bewaard, ook als u de taal wijzigt.","temporary":"De vinkjes blijven staan zolang deze pagina open is.","step":"Stap","nextStep":"Volgende stap","nextChapter":"Volgend hoofdstuk","prevChapter":"Vorig hoofdstuk","nextTrip":"Voor deze tocht","backCheck":"Terug naar de vertreklijst","helpCta":"Een probleem?","backHelp":"Terug naar de huidige stap","chapters":"Hoofdstukken","close":"Sluiten","sim":"Simulator 9.3 · Voorbeeld","prevStep":"Vorige stap","support":"Problemen oplossen","done":"Alle gekozen punten zijn gecontroleerd.","top":"Naar boven"}</script>
+</body>
+</html>
