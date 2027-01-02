@@ -1,5 +1,9 @@
 # Historique de la publication
 
+## Accueil MeshCore et premier message
+
+L’accueil envoyait vers des fiches de vendeurs et séparait les conseils de mise en route. Les versions française, néerlandaise, anglaise et allemande permettent désormais de rejoindre un groupe, de choisir une radio, de la configurer et de préparer un premier message. Le T-Deck et le répéteur SenseCAP Solar Node P1-Pro gardent des explications distinctes. Les liens marchands et les indications de stock ont été retirés de l’accueil. Les anciens raccourcis vers le T-Deck et les cartes restent accessibles.
+
 ## Communauté MeshCore et présentation de PIM
 
 Avant, les visiteurs ne pouvaient pas rejoindre le site principal depuis le parcours et la carte du réseau manquait au premier contact. Les accueils expliquent désormais la messagerie sans Internet et donnent accès à la carte des relais. Une courte présentation de PIM suit le parcours. Les pages du projet proposent un lien localisé vers pimdrone.eu avec un identifiant de provenance par page, sans script de suivi. Les liens des guides Markdown et l’adresse du site dans les données structurées suivent la même marque. Le lien allemand annonce la destination anglaise. La FAQ et les documents publics se limitent à la compatibilité de Community.

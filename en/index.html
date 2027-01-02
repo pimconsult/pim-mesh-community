@@ -12,15 +12,14 @@
 <link rel="alternate" hreflang="de" href="https://pimconsult.github.io/pim-mesh-community/de/">
 <link rel="alternate" hreflang="x-default" href="https://pimconsult.github.io/pim-mesh-community/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../site.css">
-<meta name="theme-color" content="#102c48">
+<meta name="theme-color" content="#0f2b4c">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="MeshCore off-grid messaging | Network map and first steps">
 <meta property="og:description" content="Find a local MeshCore group, check the network map, choose a radio and send your first message without internet or mobile coverage.">
 <meta property="og:url" content="https://pimconsult.github.io/pim-mesh-community/en/">
-<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/en/community.png">
-<meta property="og:image:alt" content="Two hikers exchange radio messages via a repeater on the hill between them.">
+<meta property="og:image" content="https://pimconsult.github.io/pim-mesh-community/landing/en/share.jpg">
+<meta property="og:image:alt" content="A hiker uses PIM Mesh on a T-Deck overlooking a valley at dusk.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -40,7 +39,7 @@
       "url": "https://pimconsult.github.io/pim-mesh-community/en/",
       "inLanguage": "en",
       "description": "Find a local MeshCore group, check the network map, choose a radio and send your first message without internet or mobile coverage.",
-      "image": "https://pimconsult.github.io/pim-mesh-community/en/community.png",
+      "image": "https://pimconsult.github.io/pim-mesh-community/landing/en/share.jpg",
       "publisher": {
         "@id": "https://pim-consult.be/#pim"
       },
@@ -53,71 +52,152 @@
   ]
 }
 </script>
-<script defer src="../lang.js"></script>
-<script defer src="../start.js"></script>
-<link rel="stylesheet" href="../field.css">
-<link rel="stylesheet" href="../home.css">
+<link rel="preload" href="../landing/terrain.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="../landing/home.css">
+<script defer src="../landing/home.js"></script>
+<meta name="robots" content="index,follow,max-image-preview:large">
 </head>
-<body class="home beginner">
-<a class="skip" href="#contenu">Skip to content</a>
-<header>
- <a class="brand" href="#contenu"><img src="../pim.png" width="146" height="98" alt="PIM · Expert Drone Solutions"></a>
- <nav aria-label="Main navigation"><a href="#community">Get started</a><a href="#equipment">Equipment</a><a href="t-deck/">T-Deck</a><a href="guide/">Field guide</a><a href="sensecap/">Repeater SenseCAP Solar Node P1-Pro</a></nav>
- <nav class="langs" aria-label="Language"><a href="../?lang=fr" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl" aria-label="Nederlands" title="Nederlands">NL</a><a href="../en/?lang=en" lang="en" hreflang="en" aria-current="page" aria-label="English" title="English">EN</a><a href="../de/?lang=de" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a></nav>
-</header>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+ <header class="mast"><div class="wrap head">
+ <a href="#top" class="logo"><img src="../landing/pim.svg" alt="PIM" width="76" height="25"></a>
+ <nav id="nav" aria-label="Main navigation">
+ <details class="nav-start"><summary>Get started <svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8L12 15L19 8"/></svg></summary><div class="menu-list"><a href="#how">How does it work?</a><a href="#community">Find a group</a><a href="https://www.facebook.com/groups/1539154931016171" target="_blank" rel="noopener noreferrer" class="nav-external" >French-speaking Belgium on Facebook <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a href="https://map.meshcore.io/" target="_blank" rel="noopener noreferrer" class="nav-external" >MeshCore network map <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></details>
+ <a href="#equipment">Choose a radio</a><a href="#message">First message</a><details class="nav-start"><summary>T-Deck <svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8L12 15L19 8"/></svg></summary><div class="menu-list"><button type="button" class="nav-action" data-modal="guide" aria-haspopup="dialog">Set up the T-Deck <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button><button type="button" class="nav-action" data-modal="maps" aria-haspopup="dialog">Maps and GPS trip <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></details><button type="button" class="relay" data-modal="repeater" aria-haspopup="dialog">SenseCAP P1-Pro repeater</button>
+ <a class="mobile-project" href="#pim">Our role at PIM</a>
+ </nav>
+ <details class="langs"><summary aria-label="Change language · English">EN <svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8L12 15L19 8"/></svg></summary><div class="menu-list" role="group" aria-label="Change language"><a href="../?lang=fr" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="../nl/?lang=nl" lang="nl" hreflang="nl" data-lang="nl">Nederlands</a><a href="../en/?lang=en" lang="en" hreflang="en" data-lang="en" aria-current="page">English<svg aria-hidden="true" focusable="false" class="i i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13L9 18L20 6"/></svg></a><a href="../de/?lang=de" lang="de" hreflang="de" data-lang="de">Deutsch</a></div></details>
+ <button type="button" class="btn solid nav-btn" data-modal="guide" aria-haspopup="dialog">Field guide <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></button>
+ <button class="hamb" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" focusable="false" class="i i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7H22M2 16H22"/></svg><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4L20 20M4 20L20 4"/></svg></button>
+ </div></header>
+ <main id="content">
+ <section class="hero" aria-labelledby="headline"><div class="terrain" aria-hidden="true"><div class="panorama">
+  <img class="hero-image" src="../landing/terrain.webp" fetchpriority="high" alt="">
+  <div class="terminal-screen"><svg viewBox="0 0 320 240" width="320" height="240" focusable="false">
+   <defs>
+    <clipPath id="dashboard"><rect x="8" y="94" width="147" height="36" rx="10"/><rect x="161" y="94" width="151" height="36" rx="6"/><path d="M0 130H320V240H0Z"/></clipPath>
+   </defs>
+   <image href="home.png" width="320" height="240"/>
+   <rect x="263" width="34" height="22" fill="#183039"/>
+   <image href="../landing/pim7-night.png" y="22" width="320" height="112"/>
+   <image href="../landing/pim7-dusk.png" y="22" width="320" height="112" opacity="0.6235294117647059"/>
+   <image href="home.png" width="320" height="240" clip-path="url(#dashboard)"/>
+   <g font-family="PIMTerminal" font-weight="700" fill="#eff3f7" font-kerning="none" text-rendering="geometricPrecision">
+    <text class="device-battery" x="295" y="14" text-anchor="end" font-size="12">~70%</text>
+    <text class="device-clock" x="12" y="67" font-size="48">20:42</text>
+    <text class="device-date" x="15" y="86" font-size="13">Thu 2 Sep</text>
+   </g>
+  </svg></div>
+ </div></div>
+ <div class="wrap hero-inside"><div class="intro">
+ <p class="eyebrow">PIM Mesh Community</p>
+ <h1 id="headline">Send messages <br>without internet <br>using MeshCore.</h1>
+ <p class="description">Send text messages by radio, even where there’s no mobile signal. You can join a local group before you buy any equipment.</p>
+ <div class="actions hero-actions"><a href="#community" class="btn white">Find a group <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a><a href="#equipment" class="btn outline">Choose a radio <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a><a href="#message" class="btn txt">I already have a radio <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div></div>
+ <div class="hero-btm"><span>PIM Mesh Community · Nivelles, Belgium</span><a href="#pim" class="on-dark">Our role at PIM <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+ </div></section>
+ <div class="wrap"><section class="explain" id="how"><h2>How does <br>MeshCore work?</h2><p>Two people within radio range can text each other directly. Each needs a LoRa radio running MeshCore. A repeater can carry messages further. You don’t need one for a first test at close range.</p></section>
+ <section class="space" id="community">
+ <div class="lead"><div><p class="label">01 &nbsp;/&nbsp; The community</p><h2>Who’s using MeshCore <br>near you?</h2></div><p>Choose your region and contact the group. You can adapt the message below. Your town is enough.</p></div>
+ <div class="tabrow" role="tablist" aria-label="Choose a community"><button type="button" role="tab" id="group-0" aria-controls="group-info" data-group="0" aria-selected="false" tabindex="-1">French-speaking Belgium</button><button type="button" role="tab" id="group-1" aria-controls="group-info" data-group="1" aria-selected="false" tabindex="-1">Dutch-speaking Belgium</button><button type="button" role="tab" id="group-2" aria-controls="group-info" data-group="2" aria-selected="true" tabindex="0">Elsewhere in Europe</button><button type="button" role="tab" id="group-3" aria-controls="group-info" data-group="3" aria-selected="false" tabindex="-1">International Discord</button></div>
+ <div class="twin">
+ <div id="group-info" tabindex="0" role="tabpanel" aria-labelledby="group-2"><h3>MeshCore groups in Europe</h3><p>Open the directory, select your country and region, then ask a group where you can try your first exchange.</p><div class="actions"><a href="https://meshcore-info.eu/en/community/" target="_blank" rel="noopener noreferrer" class="line inverse" >Open the European directory <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></div>
+ <aside class="sample"><h3>Introducing yourself</h3><p id="quote">Hi, I’m new to MeshCore near [town]. Which radio and channel do people use here? Could someone exchange a first message with me?</p><button class="line" data-copy data-ok="Text copied" data-select="Text selected, copy it" type="button"><svg aria-hidden="true" focusable="false" class="i i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8H20V21H8ZM16 8V3H4V16H8"/></svg> <span aria-live="polite">Copy message</span></button></aside>
+ </div>
+ <div class="map-note"><a href="https://map.meshcore.io/" target="_blank" rel="noopener noreferrer" class="line" >MeshCore network map <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><span>The map shows reported repeaters. A marker doesn’t guarantee reception or a reply.</span><a href="#equipment" class="line onward">Choose my radio <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+ </section>
+ <section class="space" id="equipment">
+ <div class="lead"><div><p class="label">02 &nbsp;/&nbsp; Equipment</p><h2>Which radio <br>should I choose?</h2></div><p>A phone alone can’t send LoRa messages. Pair it with a radio over Bluetooth or use a radio with its own screen and keyboard. Ask your group which frequency band they use.</p></div>
+ <div class="kits"><article class="kit">
+ <div class="kitpic phone"><img class="" src="../landing/card.jpg" alt="SenseCAP T1000-E radio card for MeshCore" loading="lazy"></div>
+ <div class="kittxt"><p class="label">With my phone</p>
+ <h3>Seeed SenseCAP T1000-E</h3>
+ <div class="ref">Card Tracker for MeshCore · 100094307</div>
+ <p class="spec"><strong>MeshCore pre-installed</strong>With the “for MeshCore” edition, you type messages in the MeshCore app on your phone. The card receives them over Bluetooth and sends them by radio.</p>
+ <button type="button" class="btn plain" data-modal="phone" aria-haspopup="dialog">Set up the radio <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></article><article class="kit">
+ <div class="kitpic standalone"><img class="" src="../lilygo-t-deck-plus.webp" alt="LILYGO T-Deck Plus with keyboard and screen" loading="lazy"></div>
+ <div class="kittxt"><p class="label">Without a phone</p>
+ <h3>LILYGO T-Deck Plus</h3>
+ <div class="ref">868 MHz · H736-03 · Meshtastic</div>
+ <p class="spec"><strong>Computer required for setup</strong>Read and write messages directly on the T-Deck. If it runs Meshtastic, follow the guide to install PIM Mesh Community with a USB-C data cable.</p>
+ <button type="button" class="btn plain" data-modal="guide" aria-haspopup="dialog">Set up the T-Deck <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></article></div>
+ <div class="handoff"><p class="disclaimer">PIM develops the software and does not sell hardware.</p><a href="#message" class="line onward">Send my first message <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+ </section></div>
+ <section class="band" id="message"><div class="wrap">
+ <div class="lead"><div><p class="label">03 &nbsp;/&nbsp; Your first exchange</p><h2>Send your first message.</h2></div><p>Check that both radios run MeshCore. Agree on a time with a group member and try the exchange at close range. No repeater, GPS or maps are required.</p></div>
+ <details class="help setup"><summary>Need to set up your radio?<svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M12 4V20"/></svg></summary><div class="actions"><button type="button" class="line inverse" data-modal="phone" aria-haspopup="dialog">Set up the T1000-E <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button><button type="button" class="line inverse" data-modal="guide" aria-haspopup="dialog">Set up the T-Deck <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div><p>For other models, consult the manufacturer’s instructions and check your group’s settings.</p></details>
+ <div class="exchange"><ol><li>Charge the devices. If a radio uses an external antenna, attach it before transmitting.</li><li>Use the same radio preset and chat channel on both devices. Ask your local group for the settings.</li><li>Open the channel in the app or in Messages on the T-Deck. Send a short test word and ask for it to be repeated.</li></ol>
+ <div class="example"><p class="label">Example on the channel</p>
+ <div class="reply"><div><small>You</small><p>“Test Finch. Can you hear me?”</p></div><div><small>Your contact</small><p>“Got it, Finch!”</p></div></div>
+ <p>Seeing your test word in a reply confirms the exchange. A sent indicator alone doesn’t prove delivery.</p></div></div>
 
-<main id="contenu">
-<section class="landscape" aria-labelledby="welcome">
- <div><p class="identity">PIM Mesh Community</p>
- <h1 id="welcome">Send messages offline with MeshCore</h1>
- <p>Two LoRa radios can exchange messages directly or through repeaters. You can join a local group before you own a radio.</p>
- <div class="actions"><a class="cta" href="#community"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>I don’t have a radio</a><a href="#message">I have a radio</a></div></div>
- <img src="../community.svg" width="760" height="550" alt="Two hikers exchange radio messages via a repeater on the hill between them." fetchpriority="high">
-</section>
-<div id="liaison" class="path">
-<section class="stage" id="community">
- <div><h2>Find a MeshCore group near me</h2><p>Start online. Choose a group, mention only your town or region and arrange a test with someone who already has a radio.</p>
- <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/community/">Local groups in Europe</a><a rel="noopener noreferrer" target="_blank" href="https://facebook.com/groups/meshcore">MeshCore Facebook group</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore.gg/">MeshCore Discord</a></div>
- <p class="hint">Facebook and Discord may require an account. If no one replies, try another group near you.</p><details class="belgium"><summary>MeshCore in Belgium · FR / NL</summary><p>On the French-language Meshpot forum for Brussels and Wallonia, choose “S’inscrire” and then “Je n’ai pas de pubkey” if you have no radio. Once signed in, post in “Rejoindre”.</p><div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://meshpot.be/bbs/f/rejoindre">Meshpot forum</a><a rel="noopener noreferrer" target="_blank" href="https://meshpot.be/bbs/register">S’inscrire</a><a rel="noopener noreferrer" target="_blank" hreflang="nl" href="https://meshcore.radio-actief.be/">MeshCore België (NL)</a></div></details></div>
- <aside><h3>Example post for the group</h3><blockquote id="sample">Hi, I’m new to MeshCore and live near [town]. Could someone show me a message exchange before I buy anything? Which radio and channel do you use here?</blockquote>
- <button type="button" id="copy" hidden data-ok="Text copied" data-error="Select the text to copy it.">Copy text</button><span id="copied" role="status"></span>
- <div class="network-map"><a href="https://map.meshcore.io/" target="_blank" rel="noopener noreferrer">MeshCore network map</a><p>Search for your town to find reported repeaters. A marker on the map cannot guarantee reception at home or that anyone is listening.</p></div></aside>
- <a class="next" href="#equipment">Choose my radio</a>
-</section>
-<section class="stage" id="equipment">
- <div class="gear-intro"><h2>Which MeshCore radio do I need?</h2><p>If the other person already has a radio, you only need one for yourself. A phone alone cannot transmit over LoRa. Check which frequency band your group uses before choosing.</p><p class="ready">Already have a configured radio? <a href="#message">Send my first message</a></p></div>
- <p class="independent">These links lead to manufacturers and distributors. PIM does not sell these radios.</p>
- <article class="kit">
-  <h3>With my phone</h3>
-  <img loading="lazy" decoding="async" width="800" height="674" src="../sensecap-t1000-e.webp" alt="SenseCAP T1000-E next to a phone running the MeshCore app">
-  <h4>Seeed SenseCAP Card Tracker T1000-E <span>for MeshCore · 100094307</span></h4>
-  <p><strong>MeshCore preinstalled</strong> · Choose the “for MeshCore” version. The battery and antenna are built in. Charge the radio with the supplied magnetic cable, then connect it via Bluetooth in the MeshCore app.</p>
-  <div class="sources"><strong>Supplier pages</strong><a href="https://www.antratek.com/sensecap-card-tracker-t1000-e-for-meshcore" rel="noopener noreferrer" target="_blank">Antratek</a><a href="https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-MeshCore-p-7048.html" rel="noopener noreferrer" target="_blank">Seeed Studio</a></div>
-  <div class="outlets"><a rel="noopener noreferrer" target="_blank" href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android">Android</a><a rel="noopener noreferrer" target="_blank" href="https://apps.apple.com/app/meshcore/id6742354151">iPhone</a><a rel="noopener noreferrer" target="_blank" href="https://meshcore-info.eu/en/get-started/">Set up a Bluetooth radio</a></div>
- </article>
- <article class="kit">
-  <h3>Without a phone</h3>
-  <img loading="lazy" decoding="async" width="800" height="800" src="../lilygo-t-deck-plus.webp" alt="Front and back of the LILYGO T-Deck Plus with keyboard, screen and antenna connector">
-  <h4>LILYGO T-Deck Plus <span>868 MHz · H736-03</span></h4>
-  <p><strong>Setup required</strong> · Built-in keyboard and screen. This version ships with Meshtastic. You’ll need a computer and a USB-C data cable to switch to MeshCore. Back up the device first and fit the antenna before transmitting.</p>
-  <div class="sources"><strong>Supplier pages</strong><a href="https://www.passion-radio.fr/module/tdeck-plus-868-3043.html" rel="noopener noreferrer" target="_blank">Passion Radio</a><a href="https://lilygo.cc/products/t-deck-plus-meshtastic?variant=45420290932917" rel="noopener noreferrer" target="_blank">LILYGO</a></div>
-  <div class="outlets"><a href="t-deck/#version">Check and set up the T-Deck</a></div>
- </article>
- <small class="photo-credit">Photos · <a href="https://wiki.seeedstudio.com/t1000e_meshcore_contact_sharing_companion_repeat/">Seeed Studio</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/">LILYGO</a> · WebP</small>
- <a class="next" href="#message">Send my first message</a>
-</section>
-<section class="stage" id="message">
- <div><h2>Send my first message</h2><p>Meet your contact nearby with suitable antennas fitted and batteries charged. A direct test requires no repeater, GPS or maps.</p><ol><li>Use the same radio profile and channel on both devices. Ask the local group which channel to use for testing.</li><li>Open that channel in the app or in Messages on the T-Deck. Send a short message with no address, phone number or GPS coordinates.</li><li>Ask for a reply that repeats your test word. A sent indicator alone does not confirm the other person received it.</li></ol>
- <details><summary>Radio settings by region</summary><ul class="netlinks"><li><a href="https://meshcore.radio-actief.be/instellingen/">Belgium · MeshCore België</a></li><li><a href="https://www.mesh-up.nl/sf7/">Netherlands · Mesh-Up</a></li><li><a href="https://meshcore-info.eu/en/country/lu/">Luxembourg · MeshCore Info</a></li><li><a href="https://gaulix.fr/docs-parametrage/regles-de-nommage-regions-canaux-meshcore/">Metropolitan France · Gaulix</a></li><li><a href="https://www.meshrheinland.de/meshcore/companion-setup">Germany (Rhineland) · Mesh Rheinland</a></li><li><a href="https://www.meshcore.ch/regions/">Switzerland · MeshCore Switzerland</a></li><li><a href="https://essexmesh.uk/meshcore-settings/">England (Essex) · Essex MeshCore</a></li></ul></details></div>
- <div><aside class="talk"><h3>Example radio exchange</h3><p>Hi, test Finch. Can you hear me?</p><p>Yes, received “Finch”!</p><strong>Got their reply? Your first exchange worked.</strong></aside>
- <details><summary>No reply?</summary><p>Check that the other person is listening at the same time. Move closer, compare both radio profiles, channels and channel settings, then try again. Ask your local group if you need help.</p><a href="#community">Back to groups</a></details></div>
-</section>
-</div>
-<section id="after"><h2>After your first exchange</h2>
- <div><h3>I use a T-Deck</h3><p>Find the PIM Mesh software, settings, offline maps and field guide.</p><div class="outlets"><a href="t-deck/">PIM Mesh 9.3</a><a href="guide/">Field guide</a></div></div>
- <div id="repeater"><h3>I want to extend coverage</h3><p>A repeater forwards messages beyond direct range. Existing community repeaters may already cover your area.</p><div class="outlets"><a href="sensecap/">Repeater SenseCAP Solar Node P1-Pro · RC6 beta</a></div></div>
-</section>
-<section id="pim"><h2>Who develops PIM Mesh Community?</h2><div><p>Based in Nivelles, Belgium, PIM helps professionals use drones in their work. We contribute to MeshCore with free T-Deck software, a field guide and a dedicated version for the SenseCAP repeater.</p><p><a class="pim-site" href="https://pimdrone.eu/en/?utm_source=pim_mesh_community&amp;utm_medium=referral&amp;utm_campaign=community&amp;utm_content=en_home" hreflang="en">Explore PIM’s work with drones</a></p><div class="outlets" id="feedback"><a href="https://github.com/meshcore-dev/MeshCore">MeshCore source code</a><a href="https://github.com/pimconsult/pim-mesh-community/issues">Report a software bug on GitHub</a></div></div></section>
-</main>
-<footer><span>PIM Consult SRL · Belgium</span><a href="https://github.com/pimconsult/pim-mesh-community">PIM Mesh · GitHub</a><a href="#contenu">Back to top</a></footer>
-</body></html>
+ <details class="help"><summary>No reply?<svg aria-hidden="true" focusable="false" class="i i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M12 4V20"/></svg></summary><p>Check that the other person is listening at the same time. Move closer and compare both devices’ radio preset and channel settings. <a href="#community" class="line inverse">Find a group <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></a></p></details>
+ </div></section>
+ <div class="wrap"><section class="space" id="further">
+ <div class="lead"><div><p class="label">04 &nbsp;/&nbsp; After your first exchange</p><h2>Take the next step.</h2></div><p>Take maps with you on the T-Deck and compare signal quality. To help your local network, learn how a solar repeater works.</p></div>
+ <div class="advanced">
+ <article id="t-deck"><div class="advanced-image ui"><img class="" src="home.png" alt="PIM Mesh Community 9.3 · English" loading="lazy"></div><div class="advanced-body"><p class="label">PIM Mesh Community 9.3</p><h3>In the field with the T-Deck</h3><p>Prepare offline maps on microSD and learn how to read signal measurements from a GPS trip.</p><button type="button" class="line" data-modal="maps" aria-haspopup="dialog">Maps and GPS trip <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></article>
+ <article id="sensecap"><div class="advanced-image solar"><img class="" src="../landing/solar.jpg" alt="Solar panel and antenna of a SenseCAP Solar Node P1-Pro on a mast" loading="lazy"></div><div class="advanced-body"><p class="label">Extend coverage</p><h3>SenseCAP Solar Node P1-Pro repeater</h3><p>It forwards messages between radios. Before installing a solar repeater, ask the local group whether an extra relay is needed.</p><button type="button" class="line" data-modal="repeater" aria-haspopup="dialog">Explore the repeater <svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></article>
+ </div></section>
+ <section class="explain role" id="pim"><div><p class="label">The project</p><h2>Who develops <br>PIM Mesh Community?</h2></div><div><p>Based in Nivelles, Belgium, PIM integrates drones for professional use. PIM Mesh Community provides free T-Deck software, a field guide and a separate build for the SenseCAP repeater. Local groups arrange their own radio exchanges.</p><a href="https://pimdrone.eu/en/" target="_blank" rel="noopener noreferrer" class="line" hreflang="en">Explore PIM’s drone services <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div></section></div></main>
+ <footer><div class="wrap">
+ <div class="bottom"><img src="../pim.png" alt="PIM · Expert Drone Solutions" class="footer-logo">
+ <span>PIM Mesh Community</span><details class="credits"><summary>Credits and sources<svg aria-hidden="true" focusable="false" class="i i-caret" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8L12 15L19 8"/></svg></summary><div><p>The opening image is an AI-generated illustration. Hardware photos come from the Antratek and LILYGO catalogues. PIM Mesh screens are from the LVGL simulator and show sample data.</p><p><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener noreferrer" class="line" >MeshCore <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></p></div></details><a href="#top" class="line">Back to top <svg aria-hidden="true" focusable="false" class="i i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+ </div></footer>
+<noscript><nav class="wrap"><a href="t-deck/">PIM Mesh · T-Deck</a> · <a href="guide/">Full guide online</a> · <a href="sensecap/">Repeater guide and RC6 beta</a></nav></noscript>
+<dialog aria-labelledby="modal-title"></dialog>
+<template id="tpl-group-0">
+<h3>MeshCore in French-speaking Belgium</h3><p>You can join the French-speaking Belgian Facebook group before you buy a radio. Mention your town and ask who uses MeshCore nearby and which channel to try.</p><div class="actions"><a href="https://www.facebook.com/groups/1539154931016171" target="_blank" rel="noopener noreferrer" class="line inverse" >Join the Facebook group <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+</template>
+<template id="tpl-group-1">
+<h3>MeshCore België</h3><p>Join Radio-Actief’s Belgian Discord. Mention your region and compare the suggested radio preset with the Belgian settings. Conversations are mostly in Dutch.</p><div class="actions"><a href="https://discord.gg/NbD95KfFsd" target="_blank" rel="noopener noreferrer" class="line inverse" >Belgian Discord <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a href="https://meshcore.radio-actief.be/" target="_blank" rel="noopener noreferrer" class="line inverse" >Group website <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a href="https://meshcore.radio-actief.be/instellingen/" target="_blank" rel="noopener noreferrer" class="line inverse" >Belgian radio settings <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+</template>
+<template id="tpl-group-2">
+<h3>MeshCore groups in Europe</h3><p>Open the directory, select your country and region, then ask a group where you can try your first exchange.</p><div class="actions"><a href="https://meshcore-info.eu/en/community/" target="_blank" rel="noopener noreferrer" class="line inverse" >Open the European directory <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+</template>
+<template id="tpl-group-3">
+<h3>MeshCore on Discord</h3><p>Looking for users elsewhere in the world? Mention your country and region on the international MeshCore Discord. You may need a Discord account.</p><div class="actions"><a href="https://meshcore.gg/" target="_blank" rel="noopener noreferrer" class="line inverse" >Discord <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+</template>
+<template id="tpl-phone">
+<div class="dialog-head"><p class="label">PIM Mesh Community</p><button type="button" class="close" aria-label="Close" data-close><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4L20 20M4 20L20 4"/></svg></button></div><h2 id="modal-title">Seeed SenseCAP T1000-E</h2><p class="dialog-desc">Card Tracker for MeshCore · 100094307</p>
+ <div class="lesson simple"><ol><li>Look for “for MeshCore”. Charge the card with its magnetic cable. The battery and antenna are built in.</li><li>Install the MeshCore app, enable Bluetooth and choose your radio in the app.</li><li>Choose a nickname and check the preset and channel with a member of your group.</li></ol><img class="" src="../landing/card.jpg" alt="SenseCAP T1000-E radio card for MeshCore" loading="lazy"></div>
+ <div class="dialog-actions"><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android" target="_blank" rel="noopener noreferrer" class="line" >Android <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a><a href="https://apps.apple.com/app/meshcore/id6742354151" target="_blank" rel="noopener noreferrer" class="line" >iPhone <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><a href="#message" class="btn solid">Send my first message <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+</template>
+<template id="tpl-repeater">
+<div class="dialog-head"><p class="label">PIM Mesh Community</p><button type="button" class="close" aria-label="Close" data-close><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4L20 20M4 20L20 4"/></svg></button></div><h2 id="modal-title">SenseCAP Solar Node P1-Pro repeater</h2><p class="dialog-desc">Seeed Studio · MeshCore · 100023690</p>
+ <div class="lesson simple"><div><p>Reference 100023690 uses MeshCore. Check the device reference and your local network settings. The repeater does not replace a personal radio.</p><p>PIM offers a dedicated RC6 beta for this repeater. Its UF2 file is incompatible with the T-Deck. Read the limitations and instructions before installing.</p><a href="https://pimconsult.github.io/pim-mesh-community/en/sensecap/" target="_blank" rel="noopener noreferrer" class="line" >Repeater guide and RC6 beta <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div><img class="" src="../landing/solar.jpg" alt="Solar panel and antenna of a SenseCAP Solar Node P1-Pro on a mast" loading="lazy"></div>
+</template>
+<template id="tpl-guide">
+<div class="dialog-head"><p class="label">PIM Mesh Community</p><button type="button" class="close" aria-label="Close" data-close><svg aria-hidden="true" focusable="false" class="i i-cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4L20 20M4 20L20 4"/></svg></button></div><h2 id="modal-title">Field guide</h2><p class="dialog-desc">For the LILYGO T-Deck and T-Deck Plus running PIM Mesh Community 9.3.</p><div class="tabrow" role="tablist" aria-label="Guide sections"><button type="button" role="tab" id="chapter-0" aria-controls="chapter-info" data-chapter="0" aria-selected="true" tabindex="0">Preparation</button><button type="button" role="tab" id="chapter-1" aria-controls="chapter-info" data-chapter="1" aria-selected="false" tabindex="-1">Radio preset</button><button type="button" role="tab" id="chapter-2" aria-controls="chapter-info" data-chapter="2" aria-selected="false" tabindex="-1">Offline maps</button><button type="button" role="tab" id="chapter-3" aria-controls="chapter-info" data-chapter="3" aria-selected="false" tabindex="-1">GPS trip</button></div>
+ <div id="chapter-info" tabindex="0" role="tabpanel" aria-labelledby="chapter-0"></div>
+</template>
+<template id="tpl-chapter-0">
+<h3>Before you start</h3>
+ <div class="lesson"><div><ol><li>Check your exact board. This version targets compatible T-Deck and T-Deck Plus devices with ESP32-S3, 16 MiB flash, 8 MiB PSRAM and SX1262. Pro and Max are excluded.</li><li>Fit the correct antenna before transmitting. Charge the battery and use a USB-C data cable.</li><li>The factory image erases internal data, including identity and messages. Verify your backup and read the recovery procedure before installing.</li></ol><a href="https://github.com/pimconsult/pim-mesh-community/blob/main/en/INSTALLATION.md" target="_blank" rel="noopener noreferrer" class="line" >Read the installation steps <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a></div>
+ <figure><img class="" src="home.png" alt="Before you start · English" loading="lazy"><img class="" src="../landing/en/settings.png" alt="Radio preset · English" loading="lazy"><figcaption>Simulator screen · sample data</figcaption></figure></div>
+ <div class="dialog-actions"><a href="https://pimconsult.github.io/pim-mesh-community/en/guide/" target="_blank" rel="noopener noreferrer" class="line" >Full guide online <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+ <button type="button" class="btn solid" data-next>Next step<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div>
+</template>
+<template id="tpl-chapter-1">
+<h3>Join the same network</h3>
+ <div class="lesson"><div><ol><li>Choose a short nickname without your full name or address. Your nickname is visible on the network.</li><li>Open Settings, then Radio preset. Confirm the country and preset with your group. Near a border, double-check any automatic selection.</li><li>Open the same channel on both devices. Test at close range before leaving.</li></ol><a href="#message" class="line">Send my first message <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+ <figure><img class="" src="radio91.png" alt="Join the same network · English" loading="lazy"><figcaption>Simulator screen · sample data</figcaption></figure></div>
+ <div class="dialog-actions"><a href="https://pimconsult.github.io/pim-mesh-community/en/guide/" target="_blank" rel="noopener noreferrer" class="line" >Full guide online <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+ <button type="button" class="btn solid" data-next>Next step<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div>
+</template>
+<template id="tpl-chapter-2">
+<h3>Prepare maps for your route</h3>
+ <div class="lesson"><div><ol><li>Back up your microSD. Choose Map, SD areas, then Countries / streets. Check the clock and connect the T-Deck to Wi-Fi while preparing.</li><li>For a local area, choose Streets Z15 and check the centre and width. For a country, choose Country Z15 and check free space before downloading.</li><li>Turn off Wi-Fi and check both ends of your planned route. These maps don’t calculate directions.</li></ol></div>
+ <figure><img class="" src="streets92.png" alt="Prepare maps for your route · English" loading="lazy"><img class="" src="size93.png" alt="Offline maps · English" loading="lazy"><figcaption>Simulator screen · sample data</figcaption></figure></div>
+ <div class="dialog-actions"><a href="https://pimconsult.github.io/pim-mesh-community/en/guide/" target="_blank" rel="noopener noreferrer" class="line" >Full guide online <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+ <button type="button" class="btn solid" data-next>Next step<svg aria-hidden="true" focusable="false" class="i i-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div>
+</template>
+<template id="tpl-chapter-3">
+<h3>Compare reception at two locations</h3>
+ <div class="lesson"><div><ol><li>For this exercise, use a local repeater that replies. Open Tools, then GPS trip. Wait for a valid position and start a free trip.</li><li>At both locations, use the same antenna orientation, repeater and duration. Out is reception at the repeater. Back is reception at the T-Deck.</li><li>End the trip and wait for the microSD write to finish. Remove sensitive locations before sharing a log.</li></ol></div>
+ <figure><img class="" src="trip.png" alt="Compare reception at two locations · English" loading="lazy"><img class="" src="../landing/en/outils.png" alt="GPS trip · English" loading="lazy"><figcaption>Simulator screen · sample data</figcaption></figure></div>
+ <div class="dialog-actions"><a href="https://pimconsult.github.io/pim-mesh-community/en/guide/" target="_blank" rel="noopener noreferrer" class="line" >Full guide online <svg aria-hidden="true" focusable="false" class="i i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+ <a href="#message" class="btn solid">Send my first message <svg aria-hidden="true" focusable="false" class="i i-down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M5 14L12 21L19 14"/></svg></a></div>
+</template>
+</body>
+</html>
