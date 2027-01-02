@@ -1,5 +1,13 @@
 # Historique de la publication
 
+## Guide du répéteur SenseCAP Solar Node P1-Pro · PIM Mesh RC6
+
+Avant, la page présentait le téléchargement et le comparatif avant d’expliquer le rôle du relais. Le guide propose désormais deux entrées pour comprendre le trajet d’un message ou vérifier un P1-Pro déjà installé.
+
+Les versions française, néerlandaise, anglaise et allemande comprennent les repères du boîtier, des simulations des voyants et de la batterie, le test de réception, le comparatif et le dépannage. Un guide PDF est disponible dans chaque langue. Les liens marchands ont été retirés.
+
+Les adresses des quatre pages et les liens directs vers les rubriques existantes sont conservés. La préparation de l’UF2 reste accessible après les vérifications préalables. Le logiciel RC6 et ses composants restent inchangés. Les simulations ne constituent pas une mesure de couverture ou une validation sur matériel.
+
 ## Guide terrain du T-Deck · Community 9.3
 
 Avant, les étapes de configuration, les cartes et les mesures GPS se suivaient dans une longue page. Le guide en français, néerlandais, anglais et allemand reprend désormais les deux parcours de la maquette validée. On peut démarrer le T-Deck et confirmer un premier message ou préparer une sortie avec une liste adaptée. Les étapes proposent les écrans du simulateur dans la langue choisie. Les cartes et la mesure GPS restent facultatives pour communiquer.
